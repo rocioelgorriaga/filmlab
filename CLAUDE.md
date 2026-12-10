@@ -17,7 +17,11 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 - Responsive y paleta apta para daltonismo
 
 ## Modelo de datos
-Ver `docs/PRD-v1.1.md`, sección 6.3.
+- Tipos: `src/types/film.ts` (PRD sección 6.3). Acceso a datos: solo vía `src/lib/data.ts`.
+- `src/data/films.json` hoy es SIMULADO (títulos y métricas inventados, `isMock: true`).
+  Se regenera con `node scripts/generate-mock-data.mjs`. El ETL real lo reemplazará con el mismo formato.
+- Mientras `isMock` sea true, se muestra el aviso de datos simulados en todas las páginas.
+- `/data-check`: página interna para validar que los datos cargan.
 
 ## Forma de trabajo
 Tareas chicas, una por vez. No agregar dependencias sin avisar.
