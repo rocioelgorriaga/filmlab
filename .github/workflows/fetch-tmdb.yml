@@ -1,7 +1,15 @@
 name: Fetch TMDB metadata
 
-# Run by hand from the Actions tab ("Run workflow").
+# Runs by itself when the competition lists change (data/seed) or this script changes,
+# and can also be run by hand from the Actions tab ("Run workflow").
+# When it finishes, "Compute palettes from TMDB images" starts automatically.
 on:
+  push:
+    branches: [main]
+    paths:
+      - "data/seed/**"
+      - "scripts/fetch-tmdb.mjs"
+      - ".github/workflows/fetch-tmdb.yml"
   workflow_dispatch:
     inputs:
       seed:
@@ -11,6 +19,11 @@ on:
 
 permissions:
   contents: write
+
+# Data workflows wait for each other instead of running at the same time.
+concurrency:
+  group: data-update
+  cancel-in-progress: false
 
 jobs:
   fetch:
@@ -29,12 +42,19 @@ jobs:
           else
             for f in data/seed/competitions-*.csv; do node scripts/fetch-tmdb.mjs "$f"; done
           fi
-      - name: Rebuild site data
-        run: node scripts/build-films.mjs
-      - name: Commit results
+      - name: Get latest changes, rebuild site data and commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -- src/data/films.json 2>/dev/null || true
+          if [ -n "$(git status --porcelain)" ]; then
+            git stash --include-untracked
+            git pull --rebase origin main
+            git stash pop
+          else
+            git pull --rebase origin main
+          fi
+          node scripts/build-films.mjs
           git add data/tmdb src/data/films.json
           if git diff --cached --quiet; then
             echo "No changes."

@@ -1,9 +1,13 @@
 name: Compute palettes from TMDB images
 
-# Run by hand from the Actions tab ("Run workflow").
+# Starts by itself after "Fetch TMDB metadata" finishes, and can also be run by hand
+# from the Actions tab ("Run workflow").
 # Downloads textless backdrops from TMDB to a temp folder, computes each film's palette,
 # deletes the images and commits only data/palettes/*.json.
 on:
+  workflow_run:
+    workflows: ["Fetch TMDB metadata"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       only:
@@ -18,11 +22,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
 jobs:
   palettes:
     runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -39,12 +50,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Rebuild site data
-        run: node scripts/build-films.mjs
-      - name: Commit results
+      - name: Get latest changes, rebuild site data and commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -- src/data/films.json 2>/dev/null || true
+          if [ -n "$(git status --porcelain)" ]; then
+            git stash --include-untracked
+            git pull --rebase origin main
+            git stash pop
+          else
+            git pull --rebase origin main
+          fi
+          node scripts/build-films.mjs
           git add data/palettes src/data/films.json
           if git diff --cached --quiet; then
             echo "No changes."
