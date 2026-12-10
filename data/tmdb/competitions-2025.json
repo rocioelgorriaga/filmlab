@@ -1,6 +1,6 @@
 {
   "source": "TMDB",
-  "fetchedAt": "2026-12-10T16:37:44.671Z",
+  "fetchedAt": "2026-12-10T23:41:07.116Z",
   "films": [
     {
       "festival": "Cannes",
@@ -20,6 +20,19 @@
         "countries": [
           "United States",
           "Germany"
+        ],
+        "countryCodes": [
+          "US",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "French",
+          "Spanish"
         ],
         "directors": [
           "Wes Anderson"
@@ -52,6 +65,17 @@
           "United States",
           "Finland"
         ],
+        "countryCodes": [
+          "US",
+          "FI"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
         "directors": [
           "Ari Aster"
         ],
@@ -82,6 +106,17 @@
         "countries": [
           "China",
           "France"
+        ],
+        "countryCodes": [
+          "CN",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "CN"
+        ],
+        "originalLanguage": "zh",
+        "spokenLanguages": [
+          "Chinese"
         ],
         "directors": [
           "Bi Gan"
@@ -114,9 +149,21 @@
           "Belgium",
           "France"
         ],
+        "countryCodes": [
+          "BE",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "BE",
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
+        ],
         "directors": [
-          "Jean-Pierre Dardenne",
-          "Luc Dardenne"
+          "Luc Dardenne",
+          "Jean-Pierre Dardenne"
         ],
         "genres": [
           "Drama"
@@ -143,6 +190,19 @@
         "countries": [
           "France",
           "Belgium"
+        ],
+        "countryCodes": [
+          "FR",
+          "BE"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "English",
+          "French",
+          "Persian"
         ],
         "directors": [
           "Julia Ducournau"
@@ -178,6 +238,21 @@
           "Singapore",
           "Indonesia"
         ],
+        "countryCodes": [
+          "JP",
+          "FR",
+          "PH",
+          "SG",
+          "ID"
+        ],
+        "originCountryCodes": [
+          "JP"
+        ],
+        "originalLanguage": "ja",
+        "spokenLanguages": [
+          "English",
+          "Japanese"
+        ],
         "directors": [
           "Chie Hayakawa"
         ],
@@ -207,6 +282,19 @@
           "United Kingdom",
           "United States",
           "Sweden"
+        ],
+        "countryCodes": [
+          "GB",
+          "US",
+          "SE"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "Italian"
         ],
         "directors": [
           "Oliver Hermanus"
@@ -239,6 +327,17 @@
           "France",
           "Germany"
         ],
+        "countryCodes": [
+          "FR",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
+        ],
         "directors": [
           "Hafsia Herzi"
         ],
@@ -269,6 +368,20 @@
           "Spain",
           "France"
         ],
+        "countryCodes": [
+          "ES",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "ES"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "English",
+          "Arabic",
+          "French",
+          "Spanish"
+        ],
         "directors": [
           "Óliver Laxe"
         ],
@@ -298,6 +411,19 @@
         "countries": [
           "France",
           "United States"
+        ],
+        "countryCodes": [
+          "FR",
+          "US"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French",
+          "English",
+          "Italian"
         ],
         "directors": [
           "Richard Linklater"
@@ -333,6 +459,22 @@
           "Romania",
           "Lithuania"
         ],
+        "countryCodes": [
+          "FR",
+          "DE",
+          "NL",
+          "LV",
+          "RO",
+          "LT"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "Russian",
+          "Ukrainian"
+        ],
         "directors": [
           "Sergei Loznitsa"
         ],
@@ -364,6 +506,18 @@
         "countries": [
           "Italy",
           "France"
+        ],
+        "countryCodes": [
+          "IT",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "FR",
+          "IT"
+        ],
+        "originalLanguage": "it",
+        "spokenLanguages": [
+          "Italian"
         ],
         "directors": [
           "Mario Martone"
@@ -398,6 +552,22 @@
           "Netherlands",
           "Argentina"
         ],
+        "countryCodes": [
+          "BR",
+          "FR",
+          "DE",
+          "NL",
+          "AR"
+        ],
+        "originCountryCodes": [
+          "BR"
+        ],
+        "originalLanguage": "pt",
+        "spokenLanguages": [
+          "German",
+          "English",
+          "Portuguese"
+        ],
         "directors": [
           "Kleber Mendonça Filho"
         ],
@@ -427,6 +597,16 @@
         "runtimeMin": 115,
         "countries": [
           "France"
+        ],
+        "countryCodes": [
+          "FR"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
         ],
         "directors": [
           "Dominik Moll"
@@ -459,6 +639,19 @@
           "France",
           "Luxembourg"
         ],
+        "countryCodes": [
+          "IR",
+          "FR",
+          "LU"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "Persian",
+          "Azerbaijani"
+        ],
         "directors": [
           "Jafar Panahi"
         ],
@@ -490,6 +683,16 @@
         "countries": [
           "United States"
         ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
         "directors": [
           "Lynne Ramsay"
         ],
@@ -518,6 +721,18 @@
         "countries": [
           "United Kingdom",
           "United States"
+        ],
+        "countryCodes": [
+          "GB",
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "French"
         ],
         "directors": [
           "Kelly Reichardt"
@@ -548,6 +763,17 @@
         "countries": [
           "Iran",
           "France"
+        ],
+        "countryCodes": [
+          "IR",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "IR"
+        ],
+        "originalLanguage": "fa",
+        "spokenLanguages": [
+          "Persian"
         ],
         "directors": [
           "Saeed Roustaee"
@@ -582,6 +808,25 @@
           "Germany",
           "Turkey"
         ],
+        "countryCodes": [
+          "SE",
+          "FR",
+          "DK",
+          "FI",
+          "DE",
+          "TR"
+        ],
+        "originCountryCodes": [
+          "SE",
+          "FR",
+          "DK",
+          "FI"
+        ],
+        "originalLanguage": "ar",
+        "spokenLanguages": [
+          "Arabic",
+          "French"
+        ],
         "directors": [
           "Tarik Saleh"
         ],
@@ -611,6 +856,16 @@
         "countries": [
           "Germany"
         ],
+        "countryCodes": [
+          "DE"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "German"
+        ],
         "directors": [
           "Mascha Schilinski"
         ],
@@ -639,6 +894,20 @@
         "countries": [
           "Spain",
           "Germany"
+        ],
+        "countryCodes": [
+          "ES",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "ES"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish",
+          "Catalan; Valencian",
+          "French",
+          "Galician"
         ],
         "directors": [
           "Carla Simón"
@@ -674,6 +943,26 @@
           "Germany",
           "United Kingdom"
         ],
+        "countryCodes": [
+          "TR",
+          "NO",
+          "FR",
+          "DK",
+          "SE",
+          "DE",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "FR",
+          "NO"
+        ],
+        "originalLanguage": "no",
+        "spokenLanguages": [
+          "English",
+          "German",
+          "Norwegian",
+          "Swedish"
+        ],
         "directors": [
           "Joachim Trier"
         ],
@@ -701,6 +990,16 @@
         "runtimeMin": 133,
         "countries": [
           "Italy"
+        ],
+        "countryCodes": [
+          "IT"
+        ],
+        "originCountryCodes": [
+          "IT"
+        ],
+        "originalLanguage": "it",
+        "spokenLanguages": [
+          "Italian"
         ],
         "directors": [
           "Paolo Sorrentino"
@@ -732,6 +1031,19 @@
           "United Kingdom",
           "United States"
         ],
+        "countryCodes": [
+          "FR",
+          "GB",
+          "US"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "English",
+          "Russian"
+        ],
         "directors": [
           "Olivier Assayas"
         ],
@@ -760,6 +1072,20 @@
         "countries": [
           "United States",
           "United Kingdom"
+        ],
+        "countryCodes": [
+          "US",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "GB",
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "French",
+          "Italian"
         ],
         "directors": [
           "Noah Baumbach"
@@ -798,6 +1124,25 @@
           "Netherlands",
           "Palestinian Territories"
         ],
+        "countryCodes": [
+          "FR",
+          "TN",
+          "US",
+          "GB",
+          "CY",
+          "SA",
+          "IT",
+          "NL",
+          "PS"
+        ],
+        "originCountryCodes": [
+          "TN"
+        ],
+        "originalLanguage": "ar",
+        "spokenLanguages": [
+          "English",
+          "Arabic"
+        ],
         "directors": [
           "Kaouther Ben Hania"
         ],
@@ -827,6 +1172,16 @@
         "countries": [
           "United States"
         ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
         "directors": [
           "Kathryn Bigelow"
         ],
@@ -854,6 +1209,17 @@
         "runtimeMin": 131,
         "countries": [
           "China"
+        ],
+        "countryCodes": [
+          "CN"
+        ],
+        "originCountryCodes": [
+          "CN"
+        ],
+        "originalLanguage": "zh",
+        "spokenLanguages": [
+          "Cantonese",
+          "Chinese"
         ],
         "directors": [
           "Cai Shangjun"
@@ -884,6 +1250,19 @@
         "countries": [
           "United States",
           "Canada"
+        ],
+        "countryCodes": [
+          "US",
+          "CA"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "Danish",
+          "English",
+          "French"
         ],
         "directors": [
           "Guillermo del Toro"
@@ -916,6 +1295,19 @@
           "Italy",
           "Switzerland"
         ],
+        "countryCodes": [
+          "IT",
+          "CH"
+        ],
+        "originCountryCodes": [
+          "CH",
+          "IT"
+        ],
+        "originalLanguage": "it",
+        "spokenLanguages": [
+          "French",
+          "Italian"
+        ],
         "directors": [
           "Leonardo Di Costanzo"
         ],
@@ -944,6 +1336,16 @@
         "runtimeMin": 92,
         "countries": [
           "France"
+        ],
+        "countryCodes": [
+          "FR"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
         ],
         "directors": [
           "Valérie Donzelli"
@@ -977,6 +1379,23 @@
           "China",
           "Belgium"
         ],
+        "countryCodes": [
+          "FR",
+          "DE",
+          "HU",
+          "CN",
+          "BE"
+        ],
+        "originCountryCodes": [
+          "DE",
+          "HU"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "Cantonese",
+          "German",
+          "English"
+        ],
         "directors": [
           "Ildikó Enyedi"
         ],
@@ -1008,6 +1427,20 @@
           "Sweden",
           "Cyprus",
           "Hungary"
+        ],
+        "countryCodes": [
+          "US",
+          "GB",
+          "SE",
+          "CY",
+          "HU"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
         ],
         "directors": [
           "Mona Fastvold"
@@ -1043,6 +1476,22 @@
           "Germany",
           "United Kingdom"
         ],
+        "countryCodes": [
+          "US",
+          "FR",
+          "IE",
+          "IT",
+          "DE",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "French",
+          "English"
+        ],
         "directors": [
           "Jim Jarmusch"
         ],
@@ -1073,6 +1522,19 @@
           "South Korea",
           "United States",
           "Canada"
+        ],
+        "countryCodes": [
+          "IE",
+          "KR",
+          "US",
+          "CA"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
         ],
         "directors": [
           "Yorgos Lanthimos"
@@ -1105,6 +1567,20 @@
           "Italy",
           "France"
         ],
+        "countryCodes": [
+          "IT",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "IT"
+        ],
+        "originalLanguage": "it",
+        "spokenLanguages": [
+          "English",
+          "French",
+          "German",
+          "Italian"
+        ],
         "directors": [
           "Pietro Marcello"
         ],
@@ -1133,6 +1609,16 @@
         "runtimeMin": 100,
         "countries": [
           "Italy"
+        ],
+        "countryCodes": [
+          "IT"
+        ],
+        "originCountryCodes": [
+          "IT"
+        ],
+        "originalLanguage": "it",
+        "spokenLanguages": [
+          "Italian"
         ],
         "directors": [
           "Franco Maresco"
@@ -1166,6 +1652,23 @@
           "United Kingdom",
           "Cyprus"
         ],
+        "countryCodes": [
+          "FR",
+          "DE",
+          "HU",
+          "GB",
+          "CY"
+        ],
+        "originCountryCodes": [
+          "DE",
+          "FR",
+          "HU",
+          "GB"
+        ],
+        "originalLanguage": "hu",
+        "spokenLanguages": [
+          "Hungarian"
+        ],
         "directors": [
           "László Nemes"
         ],
@@ -1196,6 +1699,18 @@
           "Belgium",
           "Morocco"
         ],
+        "countryCodes": [
+          "FR",
+          "BE",
+          "MA"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
+        ],
         "directors": [
           "François Ozon"
         ],
@@ -1225,6 +1740,18 @@
         "countries": [
           "South Korea",
           "France"
+        ],
+        "countryCodes": [
+          "KR",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "KR"
+        ],
+        "originalLanguage": "ko",
+        "spokenLanguages": [
+          "English",
+          "Korean"
         ],
         "directors": [
           "Park Chan-wook"
@@ -1257,6 +1784,17 @@
           "Italy",
           "France"
         ],
+        "countryCodes": [
+          "IT",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "IT"
+        ],
+        "originalLanguage": "it",
+        "spokenLanguages": [
+          "Italian"
+        ],
         "directors": [
           "Gianfranco Rosi"
         ],
@@ -1284,6 +1822,18 @@
         "runtimeMin": 123,
         "countries": [
           "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "Japanese",
+          "Ukrainian"
         ],
         "directors": [
           "Benny Safdie"
@@ -1316,6 +1866,18 @@
           "Taiwan",
           "China"
         ],
+        "countryCodes": [
+          "TW",
+          "CN"
+        ],
+        "originCountryCodes": [
+          "CN",
+          "TW"
+        ],
+        "originalLanguage": "zh",
+        "spokenLanguages": [
+          "Chinese"
+        ],
         "directors": [
           "Shu Qi"
         ],
@@ -1344,6 +1906,18 @@
         "countries": [
           "France",
           "Belgium"
+        ],
+        "countryCodes": [
+          "FR",
+          "BE"
+        ],
+        "originCountryCodes": [
+          "BE",
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
         ],
         "directors": [
           "Léonor Serraille"
@@ -1374,6 +1948,19 @@
         "countries": [
           "Ireland",
           "United States"
+        ],
+        "countryCodes": [
+          "IE",
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "German",
+          "Hebrew"
         ],
         "directors": [
           "Richard Linklater"
@@ -1406,6 +1993,20 @@
           "Luxembourg",
           "Switzerland"
         ],
+        "countryCodes": [
+          "FR",
+          "LU",
+          "CH"
+        ],
+        "originCountryCodes": [
+          "FR",
+          "LU",
+          "CH"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
+        ],
         "directors": [
           "Lionel Baier"
         ],
@@ -1437,6 +2038,19 @@
           "United States",
           "United Kingdom"
         ],
+        "countryCodes": [
+          "MX",
+          "US",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "MX"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish",
+          "English"
+        ],
         "directors": [
           "Michel Franco"
         ],
@@ -1467,6 +2081,16 @@
         "countries": [
           "Norway"
         ],
+        "countryCodes": [
+          "NO"
+        ],
+        "originCountryCodes": [
+          "NO"
+        ],
+        "originalLanguage": "no",
+        "spokenLanguages": [
+          "Norwegian"
+        ],
         "directors": [
           "Dag Johan Haugerud"
         ],
@@ -1495,6 +2119,16 @@
         "runtimeMin": 109,
         "countries": [
           "South Korea"
+        ],
+        "countryCodes": [
+          "KR"
+        ],
+        "originCountryCodes": [
+          "KR"
+        ],
+        "originalLanguage": "ko",
+        "spokenLanguages": [
+          "Korean"
         ],
         "directors": [
           "Hong Sang-soo"
@@ -1526,6 +2160,20 @@
           "Greece",
           "Australia"
         ],
+        "countryCodes": [
+          "GB",
+          "GR",
+          "AU"
+        ],
+        "originCountryCodes": [
+          "GB"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "French",
+          "Spanish"
+        ],
         "directors": [
           "Rebecca Lenkiewicz"
         ],
@@ -1553,6 +2201,17 @@
         "runtimeMin": 113,
         "countries": [
           "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "Spanish"
         ],
         "directors": [
           "Mary Bronstein"
@@ -1586,6 +2245,24 @@
           "United Kingdom",
           "Luxembourg"
         ],
+        "countryCodes": [
+          "RO",
+          "BR",
+          "CH",
+          "GB",
+          "LU"
+        ],
+        "originCountryCodes": [
+          "RO"
+        ],
+        "originalLanguage": "ro",
+        "spokenLanguages": [
+          "English",
+          "Latin",
+          "Romanian",
+          "German",
+          "Hungarian"
+        ],
         "directors": [
           "Radu Jude"
         ],
@@ -1617,6 +2294,18 @@
           "Spain",
           "Uruguay"
         ],
+        "countryCodes": [
+          "AR",
+          "ES",
+          "UY"
+        ],
+        "originCountryCodes": [
+          "AR"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
+        ],
         "directors": [
           "Iván Fund"
         ],
@@ -1646,6 +2335,18 @@
           "Austria",
           "Switzerland",
           "Germany"
+        ],
+        "countryCodes": [
+          "AT",
+          "CH",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "AT"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "German"
         ],
         "directors": [
           "Johanna Moder"
@@ -1679,6 +2380,23 @@
           "Italy",
           "Luxembourg"
         ],
+        "countryCodes": [
+          "BE",
+          "FR",
+          "IT",
+          "LU"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "German",
+          "French",
+          "English",
+          "Spanish",
+          "Italian"
+        ],
         "directors": [
           "Hélène Cattet",
           "Bruno Forzani"
@@ -1709,6 +2427,16 @@
         "runtimeMin": 132,
         "countries": [
           "China"
+        ],
+        "countryCodes": [
+          "CN"
+        ],
+        "originCountryCodes": [
+          "CN"
+        ],
+        "originalLanguage": "zh",
+        "spokenLanguages": [
+          "Chinese"
         ],
         "directors": [
           "Huo Meng"
@@ -1741,6 +2469,23 @@
           "Netherlands",
           "France"
         ],
+        "countryCodes": [
+          "UA",
+          "LU",
+          "NL",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "FR",
+          "LU",
+          "NL",
+          "UA"
+        ],
+        "originalLanguage": "uk",
+        "spokenLanguages": [
+          "English",
+          "Ukrainian"
+        ],
         "directors": [
           "Kateryna Gornostai"
         ],
@@ -1769,6 +2514,18 @@
         "countries": [
           "France",
           "Germany"
+        ],
+        "countryCodes": [
+          "FR",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "English",
+          "French"
         ],
         "directors": [
           "Lucile Hadžihalilović"
@@ -1802,6 +2559,21 @@
           "Chile",
           "Netherlands"
         ],
+        "countryCodes": [
+          "BR",
+          "MX",
+          "CL",
+          "NL"
+        ],
+        "originCountryCodes": [
+          "BR",
+          "CL",
+          "MX"
+        ],
+        "originalLanguage": "pt",
+        "spokenLanguages": [
+          "Portuguese"
+        ],
         "directors": [
           "Gabriel Mascaro"
         ],
@@ -1832,6 +2604,17 @@
         "countries": [
           "Germany"
         ],
+        "countryCodes": [
+          "DE"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "German",
+          "French"
+        ],
         "directors": [
           "Frédéric Hambalek"
         ],
@@ -1861,6 +2644,16 @@
         "runtimeMin": 115,
         "countries": [
           "China"
+        ],
+        "countryCodes": [
+          "CN"
+        ],
+        "originCountryCodes": [
+          "CN"
+        ],
+        "originalLanguage": "zh",
+        "spokenLanguages": [
+          "Chinese"
         ],
         "directors": [
           "Vivian Qu"
@@ -1896,6 +2689,23 @@
           "Palestinian Territories",
           "Qatar"
         ],
+        "countryCodes": [
+          "CA",
+          "FR",
+          "DE",
+          "IT",
+          "JO",
+          "PS",
+          "QA"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "Arabic",
+          "German"
+        ],
         "directors": [
           "Ameer Fakher Eldin"
         ],
@@ -1923,6 +2733,16 @@
         "runtimeMin": 108,
         "countries": [
           "Argentina"
+        ],
+        "countryCodes": [
+          "AR"
+        ],
+        "originCountryCodes": [
+          "AR"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
         ],
         "directors": [
           "Daniel Hendler"
@@ -1952,6 +2772,19 @@
         "countries": [
           "Germany",
           "United Kingdom"
+        ],
+        "countryCodes": [
+          "DE",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "Cantonese",
+          "Chinese",
+          "English"
         ],
         "directors": [
           "Edward Berger"
@@ -1983,6 +2816,19 @@
           "Argentina",
           "United States"
         ],
+        "countryCodes": [
+          "AR",
+          "US"
+        ],
+        "originCountryCodes": [
+          "AR"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish",
+          "English",
+          "Portuguese"
+        ],
         "directors": [
           "Dolores Fonzi"
         ],
@@ -2011,6 +2857,18 @@
         "countries": [
           "Argentina",
           "Switzerland"
+        ],
+        "countryCodes": [
+          "AR",
+          "CH"
+        ],
+        "originCountryCodes": [
+          "AR",
+          "CH"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
         ],
         "directors": [
           "Milagros Mumenthaler"
@@ -2041,6 +2899,18 @@
           "France",
           "United States"
         ],
+        "countryCodes": [
+          "FR",
+          "US"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "English",
+          "French"
+        ],
         "directors": [
           "Alice Winocour"
         ],
@@ -2070,6 +2940,18 @@
           "France",
           "United States"
         ],
+        "countryCodes": [
+          "FR",
+          "US"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "English",
+          "Yoruba"
+        ],
         "directors": [
           "Claire Denis"
         ],
@@ -2098,6 +2980,18 @@
         "countries": [
           "France",
           "Turkey"
+        ],
+        "countryCodes": [
+          "FR",
+          "TR"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French",
+          "English"
         ],
         "directors": [
           "Arnaud Desplechin"
@@ -2130,6 +3024,17 @@
           "Spain",
           "France"
         ],
+        "countryCodes": [
+          "ES",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "ES"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
+        ],
         "directors": [
           "Alauda Ruiz de Azúa"
         ],
@@ -2161,6 +3066,23 @@
           "Germany",
           "France"
         ],
+        "countryCodes": [
+          "CZ",
+          "PL",
+          "DE",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "CZ"
+        ],
+        "originalLanguage": "cs",
+        "spokenLanguages": [
+          "Czech",
+          "English",
+          "French",
+          "German",
+          "Polish"
+        ],
         "directors": [
           "Agnieszka Holland"
         ],
@@ -2191,6 +3113,24 @@
           "France",
           "Spain"
         ],
+        "countryCodes": [
+          "FR",
+          "ES"
+        ],
+        "originCountryCodes": [
+          "ES",
+          "FR"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Arabic",
+          "Catalan; Valencian",
+          "Spanish",
+          "French",
+          "Portuguese",
+          "Russian",
+          "Ukrainian"
+        ],
         "directors": [
           "José Luis Guerín"
         ],
@@ -2219,6 +3159,16 @@
         "countries": [
           "China"
         ],
+        "countryCodes": [
+          "CN"
+        ],
+        "originCountryCodes": [
+          "CN"
+        ],
+        "originalLanguage": "zh",
+        "spokenLanguages": [
+          "Chinese"
+        ],
         "directors": [
           "Qin Xiaoyu"
         ],
@@ -2246,6 +3196,17 @@
         "runtimeMin": 115,
         "countries": [
           "Spain"
+        ],
+        "countryCodes": [
+          "ES"
+        ],
+        "originCountryCodes": [
+          "ES"
+        ],
+        "originalLanguage": "eu",
+        "spokenLanguages": [
+          "Spanish",
+          "Basque"
         ],
         "directors": [
           "Aitor Arregi",
@@ -2277,6 +3238,18 @@
           "United States",
           "Hungary"
         ],
+        "countryCodes": [
+          "US",
+          "HU"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "German"
+        ],
         "directors": [
           "James Vanderbilt"
         ],
@@ -2305,6 +3278,16 @@
         "runtimeMin": 128,
         "countries": [
           "Japan"
+        ],
+        "countryCodes": [
+          "JP"
+        ],
+        "originCountryCodes": [
+          "JP"
+        ],
+        "originalLanguage": "ja",
+        "spokenLanguages": [
+          "Japanese"
         ],
         "directors": [
           "Yutaro Seki",
@@ -2338,6 +3321,20 @@
           "France",
           "Luxembourg"
         ],
+        "countryCodes": [
+          "BE",
+          "FR",
+          "LU"
+        ],
+        "originCountryCodes": [
+          "BE",
+          "FR",
+          "LU"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
+        ],
         "directors": [
           "Joachim Lafosse"
         ],
@@ -2367,6 +3364,17 @@
         "countries": [
           "Spain",
           "France"
+        ],
+        "countryCodes": [
+          "ES",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "ES"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
         ],
         "directors": [
           "Alberto Rodríguez"
@@ -2400,6 +3408,19 @@
           "Slovenia",
           "Croatia"
         ],
+        "countryCodes": [
+          "CZ",
+          "PL",
+          "SI",
+          "HR"
+        ],
+        "originCountryCodes": [
+          "CZ"
+        ],
+        "originalLanguage": "cs",
+        "spokenLanguages": [
+          "Czech"
+        ],
         "directors": [
           "Olmo Omerzu"
         ],
@@ -2432,6 +3453,26 @@
           "Serbia",
           "Germany"
         ],
+        "countryCodes": [
+          "BA",
+          "HR",
+          "NL",
+          "RS",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "BA",
+          "HR",
+          "DE",
+          "NL",
+          "RS"
+        ],
+        "originalLanguage": "sh",
+        "spokenLanguages": [
+          "Arabic",
+          "Serbo-Croatian",
+          "Slovenian"
+        ],
         "directors": [
           "Dane Komljen"
         ],
@@ -2460,6 +3501,19 @@
         "countries": [
           "Netherlands",
           "Germany"
+        ],
+        "countryCodes": [
+          "NL",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "DE",
+          "NL"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "Dutch; Flemish",
+          "German"
         ],
         "directors": [
           "Rosanne Pel"
@@ -2494,6 +3548,23 @@
           "Brazil",
           "United Kingdom"
         ],
+        "countryCodes": [
+          "RO",
+          "AT",
+          "CH",
+          "LU",
+          "BR",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "RO"
+        ],
+        "originalLanguage": "ro",
+        "spokenLanguages": [
+          "German",
+          "English",
+          "Romanian"
+        ],
         "directors": [
           "Radu Jude"
         ],
@@ -2524,6 +3595,18 @@
         "countries": [
           "Germany",
           "Georgia"
+        ],
+        "countryCodes": [
+          "DE",
+          "GE"
+        ],
+        "originCountryCodes": [
+          "GE"
+        ],
+        "originalLanguage": "ka",
+        "spokenLanguages": [
+          "English",
+          "Georgian"
         ],
         "directors": [
           "Alexandre Koberidze"
@@ -2559,6 +3642,27 @@
           "Slovenia",
           "Romania"
         ],
+        "countryCodes": [
+          "HR",
+          "IT",
+          "FR",
+          "GR",
+          "SI",
+          "RO"
+        ],
+        "originCountryCodes": [
+          "FR",
+          "HR",
+          "RO",
+          "SI",
+          "GR",
+          "IT"
+        ],
+        "originalLanguage": "hr",
+        "spokenLanguages": [
+          "Croatian",
+          "Spanish"
+        ],
         "directors": [
           "Hana Jušić"
         ],
@@ -2589,6 +3693,17 @@
         "runtimeMin": 75,
         "countries": [
           "Switzerland"
+        ],
+        "countryCodes": [
+          "CH"
+        ],
+        "originCountryCodes": [
+          "CH"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "German",
+          "French"
         ],
         "directors": [
           "Fabrice Aragno"
@@ -2621,6 +3736,22 @@
           "Canada",
           "Italy"
         ],
+        "countryCodes": [
+          "GB",
+          "FR",
+          "CA",
+          "IT"
+        ],
+        "originCountryCodes": [
+          "GB",
+          "FR",
+          "CA"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "Catalan; Valencian",
+          "English"
+        ],
         "directors": [
           "Ben Rivers"
         ],
@@ -2650,6 +3781,18 @@
         "runtimeMin": 139,
         "countries": [
           "France"
+        ],
+        "countryCodes": [
+          "FR"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "Arabic",
+          "English",
+          "French"
         ],
         "directors": [
           "Abdellatif Kechiche"
@@ -2684,6 +3827,22 @@
           "France",
           "Belgium"
         ],
+        "countryCodes": [
+          "IT",
+          "CH",
+          "FR",
+          "BE"
+        ],
+        "originCountryCodes": [
+          "BE",
+          "FR",
+          "IT",
+          "CH"
+        ],
+        "originalLanguage": "it",
+        "spokenLanguages": [
+          "Italian"
+        ],
         "directors": [
           "Nicole Bertani",
           "Valentina Bertani"
@@ -2712,6 +3871,18 @@
         "runtimeMin": 90,
         "countries": [
           "Germany"
+        ],
+        "countryCodes": [
+          "DE"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "German",
+          "Persian",
+          "Korean"
         ],
         "directors": [
           "Julian Radlmaier"
@@ -2745,6 +3916,20 @@
           "Spain",
           "Austria"
         ],
+        "countryCodes": [
+          "PT",
+          "FR",
+          "ES",
+          "AT"
+        ],
+        "originCountryCodes": [
+          "PT"
+        ],
+        "originalLanguage": "pt",
+        "spokenLanguages": [
+          "German",
+          "Portuguese"
+        ],
         "directors": [
           "Maureen Fazendeiro"
         ],
@@ -2776,6 +3961,21 @@
           "Latvia",
           "Lithuania",
           "Denmark"
+        ],
+        "countryCodes": [
+          "NO",
+          "FI",
+          "LV",
+          "LT",
+          "DK"
+        ],
+        "originCountryCodes": [
+          "NO"
+        ],
+        "originalLanguage": "no",
+        "spokenLanguages": [
+          "English",
+          "Norwegian"
         ],
         "directors": [
           "Janicke Askevold"
@@ -2809,6 +4009,24 @@
           "Spain",
           "Italy"
         ],
+        "countryCodes": [
+          "RO",
+          "RS",
+          "ES",
+          "IT"
+        ],
+        "originCountryCodes": [
+          "IT",
+          "RO",
+          "RS",
+          "ES"
+        ],
+        "originalLanguage": "ro",
+        "spokenLanguages": [
+          "English",
+          "Romanian",
+          "Serbian"
+        ],
         "directors": [
           "Ivana Mladenović"
         ],
@@ -2838,6 +4056,16 @@
         "countries": [
           "Lebanon"
         ],
+        "countryCodes": [
+          "LB"
+        ],
+        "originCountryCodes": [
+          "LB"
+        ],
+        "originalLanguage": "ar",
+        "spokenLanguages": [
+          "Arabic"
+        ],
         "directors": [
           "Abbas Fahdel"
         ],
@@ -2865,6 +4093,17 @@
         "runtimeMin": 89,
         "countries": [
           "Japan"
+        ],
+        "countryCodes": [
+          "JP"
+        ],
+        "originCountryCodes": [
+          "JP"
+        ],
+        "originalLanguage": "ja",
+        "spokenLanguages": [
+          "Korean",
+          "Japanese"
         ],
         "directors": [
           "Sho Miyake"
@@ -2895,6 +4134,21 @@
           "Austria",
           "Germany"
         ],
+        "countryCodes": [
+          "AT",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "DE",
+          "AT"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "Russian",
+          "Belarusian",
+          "English",
+          "Chinese"
+        ],
         "directors": [
           "Elsa Kremser",
           "Levin Peter"
@@ -2924,6 +4178,16 @@
         "runtimeMin": 106,
         "countries": [
           "Germany"
+        ],
+        "countryCodes": [
+          "DE"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "Arabic"
         ],
         "directors": [
           "Kamal Aljafari"
