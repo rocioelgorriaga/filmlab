@@ -1,0 +1,104 @@
+{
+ "filmId": "locarno-2026-nobody-s-violence",
+ "computedAt": "2026-12-10T23:57:51+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 10,
+ "palette": [
+  {
+   "hex": "#332d26",
+   "share": 0.297,
+   "chroma": 5.7
+  },
+  {
+   "hex": "#3e663f",
+   "share": 0.065,
+   "chroma": 28.5
+  },
+  {
+   "hex": "#4b5148",
+   "share": 0.175,
+   "chroma": 5.9
+  },
+  {
+   "hex": "#afc8d2",
+   "share": 0.115,
+   "chroma": 9.8
+  },
+  {
+   "hex": "#69766b",
+   "share": 0.121,
+   "chroma": 8.5
+  }
+ ],
+ "avgBrightness": 39.6,
+ "avgSaturation": 10.5,
+ "perStill": [
+  {
+   "file": "/c7VpvhplTTYuRZzY1AFVPqxdm3z.jpg",
+   "hex": "#322a22",
+   "brightness": 35.0,
+   "saturation": 9.2
+  },
+  {
+   "file": "/1gbfeEvKMLcXjZY6LHZGmRwCyT.jpg",
+   "hex": "#3d3730",
+   "brightness": 24.3,
+   "saturation": 6.7
+  },
+  {
+   "file": "/xeoqR0HpzFK3gBbgzhi1AXzgtaT.jpg",
+   "hex": "#9fcdc8",
+   "brightness": 54.7,
+   "saturation": 13.5
+  },
+  {
+   "file": "/naD4fsHe1pReLndziGSEDdY06QC.jpg",
+   "hex": "#2f251c",
+   "brightness": 20.7,
+   "saturation": 7.7
+  },
+  {
+   "file": "/1851RDlq21Ui6hjiCZNmeS0O9CB.jpg",
+   "hex": "#7eb0b7",
+   "brightness": 43.9,
+   "saturation": 10.8
+  },
+  {
+   "file": "/cxMVnQQMTz5UOUez2BG02cf8Ic9.jpg",
+   "hex": "#355d36",
+   "brightness": 44.1,
+   "saturation": 20.3
+  },
+  {
+   "file": "/xFkSFVq56ZYdB4NCmHiLpJR42J.jpg",
+   "hex": "#618a63",
+   "brightness": 36.8,
+   "saturation": 13.4
+  },
+  {
+   "file": "/oQBHTkquGJHWLn0YEizmPYhVhXJ.jpg",
+   "hex": "#95c7be",
+   "brightness": 34.5,
+   "saturation": 8.0
+  },
+  {
+   "file": "/xyPRxj2w1DGx4A5SekoCHLOK4CD.jpg",
+   "hex": "#afc8d2",
+   "brightness": 78.0,
+   "saturation": 10.1
+  },
+  {
+   "file": "/mkFaWaNoWSxCztWuaGk94RBP6HT.jpg",
+   "hex": "#302827",
+   "brightness": 23.8,
+   "saturation": 5.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1552242
+}

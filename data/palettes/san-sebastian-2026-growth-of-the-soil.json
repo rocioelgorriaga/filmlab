@@ -1,0 +1,88 @@
+{
+ "filmId": "san-sebastian-2026-growth-of-the-soil",
+ "computedAt": "2026-12-10T23:56:44+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#afc4cb",
+   "share": 0.191,
+   "chroma": 8.1
+  },
+  {
+   "hex": "#92a2aa",
+   "share": 0.185,
+   "chroma": 7.3
+  },
+  {
+   "hex": "#2f3f46",
+   "share": 0.125,
+   "chroma": 7.5
+  },
+  {
+   "hex": "#434b38",
+   "share": 0.077,
+   "chroma": 12.9
+  },
+  {
+   "hex": "#6f7e86",
+   "share": 0.114,
+   "chroma": 6.9
+  }
+ ],
+ "avgBrightness": 41.3,
+ "avgSaturation": 7.7,
+ "perStill": [
+  {
+   "file": "/m5faLAhaC7Nyb19e5gL4Et9sbu5.jpg",
+   "hex": "#92a4ad",
+   "brightness": 47.6,
+   "saturation": 7.1
+  },
+  {
+   "file": "/myyJfC0nnisAAlYiR2j7KWbLaPM.jpg",
+   "hex": "#92a3ab",
+   "brightness": 48.0,
+   "saturation": 6.6
+  },
+  {
+   "file": "/5bow3n7ZRAHB96bWPtMBqjm71U1.jpg",
+   "hex": "#abc0c9",
+   "brightness": 48.3,
+   "saturation": 7.0
+  },
+  {
+   "file": "/btd61h9GrhjCz44ckzZ7YvehK1a.jpg",
+   "hex": "#abc1ca",
+   "brightness": 46.9,
+   "saturation": 7.0
+  },
+  {
+   "file": "/ngL3BhNgkW4lLD4WmXp77RcNzZu.jpg",
+   "hex": "#888d6a",
+   "brightness": 43.7,
+   "saturation": 11.0
+  },
+  {
+   "file": "/lDAVmchgVSI4O3UaQXNb7Hnjab5.jpg",
+   "hex": "#313d35",
+   "brightness": 29.6,
+   "saturation": 9.1
+  },
+  {
+   "file": "/lkkvBK6GntXqSVQFJRPiwyyfc68.jpg",
+   "hex": "#30373a",
+   "brightness": 25.3,
+   "saturation": 5.9
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1729732
+}

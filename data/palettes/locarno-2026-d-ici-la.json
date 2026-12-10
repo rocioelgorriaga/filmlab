@@ -1,0 +1,52 @@
+{
+ "filmId": "locarno-2026-d-ici-la",
+ "computedAt": "2026-12-10T23:57:03+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#435329",
+   "share": 0.253,
+   "chroma": 26.1
+  },
+  {
+   "hex": "#2d351b",
+   "share": 0.262,
+   "chroma": 17.2
+  },
+  {
+   "hex": "#ae5e25",
+   "share": 0.058,
+   "chroma": 52.8
+  },
+  {
+   "hex": "#753a18",
+   "share": 0.086,
+   "chroma": 39.4
+  },
+  {
+   "hex": "#604d3c",
+   "share": 0.154,
+   "chroma": 14.6
+  }
+ ],
+ "avgBrightness": 34.7,
+ "avgSaturation": 25.3,
+ "perStill": [
+  {
+   "file": "/3GA2oX5TQ5uPsN2c8LiZ4ggenTn.jpg",
+   "hex": "#3a4724",
+   "brightness": 34.7,
+   "saturation": 25.3
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1728687
+}

@@ -1,0 +1,58 @@
+{
+ "filmId": "venice-2026-back-to-buenos-aires",
+ "computedAt": "2026-12-10T23:54:20+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#776e59",
+   "share": 0.241,
+   "chroma": 12.8
+  },
+  {
+   "hex": "#918e79",
+   "share": 0.163,
+   "chroma": 11.7
+  },
+  {
+   "hex": "#2c2a29",
+   "share": 0.233,
+   "chroma": 1.3
+  },
+  {
+   "hex": "#52524e",
+   "share": 0.144,
+   "chroma": 2.1
+  },
+  {
+   "hex": "#a9a4ac",
+   "share": 0.098,
+   "chroma": 4.5
+  }
+ ],
+ "avgBrightness": 29.1,
+ "avgSaturation": 6.1,
+ "perStill": [
+  {
+   "file": "/dvmsh2jUR1SkyLNWCaoQOI2y6uG.jpg",
+   "hex": "#282625",
+   "brightness": 26.0,
+   "saturation": 2.9
+  },
+  {
+   "file": "/fWUT5EdHR8hrhQG9CugHo7QTgA7.jpg",
+   "hex": "#776e58",
+   "brightness": 32.1,
+   "saturation": 9.3
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1597199
+}

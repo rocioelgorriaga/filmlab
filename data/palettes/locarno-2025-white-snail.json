@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2025-white-snail",
- "computedAt": "2026-12-10T23:37:52+00:00",
+ "computedAt": "2026-12-10T23:51:32+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,9 +10,9 @@
  "stills": 5,
  "palette": [
   {
-   "hex": "#e62372",
+   "hex": "#e62373",
    "share": 0.227,
-   "chroma": 72.6
+   "chroma": 72.5
   },
   {
    "hex": "#b07e5b",
@@ -36,7 +36,7 @@
   }
  ],
  "avgBrightness": 45.0,
- "avgSaturation": 26.7,
+ "avgSaturation": 26.6,
  "perStill": [
   {
    "file": "/yyYcLSIiFe8UHYaDAM1ah5IBt9Y.jpg",
@@ -48,7 +48,7 @@
    "file": "/cKMrlUKCLrOQ1X6v1mKKOOtuwm8.jpg",
    "hex": "#eb1c68",
    "brightness": 53.1,
-   "saturation": 71.1
+   "saturation": 71.0
   },
   {
    "file": "/kmWFDHupa9aOvnrbi5ClJypiGfa.jpg",

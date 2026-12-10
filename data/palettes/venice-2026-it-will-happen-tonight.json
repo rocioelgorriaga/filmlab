@@ -1,0 +1,58 @@
+{
+ "filmId": "venice-2026-it-will-happen-tonight",
+ "computedAt": "2026-12-10T23:54:54+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#633714",
+   "share": 0.145,
+   "chroma": 33.1
+  },
+  {
+   "hex": "#3e2614",
+   "share": 0.276,
+   "chroma": 18.4
+  },
+  {
+   "hex": "#8a6c4d",
+   "share": 0.137,
+   "chroma": 23.3
+  },
+  {
+   "hex": "#5c462f",
+   "share": 0.149,
+   "chroma": 18.4
+  },
+  {
+   "hex": "#9a4e56",
+   "share": 0.059,
+   "chroma": 34.2
+  }
+ ],
+ "avgBrightness": 18.6,
+ "avgSaturation": 13.4,
+ "perStill": [
+  {
+   "file": "/tNDCZxSvfSlst71Gz03OxS3fCaW.jpg",
+   "hex": "#753929",
+   "brightness": 24.8,
+   "saturation": 19.0
+  },
+  {
+   "file": "/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+   "hex": "#432918",
+   "brightness": 12.3,
+   "saturation": 7.9
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1499546
+}

@@ -1,0 +1,82 @@
+{
+ "filmId": "san-sebastian-2026-les-miserables",
+ "computedAt": "2026-12-10T23:56:47+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 6,
+ "palette": [
+  {
+   "hex": "#46372b",
+   "share": 0.181,
+   "chroma": 10.9
+  },
+  {
+   "hex": "#87634e",
+   "share": 0.092,
+   "chroma": 21.4
+  },
+  {
+   "hex": "#60584e",
+   "share": 0.175,
+   "chroma": 7.5
+  },
+  {
+   "hex": "#c9af8b",
+   "share": 0.074,
+   "chroma": 22.3
+  },
+  {
+   "hex": "#8d8777",
+   "share": 0.108,
+   "chroma": 9.8
+  }
+ ],
+ "avgBrightness": 32.8,
+ "avgSaturation": 9.4,
+ "perStill": [
+  {
+   "file": "/xf06i3TzigoXAXhEIbLNAto8svv.jpg",
+   "hex": "#d7af89",
+   "brightness": 39.6,
+   "saturation": 7.7
+  },
+  {
+   "file": "/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+   "hex": "#baa479",
+   "brightness": 42.3,
+   "saturation": 13.1
+  },
+  {
+   "file": "/lQQVChBZQoC3iirkn9U9gfFiDHJ.jpg",
+   "hex": "#7e523b",
+   "brightness": 34.1,
+   "saturation": 12.1
+  },
+  {
+   "file": "/n8rGUyk96OyS80LiEfNYkyyzaFj.jpg",
+   "hex": "#362d28",
+   "brightness": 31.4,
+   "saturation": 7.1
+  },
+  {
+   "file": "/dRiF9aLkQjPvjz9VTpOKY9mTEHg.jpg",
+   "hex": "#4e453f",
+   "brightness": 26.8,
+   "saturation": 7.0
+  },
+  {
+   "file": "/incZQ3l1pFgvmGNOEeHgedqhkET.jpg",
+   "hex": "#383422",
+   "brightness": 22.7,
+   "saturation": 9.5
+  }
+ ],
+ "warnings": [
+  "only 6 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1241803
+}

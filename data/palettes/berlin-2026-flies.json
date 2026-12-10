@@ -1,0 +1,98 @@
+{
+ "filmId": "berlin-2026-flies",
+ "computedAt": "2026-12-10T23:55:49+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#323232",
+   "share": 0.358,
+   "chroma": 0.2
+  },
+  {
+   "hex": "#70706f",
+   "share": 0.147,
+   "chroma": 0.2
+  },
+  {
+   "hex": "#555554",
+   "share": 0.143,
+   "chroma": 0.2
+  },
+  {
+   "hex": "#8a8a8a",
+   "share": 0.127,
+   "chroma": 0.2
+  },
+  {
+   "hex": "#a8a8a8",
+   "share": 0.098,
+   "chroma": 0.1
+  }
+ ],
+ "avgBrightness": 38.2,
+ "avgSaturation": 0.2,
+ "perStill": [
+  {
+   "file": "/ipnlu4R8O4XZjozLl5Ew3LXxw6j.jpg",
+   "hex": "#363636",
+   "brightness": 52.9,
+   "saturation": 0.0
+  },
+  {
+   "file": "/5Oh7vnclQbGbuH0scOq5KlHiWz3.jpg",
+   "hex": "#4e4e4e",
+   "brightness": 28.9,
+   "saturation": 0.0
+  },
+  {
+   "file": "/8HsrqxwF9w5haZRS7SGK3k4yztC.jpg",
+   "hex": "#cbcbcb",
+   "brightness": 56.0,
+   "saturation": 0.0
+  },
+  {
+   "file": "/xtJh3eGP3GfxwWekaYQMiarP9JI.jpg",
+   "hex": "#cecece",
+   "brightness": 36.3,
+   "saturation": 0.0
+  },
+  {
+   "file": "/r2Xnke7XldpgeBRcvy7XvEXiwax.jpg",
+   "hex": "#303030",
+   "brightness": 26.3,
+   "saturation": 0.0
+  },
+  {
+   "file": "/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
+   "hex": "#2f2f2f",
+   "brightness": 42.6,
+   "saturation": 0.0
+  },
+  {
+   "file": "/4iYwjP8BntVijSbrLb8M8K9Lt90.jpg",
+   "hex": "#2f302f",
+   "brightness": 25.7,
+   "saturation": 0.6
+  },
+  {
+   "file": "/9oyonRBAPEmzcYfF2CVQW40TgFY.jpg",
+   "hex": "#656565",
+   "brightness": 44.9,
+   "saturation": 0.0
+  },
+  {
+   "file": "/f5YnKdH9jEsfNrjayNbYqpNH2jT.jpg",
+   "hex": "#292927",
+   "brightness": 30.4,
+   "saturation": 1.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1437703
+}

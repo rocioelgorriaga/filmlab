@@ -1,0 +1,104 @@
+{
+ "filmId": "cannes-2026-nagi-notes",
+ "computedAt": "2026-12-10T23:53:02+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 10,
+ "palette": [
+  {
+   "hex": "#ae643d",
+   "share": 0.057,
+   "chroma": 43.6
+  },
+  {
+   "hex": "#613921",
+   "share": 0.075,
+   "chroma": 26.8
+  },
+  {
+   "hex": "#b7a28d",
+   "share": 0.118,
+   "chroma": 14.6
+  },
+  {
+   "hex": "#e3d3c8",
+   "share": 0.174,
+   "chroma": 8.4
+  },
+  {
+   "hex": "#4f483d",
+   "share": 0.165,
+   "chroma": 7.7
+  }
+ ],
+ "avgBrightness": 35.6,
+ "avgSaturation": 11.6,
+ "perStill": [
+  {
+   "file": "/sGO8XaTYMNuTVcKhAKA9dIgKV3v.jpg",
+   "hex": "#b06a4b",
+   "brightness": 33.4,
+   "saturation": 12.3
+  },
+  {
+   "file": "/BV629lCglUVfr8ggbASoycTs45.jpg",
+   "hex": "#8b3a1f",
+   "brightness": 28.4,
+   "saturation": 15.6
+  },
+  {
+   "file": "/huM5Y0T79em440iTFhTbpu8zVqy.jpg",
+   "hex": "#50453c",
+   "brightness": 19.7,
+   "saturation": 5.8
+  },
+  {
+   "file": "/4AMYBOsFe1vTlxo8JVcVCzjhIVF.jpg",
+   "hex": "#8f3d23",
+   "brightness": 40.2,
+   "saturation": 16.6
+  },
+  {
+   "file": "/9KUfIsy0z8TVGWkoZHnFvD0XIJt.jpg",
+   "hex": "#9b6f53",
+   "brightness": 25.3,
+   "saturation": 12.1
+  },
+  {
+   "file": "/vPJdVkaR01pIEZPRahaxfzqq5Mq.jpg",
+   "hex": "#f5cba9",
+   "brightness": 42.6,
+   "saturation": 16.7
+  },
+  {
+   "file": "/7wbJeHbi6maShUEajhuqMdlxOQv.jpg",
+   "hex": "#b1693f",
+   "brightness": 31.1,
+   "saturation": 13.7
+  },
+  {
+   "file": "/lnJ3R511iTJbQjemBole0MJDn6g.jpg",
+   "hex": "#544535",
+   "brightness": 24.9,
+   "saturation": 11.8
+  },
+  {
+   "file": "/ncZMCsw2fZdgyCff3C6CQBdnXxz.jpg",
+   "hex": "#e0d4cd",
+   "brightness": 54.6,
+   "saturation": 5.7
+  },
+  {
+   "file": "/kP3VoVBi5P9VCoVHeQteahVZbfn.jpg",
+   "hex": "#e5d9d3",
+   "brightness": 55.7,
+   "saturation": 5.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1448971
+}

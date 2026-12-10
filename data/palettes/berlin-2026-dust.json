@@ -1,0 +1,70 @@
+{
+ "filmId": "berlin-2026-dust",
+ "computedAt": "2026-12-10T23:55:31+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#b6805e",
+   "share": 0.088,
+   "chroma": 31.5
+  },
+  {
+   "hex": "#2c2a27",
+   "share": 0.318,
+   "chroma": 2.3
+  },
+  {
+   "hex": "#744a31",
+   "share": 0.057,
+   "chroma": 26.6
+  },
+  {
+   "hex": "#9998a2",
+   "share": 0.181,
+   "chroma": 5.6
+  },
+  {
+   "hex": "#424244",
+   "share": 0.226,
+   "chroma": 0.8
+  }
+ ],
+ "avgBrightness": 20.6,
+ "avgSaturation": 5.3,
+ "perStill": [
+  {
+   "file": "/en40FUtl1f7RlsCxqAOtL0aIeNa.jpg",
+   "hex": "#9897a2",
+   "brightness": 33.0,
+   "saturation": 4.9
+  },
+  {
+   "file": "/keLC4XT7sKVRYDvBKFfhJsLkhxO.jpg",
+   "hex": "#b67b5a",
+   "brightness": 16.6,
+   "saturation": 5.7
+  },
+  {
+   "file": "/dfipHWWE3d1lqWd1d6Sxo4qNC9L.jpg",
+   "hex": "#ba8255",
+   "brightness": 14.5,
+   "saturation": 5.6
+  },
+  {
+   "file": "/lSu1ZUYSWuzvwxiueHIADbyXrSB.jpg",
+   "hex": "#ae8263",
+   "brightness": 18.5,
+   "saturation": 4.8
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1001375
+}

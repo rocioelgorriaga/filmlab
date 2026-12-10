@@ -1,0 +1,146 @@
+{
+ "filmId": "cannes-2026-gentle-monster",
+ "computedAt": "2026-12-10T23:53:08+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 17,
+ "palette": [
+  {
+   "hex": "#834429",
+   "share": 0.105,
+   "chroma": 37.3
+  },
+  {
+   "hex": "#482c1d",
+   "share": 0.166,
+   "chroma": 18.7
+  },
+  {
+   "hex": "#ba8a5f",
+   "share": 0.072,
+   "chroma": 32.8
+  },
+  {
+   "hex": "#847258",
+   "share": 0.111,
+   "chroma": 17.4
+  },
+  {
+   "hex": "#8c9b94",
+   "share": 0.183,
+   "chroma": 6.7
+  }
+ ],
+ "avgBrightness": 26.8,
+ "avgSaturation": 11.5,
+ "perStill": [
+  {
+   "file": "/ldJGJ6Wy0hTMls2f0j6NTrXlUIF.jpg",
+   "hex": "#554f40",
+   "brightness": 32.7,
+   "saturation": 7.8
+  },
+  {
+   "file": "/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg",
+   "hex": "#7b4c2a",
+   "brightness": 12.0,
+   "saturation": 9.3
+  },
+  {
+   "file": "/bJsIZ6ruMzhs5z1MssENrRpb6uq.jpg",
+   "hex": "#bf936f",
+   "brightness": 12.8,
+   "saturation": 9.1
+  },
+  {
+   "file": "/tk6SAXhNNBBSwqz7itkbv0eoAFP.jpg",
+   "hex": "#953b26",
+   "brightness": 32.0,
+   "saturation": 9.1
+  },
+  {
+   "file": "/ozpCKXUhZjhH3mM6GzC5dnvXcSF.jpg",
+   "hex": "#662e19",
+   "brightness": 14.5,
+   "saturation": 11.9
+  },
+  {
+   "file": "/yU2vEPrGbaknyqISlrCu3s372hm.jpg",
+   "hex": "#622e19",
+   "brightness": 14.4,
+   "saturation": 11.9
+  },
+  {
+   "file": "/re7cXs5EyzZPM6OKrMjaLsjuAyV.jpg",
+   "hex": "#804f2c",
+   "brightness": 11.3,
+   "saturation": 8.9
+  },
+  {
+   "file": "/xmLuQ2MGHb4Ir0EXSzTTzWZTjQ2.jpg",
+   "hex": "#897360",
+   "brightness": 31.1,
+   "saturation": 13.8
+  },
+  {
+   "file": "/y1PKeqVYErDQFS11MBSbNLrKxLy.jpg",
+   "hex": "#c06f4b",
+   "brightness": 19.7,
+   "saturation": 20.3
+  },
+  {
+   "file": "/iuqlm6N7vkaxrhdNhOxIbkaC9TM.jpg",
+   "hex": "#a19a84",
+   "brightness": 48.1,
+   "saturation": 8.3
+  },
+  {
+   "file": "/tJoeLUwNrrQZrB0bWmDdhqZzXm0.jpg",
+   "hex": "#876b57",
+   "brightness": 29.3,
+   "saturation": 15.0
+  },
+  {
+   "file": "/8uzHRlHX9lCG3uMbc55txVMVtcr.jpg",
+   "hex": "#1a363e",
+   "brightness": 36.5,
+   "saturation": 10.2
+  },
+  {
+   "file": "/4qDrt4zUokokIjvs4JsDSXE5w63.jpg",
+   "hex": "#ddd7be",
+   "brightness": 45.4,
+   "saturation": 9.6
+  },
+  {
+   "file": "/tmhV4HHD2PZRNK2gZemMC1qwB40.jpg",
+   "hex": "#a4c2ba",
+   "brightness": 47.1,
+   "saturation": 12.4
+  },
+  {
+   "file": "/f1uaBe5Qj8N0Y5sJWZhESbnhxQK.jpg",
+   "hex": "#a35335",
+   "brightness": 19.6,
+   "saturation": 20.3
+  },
+  {
+   "file": "/67rEM2pQ7CZBTzqOZ2yNBV8F2wK.jpg",
+   "hex": "#4b2f23",
+   "brightness": 15.1,
+   "saturation": 7.5
+  },
+  {
+   "file": "/4m1t8QvJZ0YCbmtATmV7ND6TPxc.jpg",
+   "hex": "#76634b",
+   "brightness": 33.3,
+   "saturation": 10.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1473148
+}

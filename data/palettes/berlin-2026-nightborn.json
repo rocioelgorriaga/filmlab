@@ -1,0 +1,98 @@
+{
+ "filmId": "berlin-2026-nightborn",
+ "computedAt": "2026-12-10T23:56:19+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#232b2b",
+   "share": 0.332,
+   "chroma": 3.3
+  },
+  {
+   "hex": "#322b1d",
+   "share": 0.142,
+   "chroma": 10.5
+  },
+  {
+   "hex": "#3e3f37",
+   "share": 0.163,
+   "chroma": 5.2
+  },
+  {
+   "hex": "#5e5542",
+   "share": 0.094,
+   "chroma": 13.0
+  },
+  {
+   "hex": "#71898c",
+   "share": 0.103,
+   "chroma": 8.9
+  }
+ ],
+ "avgBrightness": 18.4,
+ "avgSaturation": 5.9,
+ "perStill": [
+  {
+   "file": "/s8ln7n1GWUqwg1uluLm1TUIJyxD.jpg",
+   "hex": "#19292e",
+   "brightness": 10.3,
+   "saturation": 4.8
+  },
+  {
+   "file": "/jVeYae744cR2ogx9ShQ3qXOcRiZ.jpg",
+   "hex": "#282c1d",
+   "brightness": 15.0,
+   "saturation": 8.3
+  },
+  {
+   "file": "/bvsW0a2Y16n5i1xa8EyFMDfujEB.jpg",
+   "hex": "#353129",
+   "brightness": 13.5,
+   "saturation": 4.9
+  },
+  {
+   "file": "/fL3TR0egj9GJCm0fsXC1Dj8gezW.jpg",
+   "hex": "#6b8489",
+   "brightness": 39.9,
+   "saturation": 7.8
+  },
+  {
+   "file": "/atWvVWgeTl1Ykz4EuBXaKB46Cnt.jpg",
+   "hex": "#292c27",
+   "brightness": 18.4,
+   "saturation": 5.1
+  },
+  {
+   "file": "/8TPbJgWDlPpwGKPNibJttvWALj.jpg",
+   "hex": "#3f3d36",
+   "brightness": 20.0,
+   "saturation": 5.6
+  },
+  {
+   "file": "/hsbuaWwvnDT5JPbyp4wpXPHsfRb.jpg",
+   "hex": "#202a2b",
+   "brightness": 13.9,
+   "saturation": 5.4
+  },
+  {
+   "file": "/x4SSW9nN4uWdr7ewJU5UzQkjc0M.jpg",
+   "hex": "#414038",
+   "brightness": 20.2,
+   "saturation": 5.6
+  },
+  {
+   "file": "/pbWcsV6G5pmY8f7GyLOHAYxDIWa.jpg",
+   "hex": "#20292a",
+   "brightness": 14.6,
+   "saturation": 5.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 964849
+}

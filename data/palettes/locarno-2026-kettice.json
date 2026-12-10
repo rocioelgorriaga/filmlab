@@ -1,0 +1,82 @@
+{
+ "filmId": "locarno-2026-kettice",
+ "computedAt": "2026-12-10T23:57:13+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 6,
+ "palette": [
+  {
+   "hex": "#25343c",
+   "share": 0.268,
+   "chroma": 7.8
+  },
+  {
+   "hex": "#3c2e22",
+   "share": 0.176,
+   "chroma": 11.3
+  },
+  {
+   "hex": "#625f51",
+   "share": 0.179,
+   "chroma": 8.6
+  },
+  {
+   "hex": "#614227",
+   "share": 0.075,
+   "chroma": 24.2
+  },
+  {
+   "hex": "#448489",
+   "share": 0.093,
+   "chroma": 19.5
+  }
+ ],
+ "avgBrightness": 28.2,
+ "avgSaturation": 10.8,
+ "perStill": [
+  {
+   "file": "/oQt9Lg9Dq9ykthMEBhK3bmiOtAN.jpg",
+   "hex": "#5b5346",
+   "brightness": 36.1,
+   "saturation": 12.4
+  },
+  {
+   "file": "/zzYWEqR6tZhE1NPQfavwtgDGnFp.jpg",
+   "hex": "#212b32",
+   "brightness": 25.8,
+   "saturation": 8.8
+  },
+  {
+   "file": "/xRVZtcK6ErzNnqNJKNdtam0f1ag.jpg",
+   "hex": "#273036",
+   "brightness": 25.9,
+   "saturation": 8.8
+  },
+  {
+   "file": "/5ZXEKRCb7R2H2qLdEWQrxuBxTlD.jpg",
+   "hex": "#3b2a19",
+   "brightness": 16.5,
+   "saturation": 10.2
+  },
+  {
+   "file": "/iujtLvuhj0BSfpyNuNzWZkspeDQ.jpg",
+   "hex": "#5f3b1c",
+   "brightness": 16.5,
+   "saturation": 10.2
+  },
+  {
+   "file": "/i6178WlBdCmlceTWRfQyD7L7Xq7.jpg",
+   "hex": "#c4a593",
+   "brightness": 48.1,
+   "saturation": 14.3
+  }
+ ],
+ "warnings": [
+  "only 6 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1401832
+}

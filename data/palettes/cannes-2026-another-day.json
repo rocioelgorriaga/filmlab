@@ -1,0 +1,98 @@
+{
+ "filmId": "cannes-2026-another-day",
+ "computedAt": "2026-12-10T23:52:43+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#245178",
+   "share": 0.125,
+   "chroma": 26.0
+  },
+  {
+   "hex": "#292d35",
+   "share": 0.324,
+   "chroma": 5.0
+  },
+  {
+   "hex": "#5c90b5",
+   "share": 0.084,
+   "chroma": 25.5
+  },
+  {
+   "hex": "#6d5844",
+   "share": 0.104,
+   "chroma": 15.8
+  },
+  {
+   "hex": "#9fc2de",
+   "share": 0.074,
+   "chroma": 18.5
+  }
+ ],
+ "avgBrightness": 35.2,
+ "avgSaturation": 12.5,
+ "perStill": [
+  {
+   "file": "/yLZCngaex5380FB6sEy6o10L9wN.jpg",
+   "hex": "#24628e",
+   "brightness": 46.2,
+   "saturation": 20.6
+  },
+  {
+   "file": "/xA6ifqckqJv04Ne7WjXL9wbAG69.jpg",
+   "hex": "#215d87",
+   "brightness": 46.2,
+   "saturation": 20.5
+  },
+  {
+   "file": "/pjz5AHdpm0b5sAIxPibuXmj0km1.jpg",
+   "hex": "#292b2b",
+   "brightness": 30.3,
+   "saturation": 5.7
+  },
+  {
+   "file": "/2uqzSwdazvuuMyRAEBvhK053zD2.jpg",
+   "hex": "#ccb479",
+   "brightness": 31.8,
+   "saturation": 11.9
+  },
+  {
+   "file": "/5wgccsh5yGHxU0cUtuXBakkb5W.jpg",
+   "hex": "#846853",
+   "brightness": 29.0,
+   "saturation": 10.3
+  },
+  {
+   "file": "/erbvsPuqM2YrZqG8l5byhSgco0m.jpg",
+   "hex": "#b977be",
+   "brightness": 26.2,
+   "saturation": 15.0
+  },
+  {
+   "file": "/utm2JqGbtJRnWshZavCWojbAsp0.jpg",
+   "hex": "#e1e3de",
+   "brightness": 47.9,
+   "saturation": 4.7
+  },
+  {
+   "file": "/iTLGqniiSYwI7OaYt5u0MNk0WSn.jpg",
+   "hex": "#182739",
+   "brightness": 24.0,
+   "saturation": 17.0
+  },
+  {
+   "file": "/ehb7yXLDvF0BHirzT6JOjyAqGNk.jpg",
+   "hex": "#807b66",
+   "brightness": 35.2,
+   "saturation": 6.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1507877
+}

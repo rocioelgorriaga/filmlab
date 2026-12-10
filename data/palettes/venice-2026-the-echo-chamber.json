@@ -1,0 +1,58 @@
+{
+ "filmId": "venice-2026-the-echo-chamber",
+ "computedAt": "2026-12-10T23:55:01+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#723623",
+   "share": 0.135,
+   "chroma": 34.6
+  },
+  {
+   "hex": "#402b18",
+   "share": 0.279,
+   "chroma": 17.1
+  },
+  {
+   "hex": "#624528",
+   "share": 0.164,
+   "chroma": 23.9
+  },
+  {
+   "hex": "#4d271a",
+   "share": 0.147,
+   "chroma": 23.2
+  },
+  {
+   "hex": "#915e39",
+   "share": 0.081,
+   "chroma": 33.8
+  }
+ ],
+ "avgBrightness": 19.1,
+ "avgSaturation": 14.8,
+ "perStill": [
+  {
+   "file": "/p5aV5XgiaXqpnjuUWFg2iDYBsVu.jpg",
+   "hex": "#48271c",
+   "brightness": 18.5,
+   "saturation": 14.0
+  },
+  {
+   "file": "/73zhCjhVg80kIotpaBFhs6vnXw0.jpg",
+   "hex": "#3e2814",
+   "brightness": 19.8,
+   "saturation": 15.7
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1576934
+}

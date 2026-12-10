@@ -1,0 +1,82 @@
+{
+ "filmId": "locarno-2026-far-from-the-trees",
+ "computedAt": "2026-12-10T23:57:16+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 6,
+ "palette": [
+  {
+   "hex": "#5991b7",
+   "share": 0.178,
+   "chroma": 26.7
+  },
+  {
+   "hex": "#51301d",
+   "share": 0.118,
+   "chroma": 22.4
+  },
+  {
+   "hex": "#2c2b23",
+   "share": 0.309,
+   "chroma": 6.0
+  },
+  {
+   "hex": "#35678e",
+   "share": 0.09,
+   "chroma": 26.6
+  },
+  {
+   "hex": "#4d5244",
+   "share": 0.161,
+   "chroma": 9.1
+  }
+ ],
+ "avgBrightness": 19.9,
+ "avgSaturation": 10.5,
+ "perStill": [
+  {
+   "file": "/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg",
+   "hex": "#5990b8",
+   "brightness": 45.4,
+   "saturation": 23.7
+  },
+  {
+   "file": "/7kX7eNLDk5Yx0kvAPB8CTvX4VR4.jpg",
+   "hex": "#262920",
+   "brightness": 12.1,
+   "saturation": 6.8
+  },
+  {
+   "file": "/y00O9DnHSHKU5FJXf91Udki88r6.jpg",
+   "hex": "#2b2c2c",
+   "brightness": 14.3,
+   "saturation": 4.1
+  },
+  {
+   "file": "/xXA7mH4qIBoDs0aY8d7L9QHyTAy.jpg",
+   "hex": "#222f19",
+   "brightness": 17.0,
+   "saturation": 9.2
+  },
+  {
+   "file": "/qGjNTBojm2D3CebtGyCUh4JNkgu.jpg",
+   "hex": "#3c2515",
+   "brightness": 10.5,
+   "saturation": 10.4
+  },
+  {
+   "file": "/jGUTQOUCKyJe5I6x6TLe2PPK2ea.jpg",
+   "hex": "#303331",
+   "brightness": 20.0,
+   "saturation": 9.1
+  }
+ ],
+ "warnings": [
+  "only 6 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1025391
+}

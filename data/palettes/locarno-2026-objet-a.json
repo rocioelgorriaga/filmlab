@@ -1,0 +1,104 @@
+{
+ "filmId": "locarno-2026-objet-a",
+ "computedAt": "2026-12-10T23:57:35+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 10,
+ "palette": [
+  {
+   "hex": "#9bb434",
+   "share": 0.09,
+   "chroma": 62.2
+  },
+  {
+   "hex": "#67260f",
+   "share": 0.119,
+   "chroma": 38.7
+  },
+  {
+   "hex": "#88663d",
+   "share": 0.113,
+   "chroma": 29.5
+  },
+  {
+   "hex": "#3a3020",
+   "share": 0.197,
+   "chroma": 11.8
+  },
+  {
+   "hex": "#62715f",
+   "share": 0.18,
+   "chroma": 12.5
+  }
+ ],
+ "avgBrightness": 37.1,
+ "avgSaturation": 18.5,
+ "perStill": [
+  {
+   "file": "/q8eaNs5RP35eQ8w54ILIB7wwYA7.jpg",
+   "hex": "#548e6d",
+   "brightness": 41.3,
+   "saturation": 18.7
+  },
+  {
+   "file": "/qhssCGMZNszwjFP6vcvr7KGo4bf.jpg",
+   "hex": "#a7b7a5",
+   "brightness": 38.3,
+   "saturation": 14.4
+  },
+  {
+   "file": "/8HlHShnOYUPgsnclmxZn6YwzVma.jpg",
+   "hex": "#93bbc0",
+   "brightness": 54.3,
+   "saturation": 12.3
+  },
+  {
+   "file": "/ie28DKS1X1n1lMetnP7bs6zmvy5.jpg",
+   "hex": "#96967d",
+   "brightness": 42.0,
+   "saturation": 8.4
+  },
+  {
+   "file": "/h6oDR3rGVq8PYPydS6XwhDiMRZg.jpg",
+   "hex": "#885a2e",
+   "brightness": 44.0,
+   "saturation": 16.2
+  },
+  {
+   "file": "/9sZb3c0I8MCzvfmOA8BDa2RSVYt.jpg",
+   "hex": "#6f4b39",
+   "brightness": 41.2,
+   "saturation": 9.4
+  },
+  {
+   "file": "/h51sE2bKBauecG1va1BpMYuhfKy.jpg",
+   "hex": "#540d04",
+   "brightness": 16.4,
+   "saturation": 30.8
+  },
+  {
+   "file": "/p8ssTiDky84hBV43vnVbioIpUcy.jpg",
+   "hex": "#716b25",
+   "brightness": 12.2,
+   "saturation": 9.4
+  },
+  {
+   "file": "/9ncXcjihNkte58QxUBoyzIL3ihQ.jpg",
+   "hex": "#6d3d14",
+   "brightness": 18.6,
+   "saturation": 14.8
+  },
+  {
+   "file": "/9rPK5CFTaU5cSDcT1eeaf2e3WeB.jpg",
+   "hex": "#9bb520",
+   "brightness": 63.2,
+   "saturation": 51.0
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1228841
+}

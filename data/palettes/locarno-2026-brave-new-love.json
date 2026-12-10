@@ -1,0 +1,64 @@
+{
+ "filmId": "locarno-2026-brave-new-love",
+ "computedAt": "2026-12-10T23:57:02+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#c99551",
+   "share": 0.136,
+   "chroma": 44.6
+  },
+  {
+   "hex": "#865639",
+   "share": 0.137,
+   "chroma": 30.3
+  },
+  {
+   "hex": "#897b55",
+   "share": 0.136,
+   "chroma": 22.8
+  },
+  {
+   "hex": "#dadcd6",
+   "share": 0.351,
+   "chroma": 3.2
+  },
+  {
+   "hex": "#bba286",
+   "share": 0.068,
+   "chroma": 18.9
+  }
+ ],
+ "avgBrightness": 62.0,
+ "avgSaturation": 18.4,
+ "perStill": [
+  {
+   "file": "/kBjUk1hZpf4TxrWaBwbRVabkjL7.jpg",
+   "hex": "#cf9854",
+   "brightness": 63.7,
+   "saturation": 19.0
+  },
+  {
+   "file": "/aFQsIazgynVuvBLCyjBnuxIzotO.jpg",
+   "hex": "#b98c50",
+   "brightness": 58.8,
+   "saturation": 16.7
+  },
+  {
+   "file": "/9QipbFpxQ6xcThjZQBdrhoWpK1N.jpg",
+   "hex": "#cf9953",
+   "brightness": 63.4,
+   "saturation": 19.4
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1605116
+}

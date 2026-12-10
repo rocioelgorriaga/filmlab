@@ -1,0 +1,98 @@
+{
+ "filmId": "cannes-2026-a-woman-s-life",
+ "computedAt": "2026-12-10T23:51:35+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#4a3321",
+   "share": 0.233,
+   "chroma": 17.8
+  },
+  {
+   "hex": "#6b3d23",
+   "share": 0.097,
+   "chroma": 29.8
+  },
+  {
+   "hex": "#896f54",
+   "share": 0.118,
+   "chroma": 19.9
+  },
+  {
+   "hex": "#32251d",
+   "share": 0.162,
+   "chroma": 9.1
+  },
+  {
+   "hex": "#d8d2c3",
+   "share": 0.115,
+   "chroma": 8.4
+  }
+ ],
+ "avgBrightness": 22.7,
+ "avgSaturation": 10.2,
+ "perStill": [
+  {
+   "file": "/rFST4zAaG20VSIxSvYO57nhkkV4.jpg",
+   "hex": "#3e2d1c",
+   "brightness": 13.8,
+   "saturation": 9.8
+  },
+  {
+   "file": "/kRj1Dod3w9DZSJV37GTp7WkzsVn.jpg",
+   "hex": "#623b2a",
+   "brightness": 20.0,
+   "saturation": 9.4
+  },
+  {
+   "file": "/6PcXGGCKHJuWroKho8HWhKu1qP1.jpg",
+   "hex": "#432b16",
+   "brightness": 15.0,
+   "saturation": 14.3
+  },
+  {
+   "file": "/4SEzanB0GFE1vWr0JN6Bmpe9SYW.jpg",
+   "hex": "#ba3d26",
+   "brightness": 35.5,
+   "saturation": 14.9
+  },
+  {
+   "file": "/c1MdZIXssG4IiFynyiul65Rm9NH.jpg",
+   "hex": "#a08472",
+   "brightness": 21.5,
+   "saturation": 6.7
+  },
+  {
+   "file": "/sfXhrnJJjOmD4pr1dhGutZ7l4Zo.jpg",
+   "hex": "#88593b",
+   "brightness": 18.8,
+   "saturation": 5.2
+  },
+  {
+   "file": "/4yxG6RR2aYbINURTFDIm8o3m9mE.jpg",
+   "hex": "#593c29",
+   "brightness": 46.5,
+   "saturation": 14.1
+  },
+  {
+   "file": "/5wpgAfHPn5tQyMh9p7WDf62604J.jpg",
+   "hex": "#452e23",
+   "brightness": 19.6,
+   "saturation": 7.9
+  },
+  {
+   "file": "/f93XumtsRLBIhGUJ8N2mODIW66E.jpg",
+   "hex": "#3a2c1d",
+   "brightness": 13.8,
+   "saturation": 9.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1258181
+}

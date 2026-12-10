@@ -1,0 +1,88 @@
+{
+ "filmId": "venice-2026-a-good-little-soldier",
+ "computedAt": "2026-12-10T23:54:23+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#a5c1c1",
+   "share": 0.184,
+   "chroma": 9.5
+  },
+  {
+   "hex": "#768a85",
+   "share": 0.156,
+   "chroma": 8.1
+  },
+  {
+   "hex": "#e7f3f3",
+   "share": 0.186,
+   "chroma": 4.1
+  },
+  {
+   "hex": "#725a48",
+   "share": 0.081,
+   "chroma": 16.1
+  },
+  {
+   "hex": "#495d5d",
+   "share": 0.132,
+   "chroma": 7.3
+  }
+ ],
+ "avgBrightness": 46.1,
+ "avgSaturation": 8.6,
+ "perStill": [
+  {
+   "file": "/4NNWt9lFG3VY6SnsttrT9Cph9Fm.jpg",
+   "hex": "#e9f5f5",
+   "brightness": 60.3,
+   "saturation": 7.2
+  },
+  {
+   "file": "/qGPdEISEiaRDe9pnbFVYyfFE2Yk.jpg",
+   "hex": "#ebf6f7",
+   "brightness": 57.3,
+   "saturation": 6.9
+  },
+  {
+   "file": "/2H7B2lkpGnoothAb0Al3Fui0oCX.jpg",
+   "hex": "#84adb1",
+   "brightness": 44.4,
+   "saturation": 9.9
+  },
+  {
+   "file": "/g897fuRZEb67EiFn3yuVEaWbHEy.jpg",
+   "hex": "#725c4a",
+   "brightness": 35.2,
+   "saturation": 8.1
+  },
+  {
+   "file": "/3ZphlMAnUwlIDocXRcvN4gZPAue.jpg",
+   "hex": "#79999c",
+   "brightness": 40.9,
+   "saturation": 8.0
+  },
+  {
+   "file": "/4RA6N0faD5Lt7JgrIaAvBeel6wB.jpg",
+   "hex": "#50392e",
+   "brightness": 42.0,
+   "saturation": 9.6
+  },
+  {
+   "file": "/lb24SOo16dfgrUoj2DH7mqYYWkb.jpg",
+   "hex": "#aecacc",
+   "brightness": 42.8,
+   "saturation": 10.6
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1430815
+}

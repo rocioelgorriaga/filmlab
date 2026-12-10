@@ -1,0 +1,58 @@
+{
+ "filmId": "venice-2026-the-fire-within-you",
+ "computedAt": "2026-12-10T23:54:23+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#7a3b0e",
+   "share": 0.198,
+   "chroma": 44.8
+  },
+  {
+   "hex": "#a86617",
+   "share": 0.099,
+   "chroma": 55.0
+  },
+  {
+   "hex": "#50240d",
+   "share": 0.139,
+   "chroma": 29.9
+  },
+  {
+   "hex": "#705530",
+   "share": 0.127,
+   "chroma": 26.5
+  },
+  {
+   "hex": "#3b2917",
+   "share": 0.202,
+   "chroma": 16.1
+  }
+ ],
+ "avgBrightness": 33.0,
+ "avgSaturation": 28.2,
+ "perStill": [
+  {
+   "file": "/ArRgIhvBRwHjVNYUh7acGpAaf1z.jpg",
+   "hex": "#705530",
+   "brightness": 40.6,
+   "saturation": 23.1
+  },
+  {
+   "file": "/5Y0j7detCvtlTJeiLYH9eEefIfT.jpg",
+   "hex": "#793b0e",
+   "brightness": 25.5,
+   "saturation": 33.4
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1632188
+}

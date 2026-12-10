@@ -1,0 +1,98 @@
+{
+ "filmId": "san-sebastian-2026-ghost-song",
+ "computedAt": "2026-12-10T23:56:25+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#c9bda1",
+   "share": 0.229,
+   "chroma": 15.8
+  },
+  {
+   "hex": "#09376b",
+   "share": 0.084,
+   "chroma": 34.7
+  },
+  {
+   "hex": "#45301c",
+   "share": 0.103,
+   "chroma": 17.2
+  },
+  {
+   "hex": "#222f2e",
+   "share": 0.219,
+   "chroma": 5.2
+  },
+  {
+   "hex": "#3d5a5a",
+   "share": 0.143,
+   "chroma": 9.9
+  }
+ ],
+ "avgBrightness": 30.5,
+ "avgSaturation": 12.7,
+ "perStill": [
+  {
+   "file": "/4M9osi8FJTc7dPGLFQlPPlGAVED.jpg",
+   "hex": "#53341b",
+   "brightness": 19.1,
+   "saturation": 12.1
+  },
+  {
+   "file": "/mWoaVdTwSalOuMX5ofkr7cV2LTC.jpg",
+   "hex": "#fbd587",
+   "brightness": 18.7,
+   "saturation": 17.1
+  },
+  {
+   "file": "/z8W6iDqbCOhRSaj6tXEHuFmzLqC.jpg",
+   "hex": "#212f2f",
+   "brightness": 24.7,
+   "saturation": 6.7
+  },
+  {
+   "file": "/uB3xBU715mYYbkZPVDM3f69yibJ.jpg",
+   "hex": "#5c6a76",
+   "brightness": 16.0,
+   "saturation": 5.1
+  },
+  {
+   "file": "/2fuefNloMMsRrBcQVQLvqJyfAYA.jpg",
+   "hex": "#265756",
+   "brightness": 28.9,
+   "saturation": 11.2
+  },
+  {
+   "file": "/kI9dpdUsExOYATRUBdpTTv2mqjN.jpg",
+   "hex": "#d8c2a5",
+   "brightness": 49.8,
+   "saturation": 11.0
+  },
+  {
+   "file": "/dN0ZXCaCrddMTjFn8RTWvEvB9hM.jpg",
+   "hex": "#063064",
+   "brightness": 15.9,
+   "saturation": 27.4
+  },
+  {
+   "file": "/t6zeToypqgRHWNvjYUXOGcu6iyL.jpg",
+   "hex": "#b2b39b",
+   "brightness": 47.0,
+   "saturation": 10.6
+  },
+  {
+   "file": "/7VUYvStMbI7FZEIIZ2AEDkMk5uq.jpg",
+   "hex": "#c2ad8d",
+   "brightness": 54.5,
+   "saturation": 13.0
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1447206
+}

@@ -1,0 +1,164 @@
+{
+ "filmId": "berlin-2026-rosebush-pruning",
+ "computedAt": "2026-12-10T23:56:06+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#453125",
+   "share": 0.211,
+   "chroma": 13.5
+  },
+  {
+   "hex": "#a97c57",
+   "share": 0.093,
+   "chroma": 29.9
+  },
+  {
+   "hex": "#37653a",
+   "share": 0.076,
+   "chroma": 30.8
+  },
+  {
+   "hex": "#6e2d22",
+   "share": 0.065,
+   "chroma": 34.7
+  },
+  {
+   "hex": "#7ea9cf",
+   "share": 0.091,
+   "chroma": 24.2
+  }
+ ],
+ "avgBrightness": 31.1,
+ "avgSaturation": 13.5,
+ "perStill": [
+  {
+   "file": "/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
+   "hex": "#472a20",
+   "brightness": 32.5,
+   "saturation": 15.2
+  },
+  {
+   "file": "/ztIGaREYM9DYqPchm2akfi11SLW.jpg",
+   "hex": "#785a4e",
+   "brightness": 20.9,
+   "saturation": 6.8
+  },
+  {
+   "file": "/zL9Lz6qiRCG9tBgnHq2XNxAPfcy.jpg",
+   "hex": "#7fabd6",
+   "brightness": 51.3,
+   "saturation": 18.1
+  },
+  {
+   "file": "/1PZ9MlHPlATHyXrxLjRPX1fvRug.jpg",
+   "hex": "#661a1c",
+   "brightness": 10.1,
+   "saturation": 9.5
+  },
+  {
+   "file": "/w3CDiJ5TXCK1gAEpVAOWc00ABS1.jpg",
+   "hex": "#4c453e",
+   "brightness": 16.0,
+   "saturation": 4.5
+  },
+  {
+   "file": "/hNTB2Sbk5zXgRsa8QekTz496i9F.jpg",
+   "hex": "#7facd6",
+   "brightness": 50.8,
+   "saturation": 17.6
+  },
+  {
+   "file": "/wjfPiogt8OLGtqntCKFrWfdBXlM.jpg",
+   "hex": "#5f3f34",
+   "brightness": 21.0,
+   "saturation": 6.7
+  },
+  {
+   "file": "/ceDIlpIjhvcwZNwVPWSbthJFiTj.jpg",
+   "hex": "#4c653b",
+   "brightness": 42.9,
+   "saturation": 14.4
+  },
+  {
+   "file": "/nrWgkKomBWdccqMW989DzVfNQ2.jpg",
+   "hex": "#7a3b2a",
+   "brightness": 13.8,
+   "saturation": 17.7
+  },
+  {
+   "file": "/v68e7YaQ2HLEd9xTfjP1YtlGclP.jpg",
+   "hex": "#4a3529",
+   "brightness": 15.6,
+   "saturation": 8.2
+  },
+  {
+   "file": "/dwF1atR2bhKytYrLrCW01UJhRiN.jpg",
+   "hex": "#553633",
+   "brightness": 24.2,
+   "saturation": 5.9
+  },
+  {
+   "file": "/i86sWLl9uHakogpLPbBPQ7fPFfy.jpg",
+   "hex": "#982026",
+   "brightness": 15.5,
+   "saturation": 16.6
+  },
+  {
+   "file": "/4Y7X3exMjMRlGsntrMJEeVw7dxe.jpg",
+   "hex": "#377342",
+   "brightness": 31.3,
+   "saturation": 19.5
+  },
+  {
+   "file": "/lKPQpQXiw9ogxmSBiCkt5GIALBC.jpg",
+   "hex": "#b78149",
+   "brightness": 22.2,
+   "saturation": 14.1
+  },
+  {
+   "file": "/sEhZmususUFJOdtkpULJcAOHISA.jpg",
+   "hex": "#817652",
+   "brightness": 36.4,
+   "saturation": 18.1
+  },
+  {
+   "file": "/pe9iOJ4TFC4K9tpjrM24UUh2Vkx.jpg",
+   "hex": "#7e714f",
+   "brightness": 33.3,
+   "saturation": 17.5
+  },
+  {
+   "file": "/lNme5UoukvHHvDlahJrLcclzILY.jpg",
+   "hex": "#084011",
+   "brightness": 44.5,
+   "saturation": 20.7
+  },
+  {
+   "file": "/hG6E6tmHaL7gwJTlDFFw10KZmBc.jpg",
+   "hex": "#12463f",
+   "brightness": 46.7,
+   "saturation": 17.6
+  },
+  {
+   "file": "/wXI79Wmjrx2V3zPT8aZ7odnl12N.jpg",
+   "hex": "#462a1f",
+   "brightness": 32.3,
+   "saturation": 15.2
+  },
+  {
+   "file": "/204xw8dtDDuwLXjqDp3EqEtHkk1.jpg",
+   "hex": "#f1e2da",
+   "brightness": 60.2,
+   "saturation": 6.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1130948
+}

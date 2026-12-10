@@ -1,0 +1,58 @@
+{
+ "filmId": "san-sebastian-2026-what-remains",
+ "computedAt": "2026-12-10T23:56:29+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#6a95ab",
+   "share": 0.278,
+   "chroma": 18.0
+  },
+  {
+   "hex": "#5c7a87",
+   "share": 0.193,
+   "chroma": 12.4
+  },
+  {
+   "hex": "#302a25",
+   "share": 0.216,
+   "chroma": 4.8
+  },
+  {
+   "hex": "#5d3d25",
+   "share": 0.058,
+   "chroma": 22.8
+  },
+  {
+   "hex": "#665448",
+   "share": 0.077,
+   "chroma": 11.1
+  }
+ ],
+ "avgBrightness": 33.4,
+ "avgSaturation": 10.6,
+ "perStill": [
+  {
+   "file": "/p4p3WUaZACG7NDJpjsQbBl2XkUN.jpg",
+   "hex": "#312a24",
+   "brightness": 20.8,
+   "saturation": 8.3
+  },
+  {
+   "file": "/64YrebouhFqV7uWuIQEAj6z1ZDX.jpg",
+   "hex": "#6591a5",
+   "brightness": 46.0,
+   "saturation": 12.9
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1666153
+}

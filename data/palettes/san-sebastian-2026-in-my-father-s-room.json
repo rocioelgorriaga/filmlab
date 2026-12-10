@@ -1,0 +1,88 @@
+{
+ "filmId": "san-sebastian-2026-in-my-father-s-room",
+ "computedAt": "2026-12-10T23:56:52+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#6b9959",
+   "share": 0.054,
+   "chroma": 39.7
+  },
+  {
+   "hex": "#9fa194",
+   "share": 0.224,
+   "chroma": 6.7
+  },
+  {
+   "hex": "#6b614a",
+   "share": 0.113,
+   "chroma": 14.9
+  },
+  {
+   "hex": "#34332a",
+   "share": 0.169,
+   "chroma": 5.8
+  },
+  {
+   "hex": "#335b3a",
+   "share": 0.052,
+   "chroma": 26.1
+  }
+ ],
+ "avgBrightness": 45.5,
+ "avgSaturation": 10.3,
+ "perStill": [
+  {
+   "file": "/1GesAIS8yJh8ind31plRcJY5Bfk.jpg",
+   "hex": "#5b5c49",
+   "brightness": 38.1,
+   "saturation": 8.9
+  },
+  {
+   "file": "/vJinbnolg6dDf7hZpbRjYr48NoC.jpg",
+   "hex": "#2c2c22",
+   "brightness": 35.7,
+   "saturation": 7.4
+  },
+  {
+   "file": "/2rTzRJPSy4iCDi7DVgv3LJoEyQ6.jpg",
+   "hex": "#b2b9b6",
+   "brightness": 56.0,
+   "saturation": 6.2
+  },
+  {
+   "file": "/zCKNeA0nGf5rsG8JTvqCRbaj15t.jpg",
+   "hex": "#659049",
+   "brightness": 45.8,
+   "saturation": 18.5
+  },
+  {
+   "file": "/eemQhVzXlSON29QtXc0KoPC2iLG.jpg",
+   "hex": "#6d5337",
+   "brightness": 35.3,
+   "saturation": 8.3
+  },
+  {
+   "file": "/417ZajpUA6ldoNcQbaIiq3Eh16p.jpg",
+   "hex": "#e6e5e0",
+   "brightness": 57.4,
+   "saturation": 6.3
+  },
+  {
+   "file": "/smIcnSak0FmJz0XVAo1yQCj5Z0L.jpg",
+   "hex": "#6c9e68",
+   "brightness": 50.2,
+   "saturation": 16.6
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1739413
+}

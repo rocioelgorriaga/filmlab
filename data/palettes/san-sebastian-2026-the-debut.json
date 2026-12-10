@@ -1,0 +1,152 @@
+{
+ "filmId": "san-sebastian-2026-the-debut",
+ "computedAt": "2026-12-10T23:56:35+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 18,
+ "palette": [
+  {
+   "hex": "#553221",
+   "share": 0.201,
+   "chroma": 22.4
+  },
+  {
+   "hex": "#2f2b25",
+   "share": 0.275,
+   "chroma": 5.0
+  },
+  {
+   "hex": "#7f6f56",
+   "share": 0.119,
+   "chroma": 16.3
+  },
+  {
+   "hex": "#c0b7a1",
+   "share": 0.088,
+   "chroma": 12.4
+  },
+  {
+   "hex": "#4c4e4e",
+   "share": 0.164,
+   "chroma": 0.3
+  }
+ ],
+ "avgBrightness": 26.8,
+ "avgSaturation": 11.2,
+ "perStill": [
+  {
+   "file": "/8dWh1XO4CrDCG7d7X5A6v5ETKot.jpg",
+   "hex": "#c8d6d8",
+   "brightness": 48.7,
+   "saturation": 7.7
+  },
+  {
+   "file": "/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
+   "hex": "#784622",
+   "brightness": 10.4,
+   "saturation": 8.0
+  },
+  {
+   "file": "/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg",
+   "hex": "#592606",
+   "brightness": 22.2,
+   "saturation": 14.1
+  },
+  {
+   "file": "/ebGTlQygbCgnjA8sECPMbMmjIpc.jpg",
+   "hex": "#442813",
+   "brightness": 23.5,
+   "saturation": 14.3
+  },
+  {
+   "file": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+   "hex": "#c0080f",
+   "brightness": 29.3,
+   "saturation": 28.4
+  },
+  {
+   "file": "/qayqojQ8JF1ldCI4HOc3Ho9AY2S.jpg",
+   "hex": "#77674c",
+   "brightness": 23.4,
+   "saturation": 8.7
+  },
+  {
+   "file": "/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
+   "hex": "#37261f",
+   "brightness": 30.2,
+   "saturation": 10.3
+  },
+  {
+   "file": "/qLHmL3y2M82dhBoS1ZYHmT7nYxv.jpg",
+   "hex": "#4f3e31",
+   "brightness": 21.6,
+   "saturation": 7.5
+  },
+  {
+   "file": "/zfxy9FkHaBRijzpZONz0icvvd0R.jpg",
+   "hex": "#c10b10",
+   "brightness": 29.2,
+   "saturation": 28.0
+  },
+  {
+   "file": "/qYb3ayuG8Z4FEGqV0hn0BukhmKc.jpg",
+   "hex": "#393329",
+   "brightness": 30.3,
+   "saturation": 8.2
+  },
+  {
+   "file": "/kSYMh9Mbx6X9jGZlorslsJ1rWKz.jpg",
+   "hex": "#7e4121",
+   "brightness": 30.1,
+   "saturation": 12.7
+  },
+  {
+   "file": "/vMgVNBCnOVJAgnfPE4PUtiGVNSp.jpg",
+   "hex": "#352b24",
+   "brightness": 31.7,
+   "saturation": 7.9
+  },
+  {
+   "file": "/jbqPBpxd2Dw8fwtTnnaBQIVIfiA.jpg",
+   "hex": "#312915",
+   "brightness": 7.1,
+   "saturation": 5.3
+  },
+  {
+   "file": "/zROmxR3ho57pJdxum4xGaWl5IDp.jpg",
+   "hex": "#46381d",
+   "brightness": 17.0,
+   "saturation": 10.0
+  },
+  {
+   "file": "/ba5aQI7QDZE1rDfHguh7wb8iNKP.jpg",
+   "hex": "#3a332f",
+   "brightness": 35.6,
+   "saturation": 6.7
+  },
+  {
+   "file": "/RJXfrFEGLHyN1s59S6uXG6FHX6.jpg",
+   "hex": "#c5c1ac",
+   "brightness": 53.2,
+   "saturation": 9.0
+  },
+  {
+   "file": "/uTaM60r91sghwppFpCMueQbDTbZ.jpg",
+   "hex": "#352b1f",
+   "brightness": 22.7,
+   "saturation": 7.4
+  },
+  {
+   "file": "/3F5UozgnrDsouiDUAfHUQHczVVY.jpg",
+   "hex": "#6c442c",
+   "brightness": 15.7,
+   "saturation": 7.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1391239
+}

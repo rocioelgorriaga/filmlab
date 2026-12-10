@@ -1,0 +1,70 @@
+{
+ "filmId": "locarno-2026-the-riverbank",
+ "computedAt": "2026-12-10T23:56:59+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#b84d49",
+   "share": 0.131,
+   "chroma": 49.7
+  },
+  {
+   "hex": "#6c2e28",
+   "share": 0.15,
+   "chroma": 31.8
+  },
+  {
+   "hex": "#3d2722",
+   "share": 0.207,
+   "chroma": 12.5
+  },
+  {
+   "hex": "#1e6590",
+   "share": 0.077,
+   "chroma": 30.0
+  },
+  {
+   "hex": "#12313f",
+   "share": 0.157,
+   "chroma": 12.7
+  }
+ ],
+ "avgBrightness": 18.4,
+ "avgSaturation": 14.8,
+ "perStill": [
+  {
+   "file": "/id5rKImunbsVa9CZNVt7zMmLKe3.jpg",
+   "hex": "#362a26",
+   "brightness": 11.6,
+   "saturation": 6.6
+  },
+  {
+   "file": "/miJnaYKNU2iDMlWNXgIU70SM57y.jpg",
+   "hex": "#112c25",
+   "brightness": 13.7,
+   "saturation": 8.3
+  },
+  {
+   "file": "/qPt45aniIwdFPPSVu10Y8scUcXY.jpg",
+   "hex": "#b64845",
+   "brightness": 35.1,
+   "saturation": 32.2
+  },
+  {
+   "file": "/osApjjgh47zUV4NtxfDNX2T4w3A.jpg",
+   "hex": "#034675",
+   "brightness": 13.4,
+   "saturation": 12.1
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1405205
+}

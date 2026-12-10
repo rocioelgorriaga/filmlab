@@ -1,0 +1,98 @@
+{
+ "filmId": "venice-2026-a-bit-of-light",
+ "computedAt": "2026-12-10T23:54:19+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#5a6a35",
+   "share": 0.112,
+   "chroma": 31.5
+  },
+  {
+   "hex": "#5a513d",
+   "share": 0.187,
+   "chroma": 13.4
+  },
+  {
+   "hex": "#8c7759",
+   "share": 0.113,
+   "chroma": 19.9
+  },
+  {
+   "hex": "#412c1b",
+   "share": 0.133,
+   "chroma": 16.4
+  },
+  {
+   "hex": "#283919",
+   "share": 0.091,
+   "chroma": 22.1
+  }
+ ],
+ "avgBrightness": 31.0,
+ "avgSaturation": 12.9,
+ "perStill": [
+  {
+   "file": "/kpXBFnbHvEe99vQfhn0TDZW47LU.jpg",
+   "hex": "#1f3113",
+   "brightness": 26.3,
+   "saturation": 13.5
+  },
+  {
+   "file": "/y4LMF8otMNmCe1PzJ09sokcBXg8.jpg",
+   "hex": "#6a573a",
+   "brightness": 45.2,
+   "saturation": 12.8
+  },
+  {
+   "file": "/4szRcTjurh9SvF8sMSTBZB5gBvs.jpg",
+   "hex": "#1f3113",
+   "brightness": 27.8,
+   "saturation": 14.8
+  },
+  {
+   "file": "/mJaX8cu1qXCq5cRc7F0xP7YlPFS.jpg",
+   "hex": "#87795d",
+   "brightness": 45.2,
+   "saturation": 12.8
+  },
+  {
+   "file": "/nYmesmANyryFLdoUdcKHIY2oyMM.jpg",
+   "hex": "#5a5041",
+   "brightness": 28.3,
+   "saturation": 7.9
+  },
+  {
+   "file": "/y6mbLUnfXzuqgC2lKzo8MM6vp2R.jpg",
+   "hex": "#57431d",
+   "brightness": 11.5,
+   "saturation": 7.6
+  },
+  {
+   "file": "/cvRpWr3FHJdHnuO3e12adH2LgLt.jpg",
+   "hex": "#3c4d49",
+   "brightness": 34.9,
+   "saturation": 9.3
+  },
+  {
+   "file": "/eHs2EzyvgPJtIsQvL2YSCHsK4yF.jpg",
+   "hex": "#614d39",
+   "brightness": 24.6,
+   "saturation": 13.1
+  },
+  {
+   "file": "/pOqpwj4fw1ZfrJKBqbdB7W1h5Wg.jpg",
+   "hex": "#4d5b2c",
+   "brightness": 35.0,
+   "saturation": 24.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1736490
+}

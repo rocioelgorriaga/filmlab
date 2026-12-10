@@ -1,0 +1,76 @@
+{
+ "filmId": "berlin-2026-the-loneliest-man-in-town",
+ "computedAt": "2026-12-10T23:56:10+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#744f27",
+   "share": 0.134,
+   "chroma": 31.2
+  },
+  {
+   "hex": "#7c1e11",
+   "share": 0.061,
+   "chroma": 50.3
+  },
+  {
+   "hex": "#432e20",
+   "share": 0.227,
+   "chroma": 14.8
+  },
+  {
+   "hex": "#3d512e",
+   "share": 0.084,
+   "chroma": 23.4
+  },
+  {
+   "hex": "#a39576",
+   "share": 0.086,
+   "chroma": 18.5
+  }
+ ],
+ "avgBrightness": 30.9,
+ "avgSaturation": 14.4,
+ "perStill": [
+  {
+   "file": "/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
+   "hex": "#354c25",
+   "brightness": 50.4,
+   "saturation": 13.4
+  },
+  {
+   "file": "/sNfzZw6UZgoBhSI8YUkXOcgzmFP.jpg",
+   "hex": "#76180e",
+   "brightness": 16.2,
+   "saturation": 21.6
+  },
+  {
+   "file": "/tJ47TesiaKuNDuytcBCGEZ5dyAj.jpg",
+   "hex": "#9a693e",
+   "brightness": 39.7,
+   "saturation": 9.9
+  },
+  {
+   "file": "/zeDYPzldn22WfFsnTfuBkCCFJIZ.jpg",
+   "hex": "#382f26",
+   "brightness": 24.2,
+   "saturation": 7.4
+  },
+  {
+   "file": "/t8eD5spBDqHyufHjG275skXboyp.jpg",
+   "hex": "#67451c",
+   "brightness": 23.9,
+   "saturation": 19.9
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1426957
+}

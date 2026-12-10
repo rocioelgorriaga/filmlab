@@ -1,0 +1,92 @@
+{
+ "filmId": "berlin-2026-soumsoum-the-night-of-the-stars",
+ "computedAt": "2026-12-10T23:56:09+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#bc9d49",
+   "share": 0.139,
+   "chroma": 45.3
+  },
+  {
+   "hex": "#84522e",
+   "share": 0.185,
+   "chroma": 33.9
+  },
+  {
+   "hex": "#402c1a",
+   "share": 0.288,
+   "chroma": 17.0
+  },
+  {
+   "hex": "#49347b",
+   "share": 0.068,
+   "chroma": 46.3
+  },
+  {
+   "hex": "#675b15",
+   "share": 0.086,
+   "chroma": 38.8
+  }
+ ],
+ "avgBrightness": 36.6,
+ "avgSaturation": 26.7,
+ "perStill": [
+  {
+   "file": "/2gwrEpV0YZI73nLjPD6E9urdHz.jpg",
+   "hex": "#3c2815",
+   "brightness": 19.9,
+   "saturation": 17.8
+  },
+  {
+   "file": "/fxkLM5xW7wl81FJCHWU0aeDgyO3.jpg",
+   "hex": "#50321e",
+   "brightness": 21.6,
+   "saturation": 17.9
+  },
+  {
+   "file": "/5u2rcM3QRlRYP6caBN6vZabvxEj.jpg",
+   "hex": "#423281",
+   "brightness": 44.9,
+   "saturation": 39.3
+  },
+  {
+   "file": "/z4beQtZIZ7oUaqb6VK1atGBtszd.jpg",
+   "hex": "#ac9c17",
+   "brightness": 42.2,
+   "saturation": 33.6
+  },
+  {
+   "file": "/iy6wT5B7fGREcrTs2HNylHz3skO.jpg",
+   "hex": "#832a31",
+   "brightness": 55.4,
+   "saturation": 24.8
+  },
+  {
+   "file": "/y0wxDxIFvRRWLr91uP3HV9sJvLp.jpg",
+   "hex": "#8b5325",
+   "brightness": 22.4,
+   "saturation": 22.8
+  },
+  {
+   "file": "/7zkOuHHrAZpijK0ABqtnIJzSVBp.jpg",
+   "hex": "#744023",
+   "brightness": 47.9,
+   "saturation": 28.3
+  },
+  {
+   "file": "/pt6eazSsA0MZyxNbvqkMy22Pa3E.jpg",
+   "hex": "#92821c",
+   "brightness": 38.2,
+   "saturation": 29.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1376457
+}

@@ -1,0 +1,64 @@
+{
+ "filmId": "venice-2026-bucking-fastard",
+ "computedAt": "2026-12-10T23:54:26+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#8f401c",
+   "share": 0.102,
+   "chroma": 47.8
+  },
+  {
+   "hex": "#ba642d",
+   "share": 0.073,
+   "chroma": 54.6
+  },
+  {
+   "hex": "#693521",
+   "share": 0.098,
+   "chroma": 31.2
+  },
+  {
+   "hex": "#40221a",
+   "share": 0.122,
+   "chroma": 17.8
+  },
+  {
+   "hex": "#9a8c82",
+   "share": 0.125,
+   "chroma": 8.2
+  }
+ ],
+ "avgBrightness": 26.6,
+ "avgSaturation": 12.8,
+ "perStill": [
+  {
+   "file": "/cnuB1HfYzdAt3s5DbZybFsPuJ.jpg",
+   "hex": "#98411c",
+   "brightness": 23.9,
+   "saturation": 27.0
+  },
+  {
+   "file": "/8OiUhMNnwfOA5pIMEqZIcX8zR0S.jpg",
+   "hex": "#8c5e4c",
+   "brightness": 27.2,
+   "saturation": 6.9
+  },
+  {
+   "file": "/tev7TFpAzuo099gFezxvmWQCJN8.jpg",
+   "hex": "#d2dbe2",
+   "brightness": 28.6,
+   "saturation": 4.5
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1429713
+}

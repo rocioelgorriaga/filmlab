@@ -1,0 +1,92 @@
+{
+ "filmId": "berlin-2026-we-are-all-strangers",
+ "computedAt": "2026-12-10T23:56:15+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#253130",
+   "share": 0.356,
+   "chroma": 4.9
+  },
+  {
+   "hex": "#413328",
+   "share": 0.173,
+   "chroma": 10.8
+  },
+  {
+   "hex": "#756750",
+   "share": 0.113,
+   "chroma": 15.1
+  },
+  {
+   "hex": "#3b5454",
+   "share": 0.147,
+   "chroma": 9.2
+  },
+  {
+   "hex": "#5e3136",
+   "share": 0.053,
+   "chroma": 21.9
+  }
+ ],
+ "avgBrightness": 26.0,
+ "avgSaturation": 10.3,
+ "perStill": [
+  {
+   "file": "/3UpJ29Oj4ICFOw3hcvRtBPVkO15.jpg",
+   "hex": "#263533",
+   "brightness": 24.6,
+   "saturation": 8.3
+  },
+  {
+   "file": "/abVlmOXtnCQNxIUbGLie4LywfZr.jpg",
+   "hex": "#293334",
+   "brightness": 16.4,
+   "saturation": 7.8
+  },
+  {
+   "file": "/9xGnS3dtcSUm5YTbxXAqqeLMcp2.jpg",
+   "hex": "#412d21",
+   "brightness": 29.8,
+   "saturation": 11.0
+  },
+  {
+   "file": "/xfBMECH7fVL7GsFxOBivr1ABkbl.jpg",
+   "hex": "#647d82",
+   "brightness": 32.8,
+   "saturation": 13.6
+  },
+  {
+   "file": "/x6MWyE9VM9ih1BvW3pciN32RNIF.jpg",
+   "hex": "#5e343a",
+   "brightness": 23.4,
+   "saturation": 10.1
+  },
+  {
+   "file": "/6Li6JClbfYtXwJ1J7H35UHvisbT.jpg",
+   "hex": "#253230",
+   "brightness": 23.4,
+   "saturation": 7.8
+  },
+  {
+   "file": "/rD2XA0HqUKpDiYTs9TMmlXZ1iZo.jpg",
+   "hex": "#402d21",
+   "brightness": 27.7,
+   "saturation": 10.8
+  },
+  {
+   "file": "/tvcv2KkpJ9diCEMr99iaEVcKYrn.jpg",
+   "hex": "#253b68",
+   "brightness": 29.9,
+   "saturation": 12.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 884692
+}

@@ -1,0 +1,88 @@
+{
+ "filmId": "venice-2026-a-place-to-heal",
+ "computedAt": "2026-12-10T23:54:28+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#d0ceb8",
+   "share": 0.213,
+   "chroma": 11.8
+  },
+  {
+   "hex": "#7c583f",
+   "share": 0.108,
+   "chroma": 23.5
+  },
+  {
+   "hex": "#aa906d",
+   "share": 0.084,
+   "chroma": 22.2
+  },
+  {
+   "hex": "#314553",
+   "share": 0.134,
+   "chroma": 10.7
+  },
+  {
+   "hex": "#524336",
+   "share": 0.113,
+   "chroma": 11.7
+  }
+ ],
+ "avgBrightness": 33.6,
+ "avgSaturation": 10.2,
+ "perStill": [
+  {
+   "file": "/GWr6kRbEGppdbGH1huSl0HfV83.jpg",
+   "hex": "#cfccb0",
+   "brightness": 38.2,
+   "saturation": 12.5
+  },
+  {
+   "file": "/geo3crniUBOvlzKeGbTZlfCfkH.jpg",
+   "hex": "#546b6c",
+   "brightness": 30.4,
+   "saturation": 10.1
+  },
+  {
+   "file": "/3gfkR6iequ0AP7RLqvxFVPToinc.jpg",
+   "hex": "#ccc9ad",
+   "brightness": 38.2,
+   "saturation": 12.6
+  },
+  {
+   "file": "/gR1dMgQ9glZgpq1L0f1riAr1esg.jpg",
+   "hex": "#674f35",
+   "brightness": 47.0,
+   "saturation": 11.5
+  },
+  {
+   "file": "/44ioMrSaz274DCZnHP6RTIhplnL.jpg",
+   "hex": "#038db6",
+   "brightness": 18.8,
+   "saturation": 8.1
+  },
+  {
+   "file": "/cMVnQe89Cp8hVJQeLI25gjA6pHP.jpg",
+   "hex": "#8d614a",
+   "brightness": 43.8,
+   "saturation": 8.8
+  },
+  {
+   "file": "/haqzAcNduJQr1YiWhABvPJlg6BK.jpg",
+   "hex": "#048cb5",
+   "brightness": 18.8,
+   "saturation": 8.1
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1429602
+}

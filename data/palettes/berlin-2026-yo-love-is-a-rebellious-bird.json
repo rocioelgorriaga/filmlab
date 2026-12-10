@@ -1,0 +1,52 @@
+{
+ "filmId": "berlin-2026-yo-love-is-a-rebellious-bird",
+ "computedAt": "2026-12-10T23:56:16+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#d4e7f1",
+   "share": 0.277,
+   "chroma": 8.1
+  },
+  {
+   "hex": "#797e4a",
+   "share": 0.077,
+   "chroma": 29.5
+  },
+  {
+   "hex": "#cec5b2",
+   "share": 0.163,
+   "chroma": 10.7
+  },
+  {
+   "hex": "#3a4423",
+   "share": 0.086,
+   "chroma": 21.0
+  },
+  {
+   "hex": "#b28674",
+   "share": 0.077,
+   "chroma": 22.0
+  }
+ ],
+ "avgBrightness": 58.7,
+ "avgSaturation": 12.9,
+ "perStill": [
+  {
+   "file": "/uimWQlMmUEz7sjZLnJySDocvUSC.jpg",
+   "hex": "#6f7643",
+   "brightness": 58.7,
+   "saturation": 12.9
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1619820
+}

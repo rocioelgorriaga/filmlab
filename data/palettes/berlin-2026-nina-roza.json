@@ -1,0 +1,92 @@
+{
+ "filmId": "berlin-2026-nina-roza",
+ "computedAt": "2026-12-10T23:55:52+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#7e4816",
+   "share": 0.066,
+   "chroma": 42.0
+  },
+  {
+   "hex": "#47311b",
+   "share": 0.151,
+   "chroma": 19.1
+  },
+  {
+   "hex": "#6d5b38",
+   "share": 0.125,
+   "chroma": 22.8
+  },
+  {
+   "hex": "#b4a178",
+   "share": 0.117,
+   "chroma": 24.0
+  },
+  {
+   "hex": "#829386",
+   "share": 0.161,
+   "chroma": 9.7
+  }
+ ],
+ "avgBrightness": 27.6,
+ "avgSaturation": 12.3,
+ "perStill": [
+  {
+   "file": "/555I3IcZg3uBPIW7l2NQoGyhPKB.jpg",
+   "hex": "#3d2d1b",
+   "brightness": 23.1,
+   "saturation": 14.7
+  },
+  {
+   "file": "/fs2Hyt5Hj8svj3h2mZXmmdK0tvN.jpg",
+   "hex": "#424734",
+   "brightness": 31.4,
+   "saturation": 13.0
+  },
+  {
+   "file": "/ogYVDqB829EYimIl3lOjCEoPsMx.jpg",
+   "hex": "#594729",
+   "brightness": 44.4,
+   "saturation": 20.6
+  },
+  {
+   "file": "/tUPKhMh47ZpHeo4g6bKJ8h67uuC.jpg",
+   "hex": "#302a24",
+   "brightness": 17.5,
+   "saturation": 5.3
+  },
+  {
+   "file": "/m5WFMRcAeHZp9Noz3buCI183x81.jpg",
+   "hex": "#632e0b",
+   "brightness": 19.3,
+   "saturation": 21.7
+  },
+  {
+   "file": "/6ODcFSFslmolM7Zn2uC1zuYFRvO.jpg",
+   "hex": "#322d29",
+   "brightness": 19.2,
+   "saturation": 6.0
+  },
+  {
+   "file": "/a1VMsYx8Uhk0g1AVXIBVjkwPB40.jpg",
+   "hex": "#453321",
+   "brightness": 20.9,
+   "saturation": 8.1
+  },
+  {
+   "file": "/AoitLCLxGP0NXPPHp5jZpBMGbTY.jpg",
+   "hex": "#8c988a",
+   "brightness": 45.3,
+   "saturation": 8.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1527449
+}

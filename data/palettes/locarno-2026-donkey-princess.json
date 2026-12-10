@@ -1,0 +1,88 @@
+{
+ "filmId": "locarno-2026-donkey-princess",
+ "computedAt": "2026-12-10T23:57:39+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#d34a24",
+   "share": 0.142,
+   "chroma": 71.7
+  },
+  {
+   "hex": "#822518",
+   "share": 0.235,
+   "chroma": 49.1
+  },
+  {
+   "hex": "#15225c",
+   "share": 0.099,
+   "chroma": 40.1
+  },
+  {
+   "hex": "#05392a",
+   "share": 0.181,
+   "chroma": 21.1
+  },
+  {
+   "hex": "#442626",
+   "share": 0.225,
+   "chroma": 15.5
+  }
+ ],
+ "avgBrightness": 15.8,
+ "avgSaturation": 22.6,
+ "perStill": [
+  {
+   "file": "/dwUR44KC3BH1YrI30rq4qaJWFQX.jpg",
+   "hex": "#112663",
+   "brightness": 10.2,
+   "saturation": 25.1
+  },
+  {
+   "file": "/uwNQaciSfIB711rOPVFJycAZS6J.jpg",
+   "hex": "#92221b",
+   "brightness": 20.3,
+   "saturation": 14.5
+  },
+  {
+   "file": "/jPKMl6yR6FtwHm05AifGBJtYhIH.jpg",
+   "hex": "#1d235a",
+   "brightness": 7.2,
+   "saturation": 19.1
+  },
+  {
+   "file": "/rl0kwCx7QWWz6acOOPxiYm4Z8MZ.jpg",
+   "hex": "#cd421f",
+   "brightness": 22.3,
+   "saturation": 35.2
+  },
+  {
+   "file": "/eTasCWL67IXbyhSWXwcbFZpiJ4r.jpg",
+   "hex": "#033126",
+   "brightness": 13.8,
+   "saturation": 14.4
+  },
+  {
+   "file": "/vf6zLvCBx8bugxUzzOqQgdOGGcp.jpg",
+   "hex": "#8b371d",
+   "brightness": 14.4,
+   "saturation": 14.6
+  },
+  {
+   "file": "/qvENGwkoDh4qApnovpwNpwoFUpU.jpg",
+   "hex": "#ec5d2d",
+   "brightness": 22.3,
+   "saturation": 35.3
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1536431
+}

@@ -1,0 +1,70 @@
+{
+ "filmId": "venice-2026-woman-unknown",
+ "computedAt": "2026-12-10T23:54:25+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#573424",
+   "share": 0.186,
+   "chroma": 21.8
+  },
+  {
+   "hex": "#73262a",
+   "share": 0.091,
+   "chroma": 37.5
+  },
+  {
+   "hex": "#312726",
+   "share": 0.22,
+   "chroma": 5.4
+  },
+  {
+   "hex": "#4f4d52",
+   "share": 0.151,
+   "chroma": 3.1
+  },
+  {
+   "hex": "#929b9c",
+   "share": 0.115,
+   "chroma": 3.7
+  }
+ ],
+ "avgBrightness": 23.8,
+ "avgSaturation": 9.7,
+ "perStill": [
+  {
+   "file": "/uBj51Zgzm9EBnZ6NM79I2fuoz6Y.jpg",
+   "hex": "#462a21",
+   "brightness": 18.4,
+   "saturation": 14.0
+  },
+  {
+   "file": "/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
+   "hex": "#2d2c2b",
+   "brightness": 34.2,
+   "saturation": 5.0
+  },
+  {
+   "file": "/qq3zqovOGPH5XjsIdym0BlARg4h.jpg",
+   "hex": "#711925",
+   "brightness": 32.5,
+   "saturation": 9.5
+  },
+  {
+   "file": "/j2ECSCBt8X5UoUJCbSecR5ODz9c.jpg",
+   "hex": "#623e25",
+   "brightness": 10.0,
+   "saturation": 10.2
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1511780
+}

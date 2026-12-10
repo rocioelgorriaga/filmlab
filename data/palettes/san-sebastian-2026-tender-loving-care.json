@@ -1,0 +1,70 @@
+{
+ "filmId": "san-sebastian-2026-tender-loving-care",
+ "computedAt": "2026-12-10T23:56:54+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#48321d",
+   "share": 0.14,
+   "chroma": 18.3
+  },
+  {
+   "hex": "#5c534d",
+   "share": 0.228,
+   "chroma": 5.5
+  },
+  {
+   "hex": "#303030",
+   "share": 0.207,
+   "chroma": 0.7
+  },
+  {
+   "hex": "#8d817a",
+   "share": 0.103,
+   "chroma": 6.7
+  },
+  {
+   "hex": "#a2afb6",
+   "share": 0.094,
+   "chroma": 6.0
+  }
+ ],
+ "avgBrightness": 31.4,
+ "avgSaturation": 8.1,
+ "perStill": [
+  {
+   "file": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+   "hex": "#594125",
+   "brightness": 33.3,
+   "saturation": 10.2
+  },
+  {
+   "file": "/b9Tjrzu74ghlONvgNHXJpislPXe.jpg",
+   "hex": "#a8b9c0",
+   "brightness": 28.0,
+   "saturation": 7.8
+  },
+  {
+   "file": "/eNgWbYghDFM08ZcNJQMMjBIjgiE.jpg",
+   "hex": "#866a5f",
+   "brightness": 35.5,
+   "saturation": 6.5
+  },
+  {
+   "file": "/pSQEzgpzXm5NOvHDEJ4yJ4unrTv.jpg",
+   "hex": "#605956",
+   "brightness": 28.7,
+   "saturation": 7.8
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1370191
+}

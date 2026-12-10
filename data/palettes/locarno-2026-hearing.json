@@ -1,0 +1,76 @@
+{
+ "filmId": "locarno-2026-hearing",
+ "computedAt": "2026-12-10T23:57:44+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#2c3521",
+   "share": 0.325,
+   "chroma": 14.5
+  },
+  {
+   "hex": "#708ba2",
+   "share": 0.26,
+   "chroma": 15.8
+  },
+  {
+   "hex": "#44553a",
+   "share": 0.11,
+   "chroma": 18.2
+  },
+  {
+   "hex": "#345059",
+   "share": 0.114,
+   "chroma": 11.4
+  },
+  {
+   "hex": "#2b2c2f",
+   "share": 0.144,
+   "chroma": 1.8
+  }
+ ],
+ "avgBrightness": 21.0,
+ "avgSaturation": 9.8,
+ "perStill": [
+  {
+   "file": "/lK1RVW0YCVbbv3OqWG1esDaakxY.jpg",
+   "hex": "#2d3922",
+   "brightness": 18.7,
+   "saturation": 11.7
+  },
+  {
+   "file": "/u1ESOIDdOeHuqV7CpLIkXeXR4uD.jpg",
+   "hex": "#2f3b23",
+   "brightness": 19.0,
+   "saturation": 11.7
+  },
+  {
+   "file": "/1pyP8UC0XZQBFCxbjkwPnkwMJQk.jpg",
+   "hex": "#718ca3",
+   "brightness": 50.3,
+   "saturation": 14.9
+  },
+  {
+   "file": "/tRW71khZWGcRXDiNHPEoKpUXCPA.jpg",
+   "hex": "#232629",
+   "brightness": 6.5,
+   "saturation": 2.1
+  },
+  {
+   "file": "/y8zus9RXsp1TDsdAksfrfwK5h4Y.jpg",
+   "hex": "#2b283e",
+   "brightness": 10.5,
+   "saturation": 8.6
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1662776
+}

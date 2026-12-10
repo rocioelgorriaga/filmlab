@@ -1,0 +1,76 @@
+{
+ "filmId": "venice-2026-mr-nelson-did-you-kill-people",
+ "computedAt": "2026-12-10T23:55:15+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#9b623e",
+   "share": 0.16,
+   "chroma": 35.8
+  },
+  {
+   "hex": "#726d27",
+   "share": 0.094,
+   "chroma": 38.1
+  },
+  {
+   "hex": "#402610",
+   "share": 0.182,
+   "chroma": 20.8
+  },
+  {
+   "hex": "#c6ba70",
+   "share": 0.071,
+   "chroma": 38.9
+  },
+  {
+   "hex": "#463e13",
+   "share": 0.104,
+   "chroma": 26.7
+  }
+ ],
+ "avgBrightness": 34.7,
+ "avgSaturation": 18.5,
+ "perStill": [
+  {
+   "file": "/w7xFie8wZtt6Wvib4B35ZYo9CJL.jpg",
+   "hex": "#58570c",
+   "brightness": 31.1,
+   "saturation": 23.9
+  },
+  {
+   "file": "/1moirGqeeDEcPu3aeTrCzTZo9yW.jpg",
+   "hex": "#d4c4a1",
+   "brightness": 53.2,
+   "saturation": 17.4
+  },
+  {
+   "file": "/qeej8uWOIeF9SXRde1blVx36vCa.jpg",
+   "hex": "#ae7553",
+   "brightness": 26.0,
+   "saturation": 23.5
+  },
+  {
+   "file": "/liQmjfrRKIvMRB7cjcdIKeb7NfP.jpg",
+   "hex": "#635925",
+   "brightness": 25.3,
+   "saturation": 17.5
+  },
+  {
+   "file": "/3lG46kNXlrWk2vjnQxXQ8dUBsFk.jpg",
+   "hex": "#9a8680",
+   "brightness": 37.8,
+   "saturation": 10.0
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1497946
+}

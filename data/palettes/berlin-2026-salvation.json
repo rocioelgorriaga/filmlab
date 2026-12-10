@@ -1,0 +1,110 @@
+{
+ "filmId": "berlin-2026-salvation",
+ "computedAt": "2026-12-10T23:55:43+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 11,
+ "palette": [
+  {
+   "hex": "#554b44",
+   "share": 0.186,
+   "chroma": 6.7
+  },
+  {
+   "hex": "#b9c0cc",
+   "share": 0.176,
+   "chroma": 6.8
+  },
+  {
+   "hex": "#7a6f64",
+   "share": 0.157,
+   "chroma": 8.1
+  },
+  {
+   "hex": "#5f4222",
+   "share": 0.058,
+   "chroma": 25.5
+  },
+  {
+   "hex": "#332d2a",
+   "share": 0.208,
+   "chroma": 3.8
+  }
+ ],
+ "avgBrightness": 28.6,
+ "avgSaturation": 7.9,
+ "perStill": [
+  {
+   "file": "/9LXbwBaFz4lvhLrIc1uxoSvp8n9.jpg",
+   "hex": "#5b3d1b",
+   "brightness": 17.9,
+   "saturation": 17.0
+  },
+  {
+   "file": "/6ClWhSpj1OXpLECHMQZ7iKGDmA2.jpg",
+   "hex": "#b5bed0",
+   "brightness": 61.7,
+   "saturation": 9.2
+  },
+  {
+   "file": "/hoUSNE7qLMTZVoqkLxntoXkZopp.jpg",
+   "hex": "#b6bec5",
+   "brightness": 40.6,
+   "saturation": 4.2
+  },
+  {
+   "file": "/xRM7P60FPp3J0UYprW2EPJwPtxe.jpg",
+   "hex": "#2f2926",
+   "brightness": 17.8,
+   "saturation": 3.2
+  },
+  {
+   "file": "/kX0Ww75VLaglcbEDhaUC33kcYPH.jpg",
+   "hex": "#4b4139",
+   "brightness": 36.8,
+   "saturation": 7.5
+  },
+  {
+   "file": "/5yJJr9PTWHuHUcurwezUhMZn0h8.jpg",
+   "hex": "#3b322d",
+   "brightness": 29.3,
+   "saturation": 7.7
+  },
+  {
+   "file": "/z1Yl6HmhvYgxrDAlZbepARlY90O.jpg",
+   "hex": "#847668",
+   "brightness": 38.4,
+   "saturation": 10.3
+  },
+  {
+   "file": "/q5h5ypmgYbcHDL3UgIXr4DmDpN7.jpg",
+   "hex": "#41382f",
+   "brightness": 17.8,
+   "saturation": 4.3
+  },
+  {
+   "file": "/ssXc5hTcbkziscxilYru1zWvsYv.jpg",
+   "hex": "#3f2a16",
+   "brightness": 12.0,
+   "saturation": 9.8
+  },
+  {
+   "file": "/aUOQErIqYfHQOArVvdsqzALqknc.jpg",
+   "hex": "#080402",
+   "brightness": 6.3,
+   "saturation": 5.7
+  },
+  {
+   "file": "/eZJkss5S3MjRDjP9j7AhjLNV0V3.jpg",
+   "hex": "#655b4f",
+   "brightness": 35.9,
+   "saturation": 7.5
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1401106
+}

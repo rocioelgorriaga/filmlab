@@ -1,0 +1,164 @@
+{
+ "filmId": "cannes-2026-the-dreamed-adventure",
+ "computedAt": "2026-12-10T23:52:22+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#8899a6",
+   "share": 0.167,
+   "chroma": 9.4
+  },
+  {
+   "hex": "#675242",
+   "share": 0.113,
+   "chroma": 14.3
+  },
+  {
+   "hex": "#8a7e6c",
+   "share": 0.129,
+   "chroma": 11.7
+  },
+  {
+   "hex": "#aba292",
+   "share": 0.136,
+   "chroma": 9.3
+  },
+  {
+   "hex": "#3f2c24",
+   "share": 0.104,
+   "chroma": 11.4
+  }
+ ],
+ "avgBrightness": 39.0,
+ "avgSaturation": 8.1,
+ "perStill": [
+  {
+   "file": "/lXdTr0J0rRnhSF6o3mEyCYmtCsm.jpg",
+   "hex": "#91a0ad",
+   "brightness": 52.8,
+   "saturation": 8.1
+  },
+  {
+   "file": "/pyyLuwfGtpO3Ki0KOBx44nK538n.jpg",
+   "hex": "#bdc5ca",
+   "brightness": 57.1,
+   "saturation": 7.2
+  },
+  {
+   "file": "/faTgnkkuU5QF5NYA87WPSOKg9Y6.jpg",
+   "hex": "#919fad",
+   "brightness": 52.6,
+   "saturation": 8.2
+  },
+  {
+   "file": "/QZIFIvSxiXd92MpQn1od5qQiKx.jpg",
+   "hex": "#83755d",
+   "brightness": 54.7,
+   "saturation": 11.0
+  },
+  {
+   "file": "/rfwB9YXliIQtx6Ro0WXIwidZLIa.jpg",
+   "hex": "#b2a594",
+   "brightness": 59.7,
+   "saturation": 7.0
+  },
+  {
+   "file": "/mfE7I7aXuJqSD0YWUkTIkgM4XN7.jpg",
+   "hex": "#6a5041",
+   "brightness": 47.1,
+   "saturation": 7.4
+  },
+  {
+   "file": "/57OQLCgw5LLo6dNyJYEOngBKzuQ.jpg",
+   "hex": "#9a8b75",
+   "brightness": 55.4,
+   "saturation": 11.0
+  },
+  {
+   "file": "/6CuCMKLE1RRvEGBFJIHvobG0oyO.jpg",
+   "hex": "#bec6cb",
+   "brightness": 57.1,
+   "saturation": 7.2
+  },
+  {
+   "file": "/jKbvSm0ga01KGzG2vdwv4trlfTn.jpg",
+   "hex": "#c2cbd8",
+   "brightness": 57.1,
+   "saturation": 10.7
+  },
+  {
+   "file": "/P4iKp8dKbVJE1DMVs01TMQLa4D.jpg",
+   "hex": "#624b30",
+   "brightness": 9.3,
+   "saturation": 8.2
+  },
+  {
+   "file": "/a6tzvn9tCkvuxxBF8CT6XLAB8ca.jpg",
+   "hex": "#5b5250",
+   "brightness": 21.2,
+   "saturation": 3.3
+  },
+  {
+   "file": "/42UdWaKCrKwZc1iZPNWvyRulzVc.jpg",
+   "hex": "#1e252e",
+   "brightness": 15.7,
+   "saturation": 4.6
+  },
+  {
+   "file": "/giK1YYKBfVZpw419zGsJc3mrrDE.jpg",
+   "hex": "#511527",
+   "brightness": 13.2,
+   "saturation": 10.8
+  },
+  {
+   "file": "/IwXUHrnO1z6GEUV2JMVpPVbdvl.jpg",
+   "hex": "#8895a7",
+   "brightness": 37.2,
+   "saturation": 7.7
+  },
+  {
+   "file": "/1kasVocCTnJPi2z97a4Z8SbmyZi.jpg",
+   "hex": "#7e5141",
+   "brightness": 26.3,
+   "saturation": 11.4
+  },
+  {
+   "file": "/qmXKcPViemIgF3pFZqZoUGvmhnd.jpg",
+   "hex": "#1b3246",
+   "brightness": 16.9,
+   "saturation": 7.6
+  },
+  {
+   "file": "/pHanwLIw1MgRtv69GBH6J0aql2W.jpg",
+   "hex": "#36281e",
+   "brightness": 14.0,
+   "saturation": 6.7
+  },
+  {
+   "file": "/z3orXLPG8ugvEtbP71IACWwhg9O.jpg",
+   "hex": "#a99a85",
+   "brightness": 55.8,
+   "saturation": 7.5
+  },
+  {
+   "file": "/4yezaUhkzP7WeC8ReWjGWI0HJA.jpg",
+   "hex": "#322b23",
+   "brightness": 19.8,
+   "saturation": 4.0
+  },
+  {
+   "file": "/hWfp0nI80wObteqv2zcZYULs4sS.jpg",
+   "hex": "#699bba",
+   "brightness": 57.1,
+   "saturation": 11.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1013822
+}

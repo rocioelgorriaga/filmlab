@@ -1,0 +1,164 @@
+{
+ "filmId": "cannes-2026-la-bola-negra",
+ "computedAt": "2026-12-10T23:51:54+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#363124",
+   "share": 0.395,
+   "chroma": 9.0
+  },
+  {
+   "hex": "#5b594c",
+   "share": 0.153,
+   "chroma": 8.4
+  },
+  {
+   "hex": "#997e5d",
+   "share": 0.062,
+   "chroma": 22.9
+  },
+  {
+   "hex": "#583f2a",
+   "share": 0.071,
+   "chroma": 18.8
+  },
+  {
+   "hex": "#708176",
+   "share": 0.131,
+   "chroma": 8.3
+  }
+ ],
+ "avgBrightness": 25.8,
+ "avgSaturation": 8.9,
+ "perStill": [
+  {
+   "file": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+   "hex": "#3f332a",
+   "brightness": 23.4,
+   "saturation": 8.5
+  },
+  {
+   "file": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+   "hex": "#838c75",
+   "brightness": 39.3,
+   "saturation": 12.2
+  },
+  {
+   "file": "/8TzXngI47d60TFnM5i91PAlXdKo.jpg",
+   "hex": "#757967",
+   "brightness": 32.9,
+   "saturation": 10.6
+  },
+  {
+   "file": "/3pU1CGpgpiez1S1xVFEoxUBW52T.jpg",
+   "hex": "#443f33",
+   "brightness": 27.1,
+   "saturation": 8.2
+  },
+  {
+   "file": "/g7NjHHMtNfuhRKBbo8fSFhsJepl.jpg",
+   "hex": "#3a301c",
+   "brightness": 20.0,
+   "saturation": 13.0
+  },
+  {
+   "file": "/toaF7weZaKRmdpQyUY7xxN3X9ic.jpg",
+   "hex": "#2c2a26",
+   "brightness": 20.3,
+   "saturation": 5.5
+  },
+  {
+   "file": "/zT2nueKOWgl5uTzdvrtCNfc6Tbk.jpg",
+   "hex": "#2d2b27",
+   "brightness": 18.9,
+   "saturation": 3.4
+  },
+  {
+   "file": "/lhjjaFaPuACmqyIIM6uEKZFisXG.jpg",
+   "hex": "#35342e",
+   "brightness": 16.4,
+   "saturation": 4.2
+  },
+  {
+   "file": "/9eAUFx2JjVZ6BGkBzYhVYFgPw9B.jpg",
+   "hex": "#372e1f",
+   "brightness": 16.0,
+   "saturation": 8.1
+  },
+  {
+   "file": "/8nDHpgqVjFrpIw75OJvSENOQhY.jpg",
+   "hex": "#767968",
+   "brightness": 34.2,
+   "saturation": 9.4
+  },
+  {
+   "file": "/rw7872c4G9exqlBGSn9TvMdsz6s.jpg",
+   "hex": "#302a1f",
+   "brightness": 18.1,
+   "saturation": 6.7
+  },
+  {
+   "file": "/ulTgGaKwtE37jtuDAgfHBUFui5T.jpg",
+   "hex": "#363120",
+   "brightness": 21.6,
+   "saturation": 11.4
+  },
+  {
+   "file": "/8xXyZlq2VfDFYifKthbID5gvUeT.jpg",
+   "hex": "#504c3d",
+   "brightness": 41.1,
+   "saturation": 10.8
+  },
+  {
+   "file": "/9bHsc89CJk4ngA1yatr1gQydTdJ.jpg",
+   "hex": "#7f8972",
+   "brightness": 39.0,
+   "saturation": 12.1
+  },
+  {
+   "file": "/xceDhTL3Swle7k7Z8f6cXOpHEVT.jpg",
+   "hex": "#9cadb3",
+   "brightness": 58.1,
+   "saturation": 7.9
+  },
+  {
+   "file": "/8eio4c1fJ4O57aNkxgqCIgWdXen.jpg",
+   "hex": "#38829c",
+   "brightness": 18.0,
+   "saturation": 12.3
+  },
+  {
+   "file": "/t9Ya9subBogh06YljjfJyY0RAY4.jpg",
+   "hex": "#34281a",
+   "brightness": 19.8,
+   "saturation": 12.6
+  },
+  {
+   "file": "/hVn6r7Fvm43v2QRnLbuqD8mIPML.jpg",
+   "hex": "#2b281e",
+   "brightness": 26.4,
+   "saturation": 6.8
+  },
+  {
+   "file": "/dshLPYcXKL1vomSUx2FVXzSXEK0.jpg",
+   "hex": "#2f2c1a",
+   "brightness": 13.7,
+   "saturation": 7.3
+  },
+  {
+   "file": "/zBr7wmap2FIAk9KuQnQ6W56Nbnr.jpg",
+   "hex": "#333323",
+   "brightness": 10.9,
+   "saturation": 6.0
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1422041
+}

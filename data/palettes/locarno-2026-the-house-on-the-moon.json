@@ -1,0 +1,52 @@
+{
+ "filmId": "locarno-2026-the-house-on-the-moon",
+ "computedAt": "2026-12-10T23:57:41+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#f59901",
+   "share": 0.271,
+   "chroma": 80.0
+  },
+  {
+   "hex": "#872602",
+   "share": 0.208,
+   "chroma": 58.0
+  },
+  {
+   "hex": "#a73102",
+   "share": 0.114,
+   "chroma": 68.2
+  },
+  {
+   "hex": "#6a2002",
+   "share": 0.197,
+   "chroma": 46.5
+  },
+  {
+   "hex": "#c84704",
+   "share": 0.059,
+   "chroma": 75.7
+  }
+ ],
+ "avgBrightness": 39.7,
+ "avgSaturation": 57.9,
+ "perStill": [
+  {
+   "file": "/i5SqSNW5ExtCL1zAG2UnAPWCRBy.jpg",
+   "hex": "#f59702",
+   "brightness": 39.7,
+   "saturation": 57.9
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1601002
+}

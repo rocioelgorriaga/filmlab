@@ -1,0 +1,110 @@
+{
+ "filmId": "cannes-2026-the-birthday-party",
+ "computedAt": "2026-12-10T23:53:28+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 11,
+ "palette": [
+  {
+   "hex": "#583e2a",
+   "share": 0.171,
+   "chroma": 18.7
+  },
+  {
+   "hex": "#cfc481",
+   "share": 0.067,
+   "chroma": 35.6
+  },
+  {
+   "hex": "#32271e",
+   "share": 0.212,
+   "chroma": 8.8
+  },
+  {
+   "hex": "#8e6a3d",
+   "share": 0.065,
+   "chroma": 31.9
+  },
+  {
+   "hex": "#3d5356",
+   "share": 0.212,
+   "chroma": 8.1
+  }
+ ],
+ "avgBrightness": 16.8,
+ "avgSaturation": 8.7,
+ "perStill": [
+  {
+   "file": "/ArV1v21RTx13yXVH0VDQAHwHtio.jpg",
+   "hex": "#647365",
+   "brightness": 16.7,
+   "saturation": 5.4
+  },
+  {
+   "file": "/3vt3M9IrUvuH4E93ZlZpWvtxX3V.jpg",
+   "hex": "#34474e",
+   "brightness": 15.9,
+   "saturation": 4.8
+  },
+  {
+   "file": "/l8qlyTNnMvNMnBsrwynFCW68IOv.jpg",
+   "hex": "#503923",
+   "brightness": 16.4,
+   "saturation": 9.8
+  },
+  {
+   "file": "/fLvVKATmVHhNXEGpSn628QK7eZa.jpg",
+   "hex": "#ad8843",
+   "brightness": 17.4,
+   "saturation": 11.9
+  },
+  {
+   "file": "/kwwxCGKjgVYPy0q2DhGIbvvIyOv.jpg",
+   "hex": "#3e5257",
+   "brightness": 15.9,
+   "saturation": 4.9
+  },
+  {
+   "file": "/wdkRFiSD67upH89ZIrEhRyEYdez.jpg",
+   "hex": "#d8c078",
+   "brightness": 19.6,
+   "saturation": 13.5
+  },
+  {
+   "file": "/5NhwrrjsGU8UhD1gPnuYkkpDiVO.jpg",
+   "hex": "#314447",
+   "brightness": 13.0,
+   "saturation": 4.3
+  },
+  {
+   "file": "/6vPoSGG9vd3wREJwjcXg63Oq9NU.jpg",
+   "hex": "#d1b671",
+   "brightness": 19.9,
+   "saturation": 13.9
+  },
+  {
+   "file": "/wkNWdkH4PxEN1YUGo3F8Q7a6KNl.jpg",
+   "hex": "#c8ae67",
+   "brightness": 16.9,
+   "saturation": 11.5
+  },
+  {
+   "file": "/o8mNdBpQFiKAy2FcaF8URcGekUj.jpg",
+   "hex": "#647365",
+   "brightness": 16.4,
+   "saturation": 5.3
+  },
+  {
+   "file": "/lfyAJ4KX13SZ3T0RX3U4me7CWpG.jpg",
+   "hex": "#5d452c",
+   "brightness": 17.2,
+   "saturation": 10.1
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1191818
+}

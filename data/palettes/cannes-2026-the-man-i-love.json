@@ -1,0 +1,88 @@
+{
+ "filmId": "cannes-2026-the-man-i-love",
+ "computedAt": "2026-12-10T23:53:48+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#3f2c27",
+   "share": 0.277,
+   "chroma": 10.7
+  },
+  {
+   "hex": "#6f483e",
+   "share": 0.151,
+   "chroma": 20.2
+  },
+  {
+   "hex": "#956e57",
+   "share": 0.086,
+   "chroma": 22.5
+  },
+  {
+   "hex": "#878577",
+   "share": 0.196,
+   "chroma": 8.1
+  },
+  {
+   "hex": "#26242e",
+   "share": 0.125,
+   "chroma": 7.0
+  }
+ ],
+ "avgBrightness": 30.2,
+ "avgSaturation": 11.9,
+ "perStill": [
+  {
+   "file": "/fYd7Aiat6LAqy9wDT1728Hn6or1.jpg",
+   "hex": "#805b4c",
+   "brightness": 27.5,
+   "saturation": 12.6
+  },
+  {
+   "file": "/4ZwhxRUS389AtMegEkM1Wo2SZiG.jpg",
+   "hex": "#4f352b",
+   "brightness": 33.9,
+   "saturation": 11.3
+  },
+  {
+   "file": "/vEbf4c5Sx7eIPu6AHxtyD7UVTdz.jpg",
+   "hex": "#38271e",
+   "brightness": 23.4,
+   "saturation": 9.9
+  },
+  {
+   "file": "/uRX55IogUFUoFolR059mPHs1jSG.jpg",
+   "hex": "#7b5246",
+   "brightness": 26.7,
+   "saturation": 12.5
+  },
+  {
+   "file": "/j1GkbYR0qS3eI1RGsWfu4rSwQgk.jpg",
+   "hex": "#7c4b3f",
+   "brightness": 24.1,
+   "saturation": 14.9
+  },
+  {
+   "file": "/k1mylzLnFsriOswfFkyOjAx1T11.jpg",
+   "hex": "#392820",
+   "brightness": 23.4,
+   "saturation": 10.0
+  },
+  {
+   "file": "/fgjxGyEbOUOpjYivNK8DGwQi6GU.jpg",
+   "hex": "#777c6c",
+   "brightness": 52.2,
+   "saturation": 12.4
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1458914
+}

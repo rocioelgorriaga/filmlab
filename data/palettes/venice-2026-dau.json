@@ -1,0 +1,64 @@
+{
+ "filmId": "venice-2026-dau",
+ "computedAt": "2026-12-10T23:54:29+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#3e2924",
+   "share": 0.181,
+   "chroma": 12.0
+  },
+  {
+   "hex": "#7e523c",
+   "share": 0.058,
+   "chroma": 26.2
+  },
+  {
+   "hex": "#544a48",
+   "share": 0.165,
+   "chroma": 4.8
+  },
+  {
+   "hex": "#6f727b",
+   "share": 0.145,
+   "chroma": 5.1
+  },
+  {
+   "hex": "#4f5360",
+   "share": 0.108,
+   "chroma": 8.0
+  }
+ ],
+ "avgBrightness": 27.9,
+ "avgSaturation": 8.2,
+ "perStill": [
+  {
+   "file": "/s1mTvpCDLrl3MYXhfRpAVsEJ7V7.jpg",
+   "hex": "#3a2824",
+   "brightness": 29.0,
+   "saturation": 9.2
+  },
+  {
+   "file": "/1rnG19YpFteQahEbfWmmZEbKdGA.jpg",
+   "hex": "#3f2924",
+   "brightness": 28.1,
+   "saturation": 10.3
+  },
+  {
+   "file": "/zYJk27efkBzQEKN7sRQrA0dRbJi.jpg",
+   "hex": "#2a2b26",
+   "brightness": 26.5,
+   "saturation": 5.1
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1734147
+}

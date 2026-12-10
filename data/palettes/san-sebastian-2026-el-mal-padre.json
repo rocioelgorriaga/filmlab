@@ -1,0 +1,88 @@
+{
+ "filmId": "san-sebastian-2026-el-mal-padre",
+ "computedAt": "2026-12-10T23:56:40+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#5c86b3",
+   "share": 0.136,
+   "chroma": 28.2
+  },
+  {
+   "hex": "#6f352b",
+   "share": 0.069,
+   "chroma": 30.4
+  },
+  {
+   "hex": "#ccd7e2",
+   "share": 0.206,
+   "chroma": 6.8
+  },
+  {
+   "hex": "#5b6171",
+   "share": 0.162,
+   "chroma": 9.6
+  },
+  {
+   "hex": "#293341",
+   "share": 0.144,
+   "chroma": 9.7
+  }
+ ],
+ "avgBrightness": 37.3,
+ "avgSaturation": 12.6,
+ "perStill": [
+  {
+   "file": "/iWtK9gVWFDI9xW6XmtqDdveOIj.jpg",
+   "hex": "#601e27",
+   "brightness": 38.3,
+   "saturation": 9.0
+  },
+  {
+   "file": "/qU3pygRHvJBVgTUe8tKXdMuc0Rs.jpg",
+   "hex": "#528ac2",
+   "brightness": 41.3,
+   "saturation": 22.3
+  },
+  {
+   "file": "/2eVOfTCeJZOHfNClO8c1hSbchFB.jpg",
+   "hex": "#442428",
+   "brightness": 10.5,
+   "saturation": 7.4
+  },
+  {
+   "file": "/gyFHWGUtqL95kTsDATpkEKjQXv3.jpg",
+   "hex": "#90643e",
+   "brightness": 22.4,
+   "saturation": 14.4
+  },
+  {
+   "file": "/MswkFtVJrdw4HMwSpvUyoHsY0w.jpg",
+   "hex": "#3c5129",
+   "brightness": 31.2,
+   "saturation": 16.2
+  },
+  {
+   "file": "/gSkiTnJLbK4tq8ahlo8paV3MYg6.jpg",
+   "hex": "#ddeaf6",
+   "brightness": 63.1,
+   "saturation": 11.9
+  },
+  {
+   "file": "/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
+   "hex": "#abb3bc",
+   "brightness": 54.0,
+   "saturation": 6.9
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1736705
+}

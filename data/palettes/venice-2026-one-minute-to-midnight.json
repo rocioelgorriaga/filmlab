@@ -1,0 +1,88 @@
+{
+ "filmId": "venice-2026-one-minute-to-midnight",
+ "computedAt": "2026-12-10T23:55:03+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#4a3a1d",
+   "share": 0.184,
+   "chroma": 20.3
+  },
+  {
+   "hex": "#522318",
+   "share": 0.113,
+   "chroma": 26.6
+  },
+  {
+   "hex": "#906836",
+   "share": 0.072,
+   "chroma": 35.4
+  },
+  {
+   "hex": "#7b6052",
+   "share": 0.127,
+   "chroma": 15.5
+  },
+  {
+   "hex": "#2e2d2b",
+   "share": 0.25,
+   "chroma": 1.7
+  }
+ ],
+ "avgBrightness": 24.4,
+ "avgSaturation": 12.2,
+ "perStill": [
+  {
+   "file": "/focIzK3CnbgAe6SmpQxH0Gj68Nn.jpg",
+   "hex": "#4d3e20",
+   "brightness": 14.8,
+   "saturation": 11.6
+  },
+  {
+   "file": "/rhvcNPQwRR2FSqhPoxNGxvhK6gw.jpg",
+   "hex": "#c3260b",
+   "brightness": 22.9,
+   "saturation": 23.0
+  },
+  {
+   "file": "/5zq5Fp52sJ1D4d74Cxx8phK0JTg.jpg",
+   "hex": "#503f1e",
+   "brightness": 15.2,
+   "saturation": 12.5
+  },
+  {
+   "file": "/8bZrsf8qJ9qiHfq0fLn5r8lDkjB.jpg",
+   "hex": "#6d4c40",
+   "brightness": 49.5,
+   "saturation": 8.6
+  },
+  {
+   "file": "/eKZwIKRKgxWopihoSEvTFSYUR3Q.jpg",
+   "hex": "#866e5d",
+   "brightness": 21.6,
+   "saturation": 8.2
+  },
+  {
+   "file": "/sFSpRQ7Neqpug12IXEToslIMHZG.jpg",
+   "hex": "#252e34",
+   "brightness": 28.8,
+   "saturation": 7.8
+  },
+  {
+   "file": "/4EdNioJ0VVZ6k76B4tZyRzG4TSE.jpg",
+   "hex": "#966938",
+   "brightness": 18.2,
+   "saturation": 13.7
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1480672
+}

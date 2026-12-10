@@ -1,0 +1,52 @@
+{
+ "filmId": "san-sebastian-2026-5-more-minutes",
+ "computedAt": "2026-12-10T23:56:25+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#877b47",
+   "share": 0.139,
+   "chroma": 30.2
+  },
+  {
+   "hex": "#765140",
+   "share": 0.126,
+   "chroma": 20.8
+  },
+  {
+   "hex": "#c8b197",
+   "share": 0.114,
+   "chroma": 17.1
+  },
+  {
+   "hex": "#4c492d",
+   "share": 0.088,
+   "chroma": 17.5
+  },
+  {
+   "hex": "#c6cbcb",
+   "share": 0.175,
+   "chroma": 1.7
+  }
+ ],
+ "avgBrightness": 49.3,
+ "avgSaturation": 13.7,
+ "perStill": [
+  {
+   "file": "/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg",
+   "hex": "#867a46",
+   "brightness": 49.3,
+   "saturation": 13.7
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1422441
+}

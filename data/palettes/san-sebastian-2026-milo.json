@@ -1,0 +1,76 @@
+{
+ "filmId": "san-sebastian-2026-milo",
+ "computedAt": "2026-12-10T23:56:28+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#122e3d",
+   "share": 0.232,
+   "chroma": 12.9
+  },
+  {
+   "hex": "#335a6e",
+   "share": 0.095,
+   "chroma": 16.2
+  },
+  {
+   "hex": "#747f8a",
+   "share": 0.144,
+   "chroma": 7.3
+  },
+  {
+   "hex": "#96a0ab",
+   "share": 0.15,
+   "chroma": 6.6
+  },
+  {
+   "hex": "#535453",
+   "share": 0.161,
+   "chroma": 0.7
+  }
+ ],
+ "avgBrightness": 31.6,
+ "avgSaturation": 9.0,
+ "perStill": [
+  {
+   "file": "/9EY79K1eZ0N9YnkPTByueSsrP69.jpg",
+   "hex": "#957258",
+   "brightness": 15.3,
+   "saturation": 5.0
+  },
+  {
+   "file": "/yrBfvIMvxBv2lBCcEnQ3Vi9AXUo.jpg",
+   "hex": "#0c2d3a",
+   "brightness": 28.4,
+   "saturation": 14.4
+  },
+  {
+   "file": "/pI2XchgEpfIW29QbGinpGyGka3w.jpg",
+   "hex": "#90a2b2",
+   "brightness": 44.2,
+   "saturation": 11.1
+  },
+  {
+   "file": "/6Xjn83YzQMNKKh3PQhHdfa4yJ3u.jpg",
+   "hex": "#444e56",
+   "brightness": 28.2,
+   "saturation": 7.9
+  },
+  {
+   "file": "/xKvQlvwybDSrTxeMkT8mJvgAKLT.jpg",
+   "hex": "#8d97a0",
+   "brightness": 42.0,
+   "saturation": 6.8
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1560399
+}

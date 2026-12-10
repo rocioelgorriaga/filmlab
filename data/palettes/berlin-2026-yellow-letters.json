@@ -1,0 +1,134 @@
+{
+ "filmId": "berlin-2026-yellow-letters",
+ "computedAt": "2026-12-10T23:55:37+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 15,
+ "palette": [
+  {
+   "hex": "#a56b3e",
+   "share": 0.063,
+   "chroma": 39.2
+  },
+  {
+   "hex": "#beab84",
+   "share": 0.106,
+   "chroma": 22.9
+  },
+  {
+   "hex": "#182c35",
+   "share": 0.222,
+   "chroma": 8.4
+  },
+  {
+   "hex": "#73674b",
+   "share": 0.125,
+   "chroma": 17.6
+  },
+  {
+   "hex": "#453123",
+   "share": 0.135,
+   "chroma": 14.4
+  }
+ ],
+ "avgBrightness": 29.4,
+ "avgSaturation": 13.0,
+ "perStill": [
+  {
+   "file": "/aDfjo28BibiSpSrNkDYQa1WRoQU.jpg",
+   "hex": "#12302f",
+   "brightness": 28.8,
+   "saturation": 13.8
+  },
+  {
+   "file": "/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
+   "hex": "#dfe9f4",
+   "brightness": 63.3,
+   "saturation": 7.7
+  },
+  {
+   "file": "/Ak8sYjXYGd3z8VvOtxhNh6sTBcn.jpg",
+   "hex": "#2a2c2b",
+   "brightness": 17.5,
+   "saturation": 4.9
+  },
+  {
+   "file": "/yI7lkaN4Yl8g4wwNAxZNLIvVdYv.jpg",
+   "hex": "#13302f",
+   "brightness": 28.4,
+   "saturation": 13.7
+  },
+  {
+   "file": "/kEJ59WWHIFOWzK6E7LXIggdjcFJ.jpg",
+   "hex": "#744124",
+   "brightness": 22.6,
+   "saturation": 8.9
+  },
+  {
+   "file": "/9MfB3OrpY2rGKOhumDq3tTdalPx.jpg",
+   "hex": "#de9341",
+   "brightness": 30.3,
+   "saturation": 13.4
+  },
+  {
+   "file": "/vePhRuw39rcJKu7nrgEMHxoa0ph.jpg",
+   "hex": "#2f2834",
+   "brightness": 20.9,
+   "saturation": 13.9
+  },
+  {
+   "file": "/vaBxGksx9VzM1fG8IToBHu41zy3.jpg",
+   "hex": "#b38d65",
+   "brightness": 33.5,
+   "saturation": 12.7
+  },
+  {
+   "file": "/orBLgyONCkc7IuWs0dhGt29Ze1D.jpg",
+   "hex": "#c5672e",
+   "brightness": 25.7,
+   "saturation": 13.0
+  },
+  {
+   "file": "/mqu90rli1NYeKZJkDtHPFK7rvmX.jpg",
+   "hex": "#909563",
+   "brightness": 25.7,
+   "saturation": 15.4
+  },
+  {
+   "file": "/94FrbbMrXcwyVOyGyCys36d5c18.jpg",
+   "hex": "#ad845f",
+   "brightness": 48.1,
+   "saturation": 16.8
+  },
+  {
+   "file": "/nqTDuZBcdDUIMAedMF8oD0pzjm7.jpg",
+   "hex": "#0b3a4e",
+   "brightness": 20.1,
+   "saturation": 11.2
+  },
+  {
+   "file": "/cusAUmw3d2wPZgWmw1d5nDHeenE.jpg",
+   "hex": "#5b9e86",
+   "brightness": 29.7,
+   "saturation": 15.3
+  },
+  {
+   "file": "/sUJzMayo1MpTQAgxZUbfufg7RHq.jpg",
+   "hex": "#032b56",
+   "brightness": 21.3,
+   "saturation": 16.9
+  },
+  {
+   "file": "/5CwQTAddb6nJ3jgzjpLaDm6RZOa.jpg",
+   "hex": "#79583c",
+   "brightness": 25.0,
+   "saturation": 17.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1315657
+}

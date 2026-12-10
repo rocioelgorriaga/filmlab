@@ -1,0 +1,58 @@
+{
+ "filmId": "locarno-2026-rehmat",
+ "computedAt": "2026-12-10T23:57:40+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#7da3b7",
+   "share": 0.182,
+   "chroma": 16.6
+  },
+  {
+   "hex": "#5b8092",
+   "share": 0.176,
+   "chroma": 15.9
+  },
+  {
+   "hex": "#242b2f",
+   "share": 0.205,
+   "chroma": 4.1
+  },
+  {
+   "hex": "#494836",
+   "share": 0.11,
+   "chroma": 11.4
+  },
+  {
+   "hex": "#726957",
+   "share": 0.096,
+   "chroma": 11.9
+  }
+ ],
+ "avgBrightness": 37.8,
+ "avgSaturation": 11.2,
+ "perStill": [
+  {
+   "file": "/vKmexluijDwAn8wgMelHzl83IIG.jpg",
+   "hex": "#53513a",
+   "brightness": 28.4,
+   "saturation": 8.4
+  },
+  {
+   "file": "/vLXbxXMafHSMFGjSFZCTDq8nogx.jpg",
+   "hex": "#5e8497",
+   "brightness": 47.3,
+   "saturation": 14.0
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1649061
+}
