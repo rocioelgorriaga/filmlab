@@ -25,6 +25,9 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
   Se regenera con `node scripts/generate-mock-data.mjs`. El ETL real lo reemplazará con el mismo formato.
 - Mientras `isMock` sea true, se muestra el aviso de datos simulados en todas las páginas.
 - `/data-check`: página interna para validar que los datos cargan.
+- Datos reales en preparación en `/data` (ver `data/README.md`): lista de competencias 2025 y metadata de TMDB
+  (`scripts/fetch-tmdb.mjs`, se corre con el workflow "Fetch TMDB metadata"; secreto `TMDB_API_KEY`).
+  No se usan en el sitio hasta tener las métricas visuales reales.
 
 ## Forma de trabajo
 Tareas chicas, una por vez. No agregar dependencias sin avisar.
