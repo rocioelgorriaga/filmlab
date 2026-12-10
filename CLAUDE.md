@@ -20,10 +20,12 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 - Responsive y paleta apta para daltonismo
 
 ## Modelo de datos
-- Tipos: `src/types/film.ts` (PRD sección 6.3). Acceso a datos: solo vía `src/lib/data.ts`.
-- `src/data/films.json` hoy es SIMULADO (títulos y métricas inventados, `isMock: true`).
-  Se regenera con `node scripts/generate-mock-data.mjs`. El ETL real lo reemplazará con el mismo formato.
-- Mientras `isMock` sea true, se muestra el aviso de datos simulados en todas las páginas.
+- Tipos: `src/types/film.ts` (PRD 6.3 + niveles v1.2). Acceso a datos: solo vía `src/lib/data.ts`.
+- `src/data/films.json` son DATOS REALES, generados por `node scripts/build-films.mjs` desde `data/tmdb`,
+  `data/palettes` y `data/pilot/metrics`. No editarlo a mano. Los workflows de GitHub lo regeneran solos.
+- `dataLevel`: `fingerprint` (película completa), `palette` (8+ imágenes) o `insufficient` (no va al scatter,
+  sí al buscador; PRD v1.2 opción A). Métricas sin datos = `null`; el scatter solo ofrece métricas con 5+ películas.
+- Atribución de TMDB obligatoria en el pie de página. "About the data" en `/about`.
 - `/data-check`: página interna para validar que los datos cargan.
 - Datos reales en preparación en `/data` (ver `data/README.md`): lista de competencias 2025 y metadata de TMDB
   (`scripts/fetch-tmdb.mjs`, se corre con el workflow "Fetch TMDB metadata"; secreto `TMDB_API_KEY`).

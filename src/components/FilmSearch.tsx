@@ -63,7 +63,7 @@ export function FilmSearch({ films, onPick }: { films: Film[]; onPick: (film: Fi
         aria-autocomplete="list"
         aria-activedescendant={showList && results[active] ? `${listId}-${results[active].id}` : undefined}
         autoComplete="off"
-        placeholder="e.g. Blue Garden, Varga"
+        placeholder="e.g. Sirāt, Panahi"
         value={query}
         onChange={(e) => {
           setQuery(e.target.value);

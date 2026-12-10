@@ -13,7 +13,7 @@ export default function Home() {
           Explore cinema by its visual structure.
         </h1>
         <p className="mt-5 max-w-xl text-lg leading-8 text-ink-soft">
-          Compare films by color, light and shot rhythm, starting with the official
+          Compare films by their colors and light, starting with the official
           competitions of the world&rsquo;s top film festivals.
         </p>
       </div>

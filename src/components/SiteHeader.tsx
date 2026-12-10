@@ -6,7 +6,9 @@ export function SiteHeader() {
       <Link href="/" className="font-display text-lg font-semibold tracking-tight">
         filmlab
       </Link>
-      <span className="text-sm text-ink-soft">Prototype in progress</span>
+      <Link href="/about" className="text-sm text-ink-soft hover:text-ink">
+        About the data
+      </Link>
     </header>
   );
 }

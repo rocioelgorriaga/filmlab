@@ -18,6 +18,8 @@ const INK_SOFT = "#4a5670";
 const GRID = "#dfe4ea";
 
 export function Fingerprint({ film }: { film: Film }) {
+  const segs = film.segments ?? [];
+  const runtime = film.runtimeMin ?? 0;
   const [active, setActive] = useState<number | null>(null);
   const [W, setW] = useState(960);
   const wrap = useRef<HTMLDivElement>(null);
@@ -34,17 +36,17 @@ export function Fingerprint({ film }: { film: Film }) {
   const LEFT = narrow ? 30 : 40; // room for brightness labels
   const PLOT_W = W - LEFT;
   const GAP = narrow ? 1 : 2;
-  const n = film.segments.length;
+  const n = segs.length;
   const segW = PLOT_W / n;
   const xCenter = (i: number) => LEFT + segW * i + segW / 2;
   const yFor = (b: number) => CURVE_TOP + CURVE_H - (b / 100) * CURVE_H;
-  const minuteAt = (frac: number) => Math.round(film.runtimeMin * frac);
+  const minuteAt = (frac: number) => Math.round(runtime * frac);
 
-  const path = film.segments
+  const path = segs
     .map((s, i) => `${i === 0 ? "M" : "L"}${xCenter(i).toFixed(1)},${yFor(s.brightness).toFixed(1)}`)
     .join(" ");
 
-  const seg = active !== null ? film.segments[active] : null;
+  const seg = active !== null ? segs[active] : null;
   const from = active !== null ? minuteAt(active / n) : 0;
   const to = active !== null ? minuteAt((active + 1) / n) : 0;
 
@@ -75,7 +77,7 @@ export function Fingerprint({ film }: { film: Film }) {
         onMouseLeave={() => setActive(null)}
       >
         {/* Color band */}
-        {film.segments.map((s, i) => (
+        {segs.map((s, i) => (
           <rect
             key={s.index}
             x={LEFT + segW * i + GAP / 2}
@@ -139,7 +141,7 @@ export function Fingerprint({ film }: { film: Film }) {
         ))}
 
         {/* Hit areas: one full-height column per segment (bigger than the marks) */}
-        {film.segments.map((s, i) => (
+        {segs.map((s, i) => (
           <rect
             key={`hit-${s.index}`}
             x={LEFT + segW * i}
@@ -166,7 +168,7 @@ export function Fingerprint({ film }: { film: Film }) {
               </tr>
             </thead>
             <tbody>
-              {film.segments.map((s, i) => (
+              {segs.map((s, i) => (
                 <tr key={s.index} className="border-t border-rule/60">
                   <td className="py-1 pr-4">{s.index}</td>
                   <td className="py-1 pr-4">

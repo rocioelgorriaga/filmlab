@@ -36,11 +36,16 @@ jobs:
           if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only ${{ inputs.only }}"; fi
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
           python etl/tmdb_palettes.py $ARGS
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild site data
+        run: node scripts/build-films.mjs
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data/palettes
+          git add data/palettes src/data/films.json
           if git diff --cached --quiet; then
             echo "No changes."
           else

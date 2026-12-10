@@ -1,8 +1,7 @@
 import raw from "@/data/films.json";
 import type { Dataset, Film } from "@/types/film";
 
-// Single entry point for film data. Swap films.json for the real ETL output
-// (same shape) and nothing else in the UI needs to change.
+// Single entry point for film data. films.json is built by scripts/build-films.mjs.
 const dataset = raw as Dataset;
 
 export const isMockData = dataset.isMock;
@@ -19,7 +18,7 @@ function median(values: number[]): number {
 }
 
 /** Median of a metric across every film that has it (null values skipped). */
-export function competitionMedian(value: (f: Film) => number | null): number {
-  const vals = films.map(value).filter((v): v is number => v !== null);
+export function competitionMedian(value: (f: Film) => number | null, among: Film[] = films): number {
+  const vals = among.map(value).filter((v): v is number => v !== null);
   return Math.round(median(vals) * 10) / 10;
 }

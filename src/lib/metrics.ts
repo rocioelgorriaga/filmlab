@@ -16,28 +16,28 @@ export const METRICS: Metric[] = [
     key: "asl",
     label: "Average shot length",
     unit: "s",
-    hint: "Average time between cuts. Higher means slower editing.",
+    hint: "Average time between cuts. Higher means slower editing. Needs the full film.",
     value: (f) => f.asl,
   },
   {
     key: "brightness",
     label: "Brightness",
     unit: "0–100",
-    hint: "How light or dark the film looks on average.",
+    hint: "How light or dark the film looks on average (CIE lightness).",
     value: (f) => f.avgBrightness,
   },
   {
     key: "saturation",
     label: "Saturation",
     unit: "0–100",
-    hint: "How vivid the colors are, from muted to intense.",
+    hint: "How vivid the colors are, from black and white (0) to intense.",
     value: (f) => f.avgSaturation,
   },
   {
     key: "color-variation",
     label: "Color variation",
     unit: "0–100",
-    hint: "How much the dominant color shifts along the film.",
+    hint: "How much the characteristic color shifts along the film. Needs the full film.",
     value: (f) => f.colorVariation,
   },
   {
@@ -49,9 +49,14 @@ export const METRICS: Metric[] = [
   },
 ];
 
-export const DEFAULT_X = "asl";
+export const DEFAULT_X = "saturation";
 export const DEFAULT_Y = "brightness";
 
-export function getMetric(key: string | null, fallback: string): Metric {
-  return METRICS.find((m) => m.key === key) ?? METRICS.find((m) => m.key === fallback)!;
+/** Metrics with enough films to plot (others appear once full-film analyses exist). */
+export function availableMetrics(films: Film[], minFilms = 5): Metric[] {
+  return METRICS.filter((m) => films.filter((f) => m.value(f) !== null).length >= minFilms);
+}
+
+export function getMetric(key: string | null, fallback: string, from: Metric[] = METRICS): Metric {
+  return from.find((m) => m.key === key) ?? from.find((m) => m.key === fallback) ?? from[0];
 }

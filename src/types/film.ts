@@ -1,5 +1,5 @@
-// Data model for filmlab (PRD v1.1, section 6.3).
-// The ETL (or the mock generator in /scripts) produces JSON matching these types.
+// Data model for filmlab (PRD v1.1 section 6.3 + v1.2 data levels).
+// Built by scripts/build-films.mjs from data/tmdb, data/palettes and data/pilot/metrics.
 
 export const SEGMENT_COUNT = 48;
 
@@ -7,24 +7,46 @@ export type Festival = "Cannes" | "Venice" | "Berlin" | "San Sebastián" | "Loca
 
 export type FilmFormat = "Fiction" | "Documentary" | "Animation";
 
+/**
+ * How much visual data a film has (PRD v1.2):
+ * - fingerprint: full film analysed (48 segments, ASL)
+ * - palette: palette from 8+ still images
+ * - insufficient: too few images yet; searchable but not plotted
+ */
+export type DataLevel = "fingerprint" | "palette" | "insufficient";
+
 /** One of the 48 normalized slices of a film's runtime (0%–100%). */
 export interface Segment {
   /** 1–48 */
   index: number;
-  /** Dominant color of the slice, e.g. "#3a5f7d" */
+  /** Characteristic color of the slice, e.g. "#3a5f7d" */
   hex: string;
   /** Perceived brightness of the slice, 0–100 */
   brightness: number;
 }
 
+export interface PaletteColor {
+  hex: string;
+  /** Share of the (lit) image area this color covers, 0–1 */
+  share: number;
+}
+
+export interface PaletteSource {
+  kind: "tmdb" | "press";
+  /** Number of images the palette was computed from */
+  images: number;
+}
+
 export interface Film {
-  /** Stable id used in URLs */
+  /** Stable id used in URLs: festival-edition-title */
   id: string;
-  /** TMDB id; null for mock data */
   tmdbId: number | null;
   title: string;
+  originalTitle: string | null;
+  /** Release year (falls back to the festival edition) */
   year: number;
-  runtimeMin: number;
+  runtimeMin: number | null;
+  /** Main production country */
   country: string;
   director: string;
   festival: Festival;
@@ -33,15 +55,20 @@ export interface Film {
   /** Won the festival's main prize */
   winner: boolean;
   format: FilmFormat;
-  /** Mean brightness across segments, 0–100 */
-  avgBrightness: number;
-  /** Mean saturation across segments, 0–100 */
-  avgSaturation: number;
-  /** How much the dominant color changes along the film, 0–100 */
-  colorVariation: number;
-  /** Average shot length in seconds; null when not available (Option B) */
+  dataLevel: DataLevel;
+  /** Up to 5 characteristic colors, most characteristic first */
+  palette: PaletteColor[];
+  paletteSource: PaletteSource | null;
+  /** Mean brightness, CIE L* 0–100; null when there is not enough data */
+  avgBrightness: number | null;
+  /** Mean saturation, CIE chroma 0–100; null when there is not enough data */
+  avgSaturation: number | null;
+  /** Hue/chroma change between consecutive segments; fingerprint level only */
+  colorVariation: number | null;
+  /** Average shot length in seconds; fingerprint level only */
   asl: number | null;
-  segments: Segment[];
+  /** 48 segments; fingerprint level only */
+  segments: Segment[] | null;
 }
 
 export interface Dataset {

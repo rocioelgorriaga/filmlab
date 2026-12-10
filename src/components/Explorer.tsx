@@ -14,9 +14,9 @@ import {
   type TooltipContentProps,
 } from "recharts";
 import { films } from "@/lib/data";
-import { DEFAULT_X, DEFAULT_Y, METRICS, getMetric, type Metric } from "@/lib/metrics";
+import { DEFAULT_X, DEFAULT_Y, availableMetrics, getMetric, type Metric } from "@/lib/metrics";
 import type { Film, Festival } from "@/types/film";
-import { FilmStrip } from "./FilmStrip";
+import { PaletteBar } from "./PaletteBar";
 import { FilmSearch } from "./FilmSearch";
 import { rememberExplorerView } from "@/lib/explorer-view";
 
@@ -61,6 +61,14 @@ const COLOR_MODES: { key: ColorMode; label: string; groups: Group[] }[] = [
 
 const FESTIVALS: Festival[] = ["Cannes", "Venice", "Berlin", "San Sebastián", "Locarno"];
 
+// Films with too few images stay searchable but are not plotted (PRD v1.2, option A).
+const plottable = films.filter((f) => f.dataLevel !== "insufficient");
+const METRIC_OPTIONS = availableMetrics(plottable);
+const COLOR_OPTIONS = COLOR_MODES.map((c) => ({
+  ...c,
+  groups: c.groups.filter((g) => plottable.some(g.match)),
+}));
+
 interface Point {
   x: number;
   y: number;
@@ -98,9 +106,9 @@ function axisLabel(m: Metric) {
 
 export function Explorer() {
   const params = useSearchParams();
-  const x = getMetric(params.get("x"), DEFAULT_X);
-  const y = getMetric(params.get("y"), DEFAULT_Y);
-  const colorMode = COLOR_MODES.find((c) => c.key === params.get("color")) ?? COLOR_MODES[0];
+  const x = getMetric(params.get("x"), DEFAULT_X, METRIC_OPTIONS);
+  const y = getMetric(params.get("y"), DEFAULT_Y, METRIC_OPTIONS);
+  const colorMode = COLOR_OPTIONS.find((c) => c.key === params.get("color")) ?? COLOR_OPTIONS[0];
   const festivalParam = params.get("festival");
   const festival = FESTIVALS.find((f) => f === festivalParam) ?? null;
   const selected = films.find((f) => f.id === params.get("film")) ?? null;
@@ -119,8 +127,8 @@ export function Explorer() {
   );
 
   const { groups, context, missing } = useMemo(() => {
-    const inFocus = festival ? films.filter((f) => f.festival === festival) : films;
-    const outOfFocus = festival ? films.filter((f) => f.festival !== festival) : [];
+    const inFocus = festival ? plottable.filter((f) => f.festival === festival) : plottable;
+    const outOfFocus = festival ? plottable.filter((f) => f.festival !== festival) : [];
     const plotted = toPoints(inFocus, x, y);
     return {
       groups: colorMode.groups.map((g) => ({
@@ -128,7 +136,7 @@ export function Explorer() {
         points: plotted.filter((p) => g.match(p.film)),
       })),
       context: toPoints(outOfFocus, x, y),
-      missing: inFocus.length - plotted.length,
+      missing: (festival ? films.filter((f) => f.festival === festival) : films).length - plotted.length,
     };
   }, [festival, x, y, colorMode]);
 
@@ -147,7 +155,7 @@ export function Explorer() {
       </h2>
       <p className="mt-1 text-sm text-ink-soft">
         {shown} films{festival ? ` from ${festival}` : ""}
-        {missing > 0 ? `, ${missing} without data for these metrics` : ""}. Hover a dot to see the film; click or tap it to select it.
+        {missing > 0 ? ` (${missing} more without enough images yet; find them with search)` : ""}. Hover a dot to see the film; click or tap it to select it.
       </p>
 
       <div className="mt-5">
@@ -156,11 +164,11 @@ export function Explorer() {
 
       <div className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-sm sm:flex sm:flex-wrap sm:gap-x-5">
         <Select label="Horizontal axis" value={x.key} onChange={(v) => setParam("x", v)}
-          options={METRICS.map((m) => ({ value: m.key, label: m.label }))} />
+          options={METRIC_OPTIONS.map((m) => ({ value: m.key, label: m.label }))} />
         <Select label="Vertical axis" value={y.key} onChange={(v) => setParam("y", v)}
-          options={METRICS.map((m) => ({ value: m.key, label: m.label }))} />
+          options={METRIC_OPTIONS.map((m) => ({ value: m.key, label: m.label }))} />
         <Select label="Color by" value={colorMode.key} onChange={(v) => setParam("color", v)}
-          options={COLOR_MODES.map((c) => ({ value: c.key, label: c.label }))} />
+          options={COLOR_OPTIONS.map((c) => ({ value: c.key, label: c.label }))} />
         <Select label="Festival" value={festival ?? "all"}
           onChange={(v) => setParam("festival", v === "all" ? null : v)}
           options={[{ value: "all", label: "All festivals" }, ...FESTIVALS.map((f) => ({ value: f, label: f }))]} />
@@ -278,11 +286,15 @@ function SelectedFilm({ film, onClear }: { film: Film; onClear: () => void }) {
           {film.director}, {film.country}. {film.festival} {film.edition}
           {film.winner ? ", main prize winner" : ""}.
         </p>
-        <FilmStrip segments={film.segments} className="mt-3 h-5" />
+        {film.dataLevel === "insufficient" ? (
+          <p className="mt-2 text-sm text-ink-soft">Not enough images yet to analyse this film, so it is not on the chart.</p>
+        ) : (
+          <PaletteBar palette={film.palette} className="mt-3 h-5" />
+        )}
       </div>
       <div className="flex items-center gap-4 text-sm">
         <Link href={`/film/${film.id}`} className="rounded-md bg-ink px-4 py-2 text-paper hover:opacity-90">
-          Open fingerprint
+          Open film
         </Link>
         <button type="button" onClick={onClear} className="text-ink-soft underline underline-offset-4 hover:text-ink">
           Clear
@@ -312,7 +324,7 @@ function FilmTooltip({ active, payload, x, y }: TooltipContentProps & { x: Metri
         <dt className="text-ink-soft">{y.label}</dt>
         <dd className="text-right text-ink">{point.y} {y.unit === "0–100" ? "" : y.unit}</dd>
       </dl>
-      <FilmStrip segments={f.segments} className="mt-3 h-4" />
+      <PaletteBar palette={f.palette} className="mt-3 h-4" />
     </div>
   );
 }

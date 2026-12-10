@@ -12,6 +12,7 @@ fi
 # Crea las carpetas que falten (una por película de la competencia), sin tocar las que ya tienen fotos.
 .venv/bin/python3 etl/palette_metrics.py --init
 .venv/bin/python3 etl/palette_metrics.py
+command -v node >/dev/null && node scripts/build-films.mjs || echo "(Node no está instalado: los datos del sitio se regeneran en GitHub.)"
 open data/palettes 2>/dev/null
 echo
 echo "Listo. Se abrió la carpeta con los resultados."
