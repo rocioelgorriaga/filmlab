@@ -8,7 +8,7 @@ Computes, from a LOCAL video file you have the right to process:
 
 Only derived numbers are written. No frame is ever saved to disk.
 
-Requirements: ffmpeg + ffprobe on PATH, and `pip install -r etl/requirements.txt`.
+Requirements: `pip install -r etl/requirements.txt` (includes ffmpeg via static-ffmpeg).
 
 Usage:
   python etl/visual_metrics.py --film-id <id> --video /path/to/file.mkv [--tmdb-runtime 128] [--no-asl]
@@ -28,6 +28,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
+
+try:
+    # Uses ffmpeg/ffprobe from PATH if present; otherwise downloads a static build once.
+    import static_ffmpeg
+    static_ffmpeg.add_paths(weak=True)
+except ImportError:
+    pass
 
 SEGMENTS = 48
 FRAMES_PER_SEGMENT = 8

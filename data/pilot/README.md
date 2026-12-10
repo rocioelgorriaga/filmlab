@@ -4,14 +4,13 @@ Corre en tu computadora, sobre archivos de video que tengas derecho a procesar.
 No sube videos ni guarda fotogramas: solo escribe números y colores en `data/pilot/metrics/`.
 
 ## Preparar (una vez)
-1. Instalar ffmpeg: en Mac `brew install ffmpeg`; en Windows `winget install ffmpeg`.
-2. En la carpeta del repo:
+1. En la carpeta del repo (ffmpeg se instala solo con los requisitos de Python):
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate        # Windows: .venv\Scripts\activate
    pip install -r etl/requirements.txt
    ```
-3. Copiar `data/pilot/videos.local.example.csv` como `data/pilot/videos.local.csv`
+2. Copiar `data/pilot/videos.local.example.csv` como `data/pilot/videos.local.csv`
    y completar la ruta de cada archivo de video. Ese archivo no se sube al repo.
 
 ## Correr

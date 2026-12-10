@@ -1,2 +1,4 @@
 numpy>=1.26
 scenedetect[opencv]>=0.6.4
+# ffmpeg + ffprobe binaries (works on Intel Macs, where Homebrew is no longer supported)
+static-ffmpeg>=3.0
