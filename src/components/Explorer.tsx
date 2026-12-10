@@ -162,7 +162,7 @@ export function Explorer() {
   }, [groups, context]);
 
   return (
-    <section aria-labelledby="explorer-title" className="mx-auto w-full max-w-5xl px-6 pb-16">
+    <section id="explorer" aria-labelledby="explorer-title" className="mx-auto w-full max-w-5xl scroll-mt-6 px-6 pb-8">
       <h2 id="explorer-title" className="font-display text-2xl font-medium tracking-tight">
         {y.label} by {x.label.toLowerCase()}
       </h2>

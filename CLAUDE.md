@@ -43,6 +43,9 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 Tareas chicas, una por vez. No agregar dependencias sin avisar.
 
 ## Visualización
+- Home: portada con la paleta de la Palma de Oro, Hallazgos (`Findings.tsx`, configuran el scatter vía URL), explorador,
+  ganadoras (`Winners.tsx`), festivales comparados (`FestivalCompare.tsx`) y muro de paletas (`PaletteWall.tsx`).
+  Textos y cifras se calculan en `src/lib/insights.ts`: no escribir números a mano en los componentes.
 - Scatter: `src/components/Explorer.tsx`; métricas de ejes en `src/lib/metrics.ts` (clave corta = valor en la URL).
 - Estado en la URL: `x`, `y`, `color`, `festival`, `film` (película seleccionada).
 - Buscador: `src/components/FilmSearch.tsx` (título o director; elegir = seleccionar la película en el scatter).
