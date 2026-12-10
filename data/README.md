@@ -9,5 +9,7 @@ hasta que estén completos (metadata + métricas visuales del piloto).
 | `tmdb/competitions-2025.json` | Metadata de TMDB por película (id, duración, países, directores, géneros) | GitHub → Actions → "Fetch TMDB metadata" → Run workflow |
 | `tmdb/competitions-2025-review.md` | Coincidencias que hay que revisar a mano | Lo genera el mismo workflow |
 
+| `palettes/<film_id>.json` | Paleta característica, brillo y saturación (nivel Paleta) | GitHub → Actions → "Compute palettes from TMDB images", o fotos de prensa con `Calcular paletas.command` |
+
 La key de TMDB vive como secreto del repo (`TMDB_API_KEY`), nunca en el código.
 Atribución requerida: "This product uses the TMDB API but is not endorsed or certified by TMDB."

@@ -30,6 +30,8 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
   No se usan en el sitio hasta tener las métricas visuales reales.
 - Paletas (nivel 1): fotos de prensa en `data/stills/<film_id>/` (locales, nunca se commitean) →
   `etl/palette_metrics.py` (o doble clic en `Calcular paletas.command`) → `data/palettes/<film_id>.json`.
+- Paletas automáticas: workflow "Compute palettes from TMDB images" (`etl/tmdb_palettes.py`) baja backdrops sin texto
+  de TMDB a una carpeta temporal, calcula la paleta y borra las imágenes. Las fotos de prensa locales tienen prioridad.
 - Color característico (opción B) compartido en `color_clusters()` de `etl/visual_metrics.py`.
 - No usar copias no autorizadas de películas (p. ej. releases de sitios de descargas) para ningún dato.
 - Piloto: `data/pilot/` (10 películas) + `etl/visual_metrics.py` (Python, ffmpeg, PySceneDetect). Corre en la
