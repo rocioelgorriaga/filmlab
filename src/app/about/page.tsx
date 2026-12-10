@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BackToExplorer } from "@/components/BackToExplorer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { films } from "@/lib/data";
@@ -16,7 +17,8 @@ export default function AboutPage() {
     <>
       <SiteHeader />
       <main className="mx-auto w-full max-w-3xl flex-1 px-6 pb-16">
-        <h1 className="font-display mt-4 text-4xl font-medium tracking-tight">About the data</h1>
+        <BackToExplorer />
+        <h1 className="font-display mt-6 text-4xl font-medium tracking-tight">About the data</h1>
         <p className="mt-4 text-lg leading-8 text-ink-soft">
           filmlab covers the {films.length} films in the 2025 official competitions of Cannes, Venice, the Berlinale,
           San Sebastián and Locarno. {plotted} have enough images to be analysed today.
@@ -81,7 +83,7 @@ export default function AboutPage() {
 
         <h2 className="font-display mt-10 text-2xl font-medium tracking-tight">Sources</h2>
         <p className="mt-4 leading-7 text-ink-soft">
-          Competition line-ups and winners from each festival&rsquo;s official site. Metadata and images from TMDB.
+          Competition line-ups and awards from each festival&rsquo;s official site and press coverage. Metadata and images from TMDB.
           filmlab publishes only derived numbers and colors, never the images themselves.
         </p>
       </main>

@@ -25,6 +25,8 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
   `data/palettes` y `data/pilot/metrics`. No editarlo a mano. Los workflows de GitHub lo regeneran solos.
 - `dataLevel`: `fingerprint` (película completa), `palette` (8+ imágenes) o `insufficient` (no va al scatter,
   sí al buscador; PRD v1.2 opción A). Métricas sin datos = `null`; el scatter solo ofrece métricas con 5+ películas.
+- Premios oficiales de las competencias en `data/seed/awards-2025.csv` (orden oficial = orden del archivo).
+- Países: todos los coproductores, el de origen primero (`originCountryCodes` de TMDB; requiere correr "Fetch TMDB metadata").
 - Atribución de TMDB obligatoria en el pie de página. "About the data" en `/about`.
 - `/data-check`: página interna para validar que los datos cargan.
 - Datos reales en preparación en `/data` (ver `data/README.md`): lista de competencias 2025 y metadata de TMDB
@@ -43,8 +45,9 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 Tareas chicas, una por vez. No agregar dependencias sin avisar.
 
 ## Visualización
-- Home: portada con la paleta de la Palma de Oro, Hallazgos (`Findings.tsx`, configuran el scatter vía URL), explorador,
-  ganadoras (`Winners.tsx`), festivales comparados (`FestivalCompare.tsx`) y muro de paletas (`PaletteWall.tsx`).
+- Home (scroll narrativo): portada + cifras clave, navegación por secciones, How to read (`HowToRead.tsx`),
+  What the data says (`DataInsights.tsx`, algunas tarjetas configuran el scatter vía URL), explorador, festivales
+  (`FestivalCompare.tsx`), premios (`Awards.tsx`), juego Guess the film (`GuessTheFilm.tsx`) y todas las paletas.
   Textos y cifras se calculan en `src/lib/insights.ts`: no escribir números a mano en los componentes.
 - Scatter: `src/components/Explorer.tsx`; métricas de ejes en `src/lib/metrics.ts` (clave corta = valor en la URL).
 - Estado en la URL: `x`, `y`, `color`, `festival`, `film` (película seleccionada).

@@ -12,7 +12,7 @@ export function BackToExplorer() {
       onClick={() => router.push(lastExplorerHref())}
       className="text-sm text-ink-soft underline underline-offset-4 hover:text-ink"
     >
-      Back to explorer
+      Back to filmlab
     </button>
   );
 }

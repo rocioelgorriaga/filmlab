@@ -1,4 +1,5 @@
 import { festivalStats } from "@/lib/insights";
+import { Section } from "./Section";
 
 // Small multiples: median brightness and median saturation per festival (one measure per chart,
 // same order in both), plus each festival's films as a strip of their characteristic colors.
@@ -7,16 +8,13 @@ export function FestivalCompare() {
   const maxB = Math.max(...stats.map((s) => s.brightness), 1);
   const maxS = Math.max(...stats.map((s) => s.saturation), 1);
   return (
-    <section aria-labelledby="festivals-title" className="mx-auto w-full max-w-5xl px-6 pb-14">
-      <h2 id="festivals-title" className="font-display text-2xl font-medium tracking-tight">
-        Festivals compared
-      </h2>
-      <p className="mt-1 text-sm text-ink-soft">
-        Median of the films analysed in each official competition. Each strip shows every film&rsquo;s most
-        characteristic color, from darkest to lightest.
-      </p>
+    <Section
+      id="festivals"
+      title="Festivals compared"
+      intro="Does each festival have a look? Medians of the films analysed in each competition, and every film’s characteristic color from darkest to lightest."
+    >
 
-      <div className="mt-5 rounded-md bg-white p-4 sm:p-6">
+      <div className="rounded-md bg-white p-4 sm:p-6">
         <div className="hidden grid-cols-[1.1fr_1fr_1fr_1.4fr] gap-6 pb-3 text-sm text-ink-soft sm:grid">
           <span>Festival</span>
           <span>Median brightness</span>
@@ -58,7 +56,7 @@ export function FestivalCompare() {
         </ul>
       </div>
       <p className="mt-2 text-xs text-ink-soft">Festivals with few films analysed (Locarno, San Sebastián) are less reliable.</p>
-    </section>
+    </Section>
   );
 }
 

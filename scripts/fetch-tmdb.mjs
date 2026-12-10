@@ -116,6 +116,9 @@ async function match(film) {
       releaseDate: best.d.release_date || null,
       runtimeMin: best.d.runtime || null,
       countries: (best.d.production_countries ?? []).map((c) => c.name),
+      countryCodes: (best.d.production_countries ?? []).map((c) => c.iso_3166_1),
+      // Main country of origin (TMDB origin_country), shown first; production_countries has no meaningful order
+      originCountryCodes: best.d.origin_country ?? [],
       directors: best.dirs,
       genres,
       format,

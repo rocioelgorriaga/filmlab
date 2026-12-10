@@ -10,6 +10,37 @@ const read = (p) => JSON.parse(readFileSync(p, "utf8"));
 const slug = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
   .replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 const COUNTRY = { "United States of America": "United States", "United Kingdom of Great Britain and Northern Ireland": "United Kingdom" };
+const regionName = new Intl.DisplayNames(["en"], { type: "region" });
+const cleanCountry = (c) => COUNTRY[c] ?? c;
+
+// Minimal CSV reader (quoted fields allowed) for data/seed/awards-*.csv
+function csv(text) {
+  const rows = [];
+  let row = [], field = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"' && text[i + 1] === '"') { field += '"'; i++; } else if (c === '"') q = false; else field += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(field); field = ""; }
+    else if (c === "\n") { row.push(field); rows.push(row); row = []; field = ""; }
+    else if (c !== "\r") field += c;
+  }
+  if (field || row.length) { row.push(field); rows.push(row); }
+  const [head, ...body] = rows.filter((r) => r.some((x) => x.trim()));
+  return body.map((r) => Object.fromEntries(head.map((h, i) => [h.trim(), (r[i] ?? "").trim()])));
+}
+const awardRows = existsSync("data/seed/awards-2025.csv") ? csv(readFileSync("data/seed/awards-2025.csv", "utf8")) : [];
+
+/** Production countries with the origin country first (TMDB lists them in no meaningful order). */
+function orderedCountries(t) {
+  const names = (t.countries ?? []).map(cleanCountry);
+  const codes = t.countryCodes ?? [];
+  const origin = (t.originCountryCodes ?? []).map((code) => {
+    const i = codes.indexOf(code);
+    return i >= 0 ? names[i] : cleanCountry(regionName.of(code) ?? code);
+  });
+  return [...new Set([...origin, ...names])];
+}
 
 const competition = read("data/tmdb/competitions-2025.json").films;
 const films = competition.map((s) => {
@@ -20,7 +51,15 @@ const films = competition.map((s) => {
   const images = pal?.stills ?? 0;
   const dataLevel = fp ? "fingerprint" : images >= MIN_IMAGES ? "palette" : "insufficient";
   const useful = dataLevel !== "insufficient";
-  const country = t.countries?.[0] ?? "";
+  const countries = orderedCountries(t);
+  const awards = awardRows
+    .filter((a) => a.festival === s.festival && a.title === s.title)
+    .map((a) => ({
+      prize: a.prize,
+      recipient: a.recipient || null,
+      main: a.main === "true",
+      rank: awardRows.filter((r) => r.festival === a.festival).indexOf(a),
+    }));
   return {
     id,
     tmdbId: t.id ?? null,
@@ -28,11 +67,13 @@ const films = competition.map((s) => {
     originalTitle: s.original_title || (t.originalTitle && t.originalTitle !== s.title ? t.originalTitle : null),
     year: Number((t.releaseDate ?? "").slice(0, 4)) || Number(s.edition),
     runtimeMin: t.runtimeMin ?? fp?.video?.durationMin ?? null,
-    country: COUNTRY[country] ?? country,
+    country: countries[0] ?? "",
+    countries,
     director: s.director.split(";").map((d) => d.trim()).join(", "),
     festival: s.festival,
     edition: Number(s.edition),
     winner: s.winner === true || s.winner === "true",
+    awards,
     format: t.format ?? "Fiction",
     dataLevel,
     palette: (pal?.palette ?? []).map(({ hex, share }) => ({ hex, share })),
@@ -48,4 +89,6 @@ const films = competition.map((s) => {
 const dataset = { isMock: false, generatedAt: new Date().toISOString(), films };
 writeFileSync("src/data/films.json", JSON.stringify(dataset) + "\n");
 const count = (lvl) => films.filter((f) => f.dataLevel === lvl).length;
+const unmatched = awardRows.filter((a) => !films.some((f) => f.festival === a.festival && f.title === a.title));
+if (unmatched.length) console.warn("Awards with no matching film:", unmatched.map((a) => `${a.festival}: ${a.title}`).join("; "));
 console.log(`films.json: ${films.length} films · fingerprint ${count("fingerprint")} · palette ${count("palette")} · insufficient ${count("insufficient")}`);

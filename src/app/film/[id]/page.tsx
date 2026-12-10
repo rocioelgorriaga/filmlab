@@ -9,6 +9,8 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { competitionMedian, films, getFilm } from "@/lib/data";
 import { METRICS } from "@/lib/metrics";
+import { countryLine } from "@/lib/format";
+import { percentile } from "@/lib/insights";
 import type { Film } from "@/types/film";
 
 export function generateStaticParams() {
@@ -37,6 +39,20 @@ function sourceNote(f: Film) {
     : `Palette computed from ${n} still images listed on TMDB.`;
 }
 
+/** "Brighter than 85% of the competition." — plain-language position of the film. */
+function compareLine(pct: number | null, key: string): string {
+  if (pct === null) return "";
+  const word: Record<string, [string, string]> = {
+    brightness: ["Brighter", "Darker"],
+    saturation: ["More vivid", "More muted"],
+    runtime: ["Longer", "Shorter"],
+    asl: ["Slower cutting", "Faster cutting"],
+    "color-variation": ["More color change", "Less color change"],
+  };
+  const [up, down] = word[key] ?? ["Higher", "Lower"];
+  return pct >= 50 ? `${up} than ${pct}% of the competition.` : `${down} than ${100 - pct}% of the competition.`;
+}
+
 export default async function FilmPage(props: PageProps<"/film/[id]">) {
   const { id } = await props.params;
   const film = getFilm(id);
@@ -54,14 +70,28 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
         </h1>
         {film.originalTitle && <p className="mt-1 text-lg text-ink-soft italic">{film.originalTitle}</p>}
         <p className="mt-3 text-lg text-ink-soft">
-          {film.director}
-          {film.country ? `, ${film.country}` : ""}. {film.format}
+          Directed by {film.director}. {film.format}
           {film.runtimeMin ? `, ${film.runtimeMin} min` : ""}.
         </p>
-        <p className="text-ink-soft">
-          {FESTIVAL_NAME[film.festival]} {film.edition}, official competition
-          {film.winner ? ", main prize winner" : ""}.
-        </p>
+        {film.countries.length > 0 && (
+          <p className="text-ink-soft">
+            {film.countries.length === 1 ? "Country" : "Countries"}: {countryLine(film)}.
+          </p>
+        )}
+        <p className="text-ink-soft">{FESTIVAL_NAME[film.festival]} {film.edition}, official competition.</p>
+        {film.awards.length > 0 && (
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {film.awards.map((a) => (
+              <li
+                key={a.prize}
+                className={`rounded-full px-3 py-1 text-sm ${a.main ? "bg-ink text-paper" : "border border-rule bg-white text-ink"}`}
+              >
+                {a.prize}
+                {a.recipient ? ` · ${a.recipient}` : ""}
+              </li>
+            ))}
+          </ul>
+        )}
 
         <section aria-labelledby="palette-title" className="mt-10">
           <div className="flex items-end justify-between gap-4">
@@ -136,8 +166,9 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
                     <dd className="mt-1 text-2xl text-ink">{`${v}${unit}`}</dd>
                     {peers.length >= 5 && (
                       <dd className="mt-1 text-sm text-ink-soft">
-                        Median of {peers.length} competition films: {competitionMedian(m.value, peers)}
-                        {unit}
+                        {compareLine(percentile(film, m.value), m.key)} Median of {peers.length} films:{" "}
+                        {competitionMedian(m.value, peers)}
+                        {unit}.
                       </dd>
                     )}
                     <dd className="mt-1 text-sm text-ink-soft">{m.hint}</dd>

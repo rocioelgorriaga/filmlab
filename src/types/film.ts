@@ -25,6 +25,16 @@ export interface Segment {
   brightness: number;
 }
 
+export interface Award {
+  prize: string;
+  /** Person awarded, for acting/directing/writing prizes */
+  recipient: string | null;
+  /** The festival's top prize */
+  main: boolean;
+  /** Position in the festival's official award list (0 = top prize) */
+  rank: number;
+}
+
 export interface PaletteColor {
   hex: string;
   /** Share of the (lit) image area this color covers, 0–1 */
@@ -46,14 +56,18 @@ export interface Film {
   /** Release year (falls back to the festival edition) */
   year: number;
   runtimeMin: number | null;
-  /** Main production country */
+  /** Main production country (origin country when known) */
   country: string;
+  /** Every production country, origin first */
+  countries: string[];
   director: string;
   festival: Festival;
   /** Festival edition year */
   edition: number;
   /** Won the festival's main prize */
   winner: boolean;
+  /** Every competition award this film received (main prize included) */
+  awards: Award[];
   format: FilmFormat;
   dataLevel: DataLevel;
   /** Up to 5 characteristic colors, most characteristic first */

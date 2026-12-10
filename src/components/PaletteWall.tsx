@@ -1,21 +1,20 @@
 import Link from "next/link";
 import { FESTIVALS, FESTIVAL_LABEL, analysed } from "@/lib/insights";
 import { PaletteBar } from "./PaletteBar";
+import { Section } from "./Section";
 
 export function PaletteWall() {
   return (
-    <section aria-labelledby="wall-title" className="mx-auto w-full max-w-5xl px-6 pb-16">
-      <h2 id="wall-title" className="font-display text-2xl font-medium tracking-tight">
-        Every palette
-      </h2>
-      <p className="mt-1 text-sm text-ink-soft">
-        {analysed.length} films from the 2025 official competitions. Select one to open it.
-      </p>
+    <Section
+      id="palettes"
+      title="All palettes"
+      intro={`${analysed.length} films from the 2025 official competitions, by festival. Select one to open it.`}
+    >
       {FESTIVALS.map((fe) => {
         const list = analysed.filter((f) => f.festival === fe).sort((a, b) => a.title.localeCompare(b.title));
         if (list.length === 0) return null;
         return (
-          <div key={fe} className="mt-8">
+          <div key={fe} className="mt-8 first:mt-0">
             <h3 className="text-sm font-medium text-ink">{FESTIVAL_LABEL[fe]}</h3>
             <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-3 lg:grid-cols-4">
               {list.map((f) => (
@@ -24,7 +23,7 @@ export function PaletteWall() {
                     <PaletteBar palette={f.palette} className="h-12" />
                     <span className="mt-1.5 block truncate text-sm text-ink group-hover:underline">
                       {f.title}
-                      {f.winner && <span className="text-ink-soft"> · winner</span>}
+                      {f.awards.length > 0 && <span className="text-ink-soft"> · {f.awards.length === 1 ? "award" : `${f.awards.length} awards`}</span>}
                     </span>
                     <span className="block truncate text-xs text-ink-soft">{f.director}</span>
                   </Link>
@@ -34,6 +33,7 @@ export function PaletteWall() {
           </div>
         );
       })}
-    </section>
+      <div className="pb-16" />
+    </Section>
   );
 }

@@ -17,6 +17,7 @@ import { films } from "@/lib/data";
 import { DEFAULT_X, DEFAULT_Y, availableMetrics, getMetric, type Metric } from "@/lib/metrics";
 import type { Film, Festival } from "@/types/film";
 import { PaletteBar } from "./PaletteBar";
+import { awardLine, countryLine } from "@/lib/format";
 import { exportChart } from "@/lib/export-png";
 import { FilmSearch } from "./FilmSearch";
 import { rememberExplorerView } from "@/lib/explorer-view";
@@ -47,10 +48,11 @@ const COLOR_MODES: { key: ColorMode; label: string; groups: Group[] }[] = [
   },
   {
     key: "winner",
-    label: "Main prize",
+    label: "Awards",
     groups: [
-      { key: "winner", label: "Main prize winner", color: SLOT[1], match: (f) => f.winner },
-      { key: "competition", label: "In competition", color: SLOT[0], match: (f) => !f.winner },
+      { key: "winner", label: "Top prize", color: SLOT[1], match: (f) => f.winner },
+      { key: "award", label: "Other award", color: SLOT[2], match: (f) => !f.winner && f.awards.length > 0 },
+      { key: "competition", label: "No award", color: SLOT[0], match: (f) => f.awards.length === 0 },
     ],
   },
   {
@@ -162,8 +164,9 @@ export function Explorer() {
   }, [groups, context]);
 
   return (
-    <section id="explorer" aria-labelledby="explorer-title" className="mx-auto w-full max-w-5xl scroll-mt-6 px-6 pb-8">
-      <h2 id="explorer-title" className="font-display text-2xl font-medium tracking-tight">
+    <section id="explorer" aria-labelledby="explorer-title" className="mx-auto w-full max-w-5xl scroll-mt-6 px-6 pt-14">
+      <p className="text-sm text-ink-soft">Explore</p>
+      <h2 id="explorer-title" className="font-display text-3xl font-medium tracking-tight">
         {y.label} by {x.label.toLowerCase()}
       </h2>
       <p className="mt-1 text-sm text-ink-soft">
@@ -306,8 +309,8 @@ function SelectedFilm({ film, onClear }: { film: Film; onClear: () => void }) {
       <div className="min-w-0 flex-1">
         <p className="font-medium text-ink">{film.title}</p>
         <p className="text-sm text-ink-soft">
-          {film.director}, {film.country}. {film.festival} {film.edition}
-          {film.winner ? ", main prize winner" : ""}.
+          {film.director}, {countryLine(film, 2)}. {film.festival} {film.edition}.
+          {film.awards.length > 0 && <span className="block text-ink">{awardLine(film)}</span>}
         </p>
         {film.dataLevel === "insufficient" ? (
           <p className="mt-2 text-sm text-ink-soft">Not enough images yet to analyse this film, so it is not on the chart.</p>
@@ -335,12 +338,12 @@ function FilmTooltip({ active, payload, x, y }: TooltipContentProps & { x: Metri
     <div className="w-64 rounded-md border border-rule bg-white p-3 text-sm shadow-sm">
       <p className="font-medium text-ink">{f.title}</p>
       <p className="text-ink-soft">
-        {f.director}, {f.country}
+        {f.director}, {countryLine(f, 2)}
       </p>
       <p className="text-ink-soft">
         {f.festival} {f.edition}
-        {f.winner ? ", main prize winner" : ""}
       </p>
+      {f.awards.length > 0 && <p className="text-ink">{awardLine(f)}</p>}
       <dl className="mt-2 grid grid-cols-[1fr_auto] gap-x-3 tabular-nums">
         <dt className="text-ink-soft">{x.label}</dt>
         <dd className="text-right text-ink">{point.x} {x.unit === "0–100" ? "" : x.unit}</dd>
