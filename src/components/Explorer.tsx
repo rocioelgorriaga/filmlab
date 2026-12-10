@@ -17,6 +17,7 @@ import { films } from "@/lib/data";
 import { DEFAULT_X, DEFAULT_Y, METRICS, getMetric, type Metric } from "@/lib/metrics";
 import type { Film, Festival } from "@/types/film";
 import { FilmStrip } from "./FilmStrip";
+import { FilmSearch } from "./FilmSearch";
 import { rememberExplorerView } from "@/lib/explorer-view";
 
 // Categorical slots validated for scatter (all-pairs, colorblind-safe): max 3 hues.
@@ -149,7 +150,11 @@ export function Explorer() {
         {missing > 0 ? `, ${missing} without data for these metrics` : ""}. Hover a dot to see the film; click or tap it to select it.
       </p>
 
-      <div className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 text-sm sm:flex sm:flex-wrap sm:gap-x-5">
+      <div className="mt-5">
+        <FilmSearch films={films} onPick={(f) => setParam("film", f.id)} />
+      </div>
+
+      <div className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-sm sm:flex sm:flex-wrap sm:gap-x-5">
         <Select label="Horizontal axis" value={x.key} onChange={(v) => setParam("x", v)}
           options={METRICS.map((m) => ({ value: m.key, label: m.label }))} />
         <Select label="Vertical axis" value={y.key} onChange={(v) => setParam("y", v)}
