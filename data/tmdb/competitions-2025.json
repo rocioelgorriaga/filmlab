@@ -1,6 +1,6 @@
 {
   "source": "TMDB",
-  "fetchedAt": "2026-12-10T16:33:58.099Z",
+  "fetchedAt": "2026-12-10T16:37:44.671Z",
   "films": [
     {
       "festival": "Cannes",
@@ -9,6 +9,7 @@
       "original_title": "",
       "director": "Wes Anderson",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1137350,
@@ -39,6 +40,7 @@
       "original_title": "",
       "director": "Ari Aster",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 648878,
@@ -69,6 +71,7 @@
       "original_title": "Kuang Ye Shi Dai",
       "director": "Bi Gan",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 878608,
@@ -99,6 +102,7 @@
       "original_title": "Jeunes Mères",
       "director": "Jean-Pierre Dardenne; Luc Dardenne",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1242015,
@@ -128,6 +132,7 @@
       "original_title": "",
       "director": "Julia Ducournau",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1284460,
@@ -158,6 +163,7 @@
       "original_title": "",
       "director": "Chie Hayakawa",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1392527,
@@ -189,6 +195,7 @@
       "original_title": "",
       "director": "Oliver Hermanus",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 891584,
@@ -220,6 +227,7 @@
       "original_title": "La Petite Dernière",
       "director": "Hafsia Herzi",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 961077,
@@ -249,6 +257,7 @@
       "original_title": "Sirat",
       "director": "Oliver Laxe",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1151272,
@@ -278,6 +287,7 @@
       "original_title": "",
       "director": "Richard Linklater",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1254808,
@@ -307,6 +317,7 @@
       "original_title": "",
       "director": "Sergei Loznitsa",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1257406,
@@ -342,6 +353,7 @@
       "original_title": "",
       "director": "Mario Martone",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1310830,
@@ -371,6 +383,7 @@
       "original_title": "O Agente Secreto",
       "director": "Kleber Mendonça Filho",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1220564,
@@ -404,6 +417,7 @@
       "original_title": "Dossier 137",
       "director": "Dominik Moll",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1294698,
@@ -432,6 +446,7 @@
       "original_title": "",
       "director": "Jafar Panahi",
       "winner": true,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1456349,
@@ -464,6 +479,7 @@
       "original_title": "",
       "director": "Lynne Ramsay",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1033148,
@@ -491,6 +507,7 @@
       "original_title": "",
       "director": "Kelly Reichardt",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1352624,
@@ -520,6 +537,7 @@
       "original_title": "Zan o Bacheh",
       "director": "Saeed Roustaee",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1430386,
@@ -548,6 +566,7 @@
       "original_title": "",
       "director": "Tarik Saleh",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1220566,
@@ -581,6 +600,7 @@
       "original_title": "In die Sonne schauen",
       "director": "Mascha Schilinski",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1221061,
@@ -608,6 +628,7 @@
       "original_title": "",
       "director": "Carla Simón",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1182861,
@@ -636,6 +657,7 @@
       "original_title": "Affeksjonsverdi",
       "director": "Joachim Trier",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1124566,
@@ -669,6 +691,7 @@
       "original_title": "",
       "director": "Paolo Sorrentino",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1397364,
@@ -696,6 +719,7 @@
       "original_title": "Le Mage du Kremlin",
       "director": "Olivier Assayas",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1291659,
@@ -725,6 +749,7 @@
       "original_title": "",
       "director": "Noah Baumbach",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1069905,
@@ -754,6 +779,7 @@
       "original_title": "",
       "director": "Kaouther Ben Hania",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1480382,
@@ -790,6 +816,7 @@
       "original_title": "",
       "director": "Kathryn Bigelow",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1290159,
@@ -817,6 +844,7 @@
       "original_title": "Ri gua zhong tian",
       "director": "Cai Shangjun",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1329673,
@@ -845,6 +873,7 @@
       "original_title": "",
       "director": "Guillermo del Toro",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1062722,
@@ -875,6 +904,7 @@
       "original_title": "",
       "director": "Leonardo Di Costanzo",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1438959,
@@ -904,6 +934,7 @@
       "original_title": "À pied d'œuvre",
       "director": "Valérie Donzelli",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1430820,
@@ -931,6 +962,7 @@
       "original_title": "",
       "director": "Ildikó Enyedi",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1168719,
@@ -962,6 +994,7 @@
       "original_title": "",
       "director": "Mona Fastvold",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1401281,
@@ -994,6 +1027,7 @@
       "original_title": "",
       "director": "Jim Jarmusch",
       "winner": true,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1159206,
@@ -1026,6 +1060,7 @@
       "original_title": "",
       "director": "Yorgos Lanthimos",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 701387,
@@ -1058,6 +1093,7 @@
       "original_title": "",
       "director": "Pietro Marcello",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1291202,
@@ -1087,6 +1123,7 @@
       "original_title": "",
       "director": "Franco Maresco",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1276271,
@@ -1114,6 +1151,7 @@
       "original_title": "Árva",
       "director": "László Nemes",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 803208,
@@ -1145,6 +1183,7 @@
       "original_title": "L'Étranger",
       "director": "François Ozon",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1429348,
@@ -1175,6 +1214,7 @@
       "original_title": "Eojjeol suga eopda",
       "director": "Park Chan-wook",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 639988,
@@ -1205,6 +1245,7 @@
       "original_title": "Sotto le nuvole",
       "director": "Gianfranco Rosi",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1457188,
@@ -1233,6 +1274,7 @@
       "original_title": "",
       "director": "Benny Safdie",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 760329,
@@ -1262,27 +1304,26 @@
       "original_title": "Nühai",
       "director": "Shu Qi",
       "winner": false,
-      "match": "low",
+      "imdb_id": "tt33396536",
+      "match": "high",
       "tmdb": {
-        "id": 1280450,
-        "title": "Stolen Girl",
-        "originalTitle": "Stolen Girl",
-        "releaseDate": "2025-09-04",
-        "runtimeMin": 110,
+        "id": 1357759,
+        "title": "Girl",
+        "originalTitle": "女孩",
+        "releaseDate": "2025-10-31",
+        "runtimeMin": 125,
         "countries": [
-          "United Kingdom",
-          "United States"
+          "Taiwan",
+          "China"
         ],
         "directors": [
-          "James Kent"
+          "Shu Qi"
         ],
         "genres": [
-          "Thriller",
-          "Action",
-          "Adventure"
+          "Drama"
         ],
         "format": "Fiction",
-        "imdbId": "tt4682810"
+        "imdbId": "tt33396536"
       }
     },
     {
@@ -1292,6 +1333,7 @@
       "original_title": "",
       "director": "Léonor Serraille",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1256192,
@@ -1321,6 +1363,7 @@
       "original_title": "",
       "director": "Richard Linklater",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1299655,
@@ -1350,6 +1393,7 @@
       "original_title": "La cache",
       "director": "Lionel Baier",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1266809,
@@ -1380,6 +1424,7 @@
       "original_title": "",
       "director": "Michel Franco",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1134463,
@@ -1411,6 +1456,7 @@
       "original_title": "Drømmer",
       "director": "Dag Johan Haugerud",
       "winner": true,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1228682,
@@ -1439,7 +1485,8 @@
       "original_title": "Geu jayeoni nege mworago hani",
       "director": "Hong Sangsoo",
       "winner": false,
-      "match": "low",
+      "imdb_id": "",
+      "match": "high",
       "tmdb": {
         "id": 1418849,
         "title": "What Does That Nature Say to You",
@@ -1466,6 +1513,7 @@
       "original_title": "",
       "director": "Rebecca Lenkiewicz",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 933490,
@@ -1495,6 +1543,7 @@
       "original_title": "",
       "director": "Mary Bronstein",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1160360,
@@ -1522,6 +1571,7 @@
       "original_title": "",
       "director": "Radu Jude",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1410189,
@@ -1554,6 +1604,7 @@
       "original_title": "El mensaje",
       "director": "Iván Fund",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1339361,
@@ -1583,6 +1634,7 @@
       "original_title": "",
       "director": "Johanna Moder",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1421148,
@@ -1613,6 +1665,7 @@
       "original_title": "Reflet dans un diamant mort",
       "director": "Hélène Cattet; Bruno Forzani",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1013446,
@@ -1646,6 +1699,7 @@
       "original_title": "Sheng xi zhi di",
       "director": "Huo Meng",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1421153,
@@ -1673,6 +1727,7 @@
       "original_title": "Strichka chasu",
       "director": "Kateryna Gornostai",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1421157,
@@ -1703,6 +1758,7 @@
       "original_title": "La Tour de Glace",
       "director": "Lucile Hadžihalilović",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1143440,
@@ -1732,6 +1788,7 @@
       "original_title": "O último azul",
       "director": "Gabriel Mascaro",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1172265,
@@ -1764,6 +1821,7 @@
       "original_title": "Was Marielle weiß",
       "director": "Frédéric Hambalek",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1416893,
@@ -1793,6 +1851,7 @@
       "original_title": "Xiang fei de nv hai",
       "director": "Vivian Qu",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1275332,
@@ -1820,6 +1879,7 @@
       "original_title": "",
       "director": "Ameer Fakher Eldin",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1189738,
@@ -1853,6 +1913,7 @@
       "original_title": "27 noches",
       "director": "Daniel Hendler",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1327769,
@@ -1880,6 +1941,7 @@
       "original_title": "",
       "director": "Edward Berger",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1272166,
@@ -1909,6 +1971,7 @@
       "original_title": "",
       "director": "Dolores Fonzi",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1301844,
@@ -1937,6 +2000,7 @@
       "original_title": "Las corrientes",
       "director": "Milagros Mumenthaler",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1031084,
@@ -1965,6 +2029,7 @@
       "original_title": "",
       "director": "Alice Winocour",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1390382,
@@ -1993,6 +2058,7 @@
       "original_title": "Le Cri des gardes",
       "director": "Claire Denis",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1254800,
@@ -2021,6 +2087,7 @@
       "original_title": "Deux pianos",
       "director": "Arnaud Desplechin",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1331349,
@@ -2051,6 +2118,7 @@
       "original_title": "Los domingos",
       "director": "Alauda Ruiz de Azúa",
       "winner": true,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1443576,
@@ -2079,6 +2147,7 @@
       "original_title": "",
       "director": "Agnieszka Holland",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1157322,
@@ -2110,6 +2179,7 @@
       "original_title": "Historias del buen valle",
       "director": "José Luis Guerin",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1457842,
@@ -2138,6 +2208,7 @@
       "original_title": "Jianyu laide mama",
       "director": "Qin Xiaoyu",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1532474,
@@ -2165,6 +2236,7 @@
       "original_title": "",
       "director": "Jose Mari Goenaga; Aitor Arregi",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1400214,
@@ -2193,6 +2265,7 @@
       "original_title": "",
       "director": "James Vanderbilt",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1214931,
@@ -2222,6 +2295,7 @@
       "original_title": "SAI",
       "director": "Yutaro Seki; Kentaro Hirase",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1521352,
@@ -2251,6 +2325,7 @@
       "original_title": "Six jours ce printemps-là",
       "director": "Joachim Lafosse",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1154728,
@@ -2281,6 +2356,7 @@
       "original_title": "",
       "director": "Alberto Rodríguez",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1464374,
@@ -2310,6 +2386,7 @@
       "original_title": "",
       "director": "Olmo Omerzu",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1532470,
@@ -2340,6 +2417,7 @@
       "original_title": "Linije želje",
       "director": "Dane Komljen",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1268429,
@@ -2371,6 +2449,7 @@
       "original_title": "",
       "director": "Rosanne Pel",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1510304,
@@ -2399,6 +2478,7 @@
       "original_title": "",
       "director": "Radu Jude",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1323409,
@@ -2433,6 +2513,7 @@
       "original_title": "",
       "director": "Alexandre Koberidze",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1057888,
@@ -2462,6 +2543,7 @@
       "original_title": "Bog neće pomoći",
       "director": "Hana Jušić",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1457734,
@@ -2497,6 +2579,7 @@
       "original_title": "Le Lac",
       "director": "Fabrice Aragno",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 846580,
@@ -2524,6 +2607,7 @@
       "original_title": "",
       "director": "Ben Rivers",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1510310,
@@ -2556,6 +2640,7 @@
       "original_title": "",
       "director": "Abdellatif Kechiche",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 661568,
@@ -2585,6 +2670,7 @@
       "original_title": "Le Bambini",
       "director": "Valentina Bertani; Nicole Bertani",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1510300,
@@ -2616,6 +2702,7 @@
       "original_title": "Sehnsucht in Sangerhausen",
       "director": "Julian Radlmaier",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1426965,
@@ -2644,6 +2731,7 @@
       "original_title": "As Estações",
       "director": "Maureen Fazendeiro",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1042910,
@@ -2674,6 +2762,7 @@
       "original_title": "",
       "director": "Janicke Askevold",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1471537,
@@ -2706,6 +2795,7 @@
       "original_title": "",
       "director": "Ivana Mladenović",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1510305,
@@ -2737,6 +2827,7 @@
       "original_title": "",
       "director": "Abbas Fahdel",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1510307,
@@ -2764,6 +2855,7 @@
       "original_title": "Tabi to hibi",
       "director": "Sho Miyake",
       "winner": true,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1462735,
@@ -2791,6 +2883,7 @@
       "original_title": "",
       "director": "Elsa Kremser; Levin Peter",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1318811,
@@ -2821,6 +2914,7 @@
       "original_title": "",
       "director": "Kamal Aljafari",
       "winner": false,
+      "imdb_id": "",
       "match": "high",
       "tmdb": {
         "id": 1510306,
