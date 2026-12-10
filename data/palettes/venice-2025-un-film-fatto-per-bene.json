@@ -1,6 +1,6 @@
 {
  "filmId": "venice-2025-un-film-fatto-per-bene",
- "computedAt": "2026-12-10T21:18:31+00:00",
+ "computedAt": "2026-12-10T23:37:23+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,38 +10,38 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#67594f",
-   "share": 0.47,
-   "chroma": 8.9
-  },
-  {
-   "hex": "#9b8a81",
-   "share": 0.144,
+   "hex": "#64584d",
+   "share": 0.39,
    "chroma": 8.7
   },
   {
-   "hex": "#bca99f",
-   "share": 0.082,
-   "chroma": 9.1
+   "hex": "#908075",
+   "share": 0.14,
+   "chroma": 9.0
   },
   {
-   "hex": "#e6e5e5",
-   "share": 0.141,
-   "chroma": 0.4
+   "hex": "#ab9a91",
+   "share": 0.106,
+   "chroma": 8.5
   },
   {
-   "hex": "#d4cac5",
-   "share": 0.094,
-   "chroma": 4.7
+   "hex": "#e4e2e1",
+   "share": 0.174,
+   "chroma": 1.0
+  },
+  {
+   "hex": "#3c342c",
+   "share": 0.096,
+   "chroma": 6.9
   }
  ],
- "avgBrightness": 53.7,
+ "avgBrightness": 54.0,
  "avgSaturation": 7.3,
  "perStill": [
   {
    "file": "/lYhpl0vilv0CwLH5rZypRSqxeZx.jpg",
-   "hex": "#65584e",
-   "brightness": 53.7,
+   "hex": "#5b5045",
+   "brightness": 54.0,
    "saturation": 7.3
   }
  ],

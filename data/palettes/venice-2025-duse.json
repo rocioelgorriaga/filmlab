@@ -1,6 +1,6 @@
 {
  "filmId": "venice-2025-duse",
- "computedAt": "2026-12-10T21:18:31+00:00",
+ "computedAt": "2026-12-10T23:37:22+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,68 +10,68 @@
  "stills": 6,
  "palette": [
   {
-   "hex": "#d6b98e",
-   "share": 0.184,
-   "chroma": 26.0
+   "hex": "#d8bd94",
+   "share": 0.186,
+   "chroma": 24.5
   },
   {
-   "hex": "#9b8e61",
-   "share": 0.144,
-   "chroma": 25.7
+   "hex": "#a69465",
+   "share": 0.133,
+   "chroma": 27.4
   },
   {
-   "hex": "#916849",
-   "share": 0.088,
-   "chroma": 27.1
+   "hex": "#8c694b",
+   "share": 0.106,
+   "chroma": 24.8
   },
   {
-   "hex": "#68624c",
-   "share": 0.172,
-   "chroma": 13.5
+   "hex": "#585240",
+   "share": 0.141,
+   "chroma": 11.7
   },
   {
-   "hex": "#063b45",
-   "share": 0.097,
-   "chroma": 15.8
+   "hex": "#7f7d65",
+   "share": 0.122,
+   "chroma": 13.9
   }
  ],
- "avgBrightness": 40.5,
+ "avgBrightness": 40.8,
  "avgSaturation": 15.4,
  "perStill": [
   {
    "file": "/91yMEHiOfzMv0Lq7uV9MPKTpTJC.jpg",
-   "hex": "#90765b",
-   "brightness": 31.7,
+   "hex": "#836247",
+   "brightness": 32.1,
    "saturation": 9.6
   },
   {
    "file": "/oR8G8UQk6OjMNIl53a8YdV4ORZI.jpg",
-   "hex": "#023d49",
-   "brightness": 42.2,
+   "hex": "#02323d",
+   "brightness": 42.5,
    "saturation": 12.7
   },
   {
    "file": "/21bpUDrzwBBygM0lgPlJiIYu6ch.jpg",
-   "hex": "#8b865c",
-   "brightness": 34.9,
+   "hex": "#a09768",
+   "brightness": 35.3,
    "saturation": 18.3
   },
   {
    "file": "/eNpch7JyOJKCB8nQf2t0RinQqRD.jpg",
-   "hex": "#916546",
-   "brightness": 31.7,
+   "hex": "#8f6546",
+   "brightness": 31.9,
    "saturation": 11.2
   },
   {
    "file": "/9DjnYAtmAXt286O6TbHfjrWBl0I.jpg",
-   "hex": "#d8bb91",
-   "brightness": 65.1,
-   "saturation": 20.2
+   "hex": "#dcc3a0",
+   "brightness": 65.3,
+   "saturation": 20.1
   },
   {
    "file": "/gTqoT7jI0YrsEKrNET9Dx3gimU0.jpg",
-   "hex": "#9d9061",
-   "brightness": 37.3,
+   "hex": "#9f9263",
+   "brightness": 37.5,
    "saturation": 20.2
   }
  ],
