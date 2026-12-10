@@ -46,6 +46,8 @@ Tareas chicas, una por vez. No agregar dependencias sin avisar.
 - Scatter: `src/components/Explorer.tsx`; métricas de ejes en `src/lib/metrics.ts` (clave corta = valor en la URL).
 - Estado en la URL: `x`, `y`, `color`, `festival`, `film` (película seleccionada).
 - Buscador: `src/components/FilmSearch.tsx` (título o director; elegir = seleccionar la película en el scatter).
+- Descarga PNG: `src/lib/export-png.ts` (canvas en el navegador, sin dependencias): gráfico del explorador y tarjeta
+  1200x630 con la paleta de cada película. Solo dibuja datos derivados, nunca imágenes.
 - Huella: `src/components/Fingerprint.tsx` (SVG propio), página `/film/[id]` generada estática para cada película.
 - Colores categóricos: máximo 3 en el scatter (validados para daltonismo): `#257de0`, `#f47230`, `#00b894`.
   Por eso Festival (5 valores) es un filtro que resalta, no un color. No agregar un 4.º color.

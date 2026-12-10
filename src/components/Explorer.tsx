@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo } from "react";
+import { useCallback, useMemo, useRef } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import {
@@ -17,6 +17,7 @@ import { films } from "@/lib/data";
 import { DEFAULT_X, DEFAULT_Y, availableMetrics, getMetric, type Metric } from "@/lib/metrics";
 import type { Film, Festival } from "@/types/film";
 import { PaletteBar } from "./PaletteBar";
+import { exportChart } from "@/lib/export-png";
 import { FilmSearch } from "./FilmSearch";
 import { rememberExplorerView } from "@/lib/explorer-view";
 
@@ -141,6 +142,18 @@ export function Explorer() {
   }, [festival, x, y, colorMode]);
 
   const shown = groups.reduce((n, g) => n + g.points.length, 0);
+  const chartBox = useRef<HTMLDivElement>(null);
+
+  function downloadChart() {
+    const svg = chartBox.current?.querySelector("svg.recharts-surface") as SVGSVGElement | null;
+    if (!svg) return;
+    const legend = [
+      ...(colorMode.groups.length > 1 ? colorMode.groups.map((g) => ({ label: g.label, color: g.color })) : []),
+      ...(festival ? [{ label: "Other festivals", color: CONTEXT_GRAY }] : []),
+    ];
+    const sub = `${shown} films from the 2025 official competitions${festival ? `, ${festival} highlighted` : ""}`;
+    void exportChart(svg, `${y.label} by ${x.label.toLowerCase()}`, sub, legend);
+  }
 
   // Axes cover every dot drawn, including the gray context ones.
   const { xScale, yScale } = useMemo(() => {
@@ -191,7 +204,7 @@ export function Explorer() {
         </ul>
       )}
 
-      <div className="mt-4 h-[420px] w-full rounded-md bg-white p-2 sm:h-[520px] sm:p-4">
+      <div ref={chartBox} className="mt-4 h-[420px] w-full rounded-md bg-white p-2 sm:h-[520px] sm:p-4">
         <ResponsiveContainer width="100%" height="100%">
           <ScatterChart margin={{ top: 12, right: 16, bottom: 36, left: 12 }}>
             <CartesianGrid stroke="#e7e7e7" />
@@ -241,6 +254,16 @@ export function Explorer() {
             ))}
           </ScatterChart>
         </ResponsiveContainer>
+      </div>
+
+      <div className="mt-3 flex justify-end">
+        <button
+          type="button"
+          onClick={downloadChart}
+          className="rounded-md border border-rule bg-white px-4 py-2 text-sm text-ink hover:bg-paper"
+        >
+          Download PNG
+        </button>
       </div>
 
       {selected && <SelectedFilm film={selected} onClear={() => setParam("film", null)} />}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BackToExplorer } from "@/components/BackToExplorer";
+import { DownloadPaletteButton } from "@/components/DownloadPaletteButton";
 import { Fingerprint } from "@/components/Fingerprint";
 import { PaletteBar } from "@/components/PaletteBar";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -63,9 +64,12 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
         </p>
 
         <section aria-labelledby="palette-title" className="mt-10">
-          <h2 id="palette-title" className="font-display text-2xl font-medium tracking-tight">
-            Palette
-          </h2>
+          <div className="flex items-end justify-between gap-4">
+            <h2 id="palette-title" className="font-display text-2xl font-medium tracking-tight">
+              Palette
+            </h2>
+            {film.dataLevel !== "insufficient" && <DownloadPaletteButton film={film} />}
+          </div>
           {film.dataLevel === "insufficient" ? (
             <p className="mt-2 max-w-2xl text-ink-soft">
               Not enough images of this film yet to compute a reliable palette
