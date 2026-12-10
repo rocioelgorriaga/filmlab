@@ -1,0 +1,76 @@
+{
+ "filmId": "locarno-2025-white-snail",
+ "computedAt": "2026-12-10T21:24:11+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#e62373",
+   "share": 0.227,
+   "chroma": 72.5
+  },
+  {
+   "hex": "#b07e5b",
+   "share": 0.164,
+   "chroma": 31.1
+  },
+  {
+   "hex": "#6b4932",
+   "share": 0.164,
+   "chroma": 22.6
+  },
+  {
+   "hex": "#8c99a0",
+   "share": 0.2,
+   "chroma": 6.0
+  },
+  {
+   "hex": "#d9d3c6",
+   "share": 0.122,
+   "chroma": 7.3
+  }
+ ],
+ "avgBrightness": 45.0,
+ "avgSaturation": 26.6,
+ "perStill": [
+  {
+   "file": "/yyYcLSIiFe8UHYaDAM1ah5IBt9Y.jpg",
+   "hex": "#1e4775",
+   "brightness": 13.0,
+   "saturation": 10.3
+  },
+  {
+   "file": "/cKMrlUKCLrOQ1X6v1mKKOOtuwm8.jpg",
+   "hex": "#eb1c68",
+   "brightness": 53.1,
+   "saturation": 71.0
+  },
+  {
+   "file": "/kmWFDHupa9aOvnrbi5ClJypiGfa.jpg",
+   "hex": "#a56241",
+   "brightness": 37.1,
+   "saturation": 26.4
+  },
+  {
+   "file": "/YIkBwnrA5IVO2wibIo8FhQI51o.jpg",
+   "hex": "#93a1aa",
+   "brightness": 59.3,
+   "saturation": 9.4
+  },
+  {
+   "file": "/ftx6NRipGrxqpoLngRzXLvew3FC.jpg",
+   "hex": "#a47b5c",
+   "brightness": 62.7,
+   "saturation": 16.1
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1318811
+}

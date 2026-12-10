@@ -1,0 +1,92 @@
+{
+ "filmId": "san-sebastian-2025-six-days-in-spring",
+ "computedAt": "2026-12-10T21:22:48+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#55bec6",
+   "share": 0.083,
+   "chroma": 30.3
+  },
+  {
+   "hex": "#807054",
+   "share": 0.118,
+   "chroma": 18.0
+  },
+  {
+   "hex": "#38958d",
+   "share": 0.07,
+   "chroma": 28.7
+  },
+  {
+   "hex": "#38322d",
+   "share": 0.247,
+   "chroma": 4.7
+  },
+  {
+   "hex": "#7e9696",
+   "share": 0.181,
+   "chroma": 8.6
+  }
+ ],
+ "avgBrightness": 47.9,
+ "avgSaturation": 12.4,
+ "perStill": [
+  {
+   "file": "/lGuxQApmY7YstRU80bqgb3wbnVp.jpg",
+   "hex": "#65b3af",
+   "brightness": 73.8,
+   "saturation": 18.5
+  },
+  {
+   "file": "/czRC2JxMzpSeNQaAtJ7hjlGO6Rp.jpg",
+   "hex": "#322721",
+   "brightness": 20.6,
+   "saturation": 6.5
+  },
+  {
+   "file": "/1wjYVtf9e5ZYlfg16vG5tdEwbq8.jpg",
+   "hex": "#636d31",
+   "brightness": 46.5,
+   "saturation": 13.2
+  },
+  {
+   "file": "/kEIsiD5jw5XR2Vg7E23R0qjX5HS.jpg",
+   "hex": "#c3c8c3",
+   "brightness": 47.7,
+   "saturation": 5.9
+  },
+  {
+   "file": "/q1tsRnk0FFpshjKg9ygal6afOxn.jpg",
+   "hex": "#53bfcb",
+   "brightness": 67.7,
+   "saturation": 28.7
+  },
+  {
+   "file": "/6trH90rW1roka1IYt46LzmSf55b.jpg",
+   "hex": "#839e9b",
+   "brightness": 60.6,
+   "saturation": 10.3
+  },
+  {
+   "file": "/fgNOCCM4wtCOPm5mnIdeIpt1DSP.jpg",
+   "hex": "#302a27",
+   "brightness": 24.8,
+   "saturation": 5.9
+  },
+  {
+   "file": "/ymJN6BB8pVEpdO5Q8eolhnPggXf.jpg",
+   "hex": "#ad9b6d",
+   "brightness": 41.3,
+   "saturation": 10.0
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1154728
+}

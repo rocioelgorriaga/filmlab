@@ -1,0 +1,104 @@
+{
+ "filmId": "berlin-2025-living-the-land",
+ "computedAt": "2026-12-10T21:20:44+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 10,
+ "palette": [
+  {
+   "hex": "#71a465",
+   "share": 0.225,
+   "chroma": 40.3
+  },
+  {
+   "hex": "#5b7d2d",
+   "share": 0.095,
+   "chroma": 45.7
+  },
+  {
+   "hex": "#958f5d",
+   "share": 0.159,
+   "chroma": 28.2
+  },
+  {
+   "hex": "#5a6851",
+   "share": 0.152,
+   "chroma": 14.7
+  },
+  {
+   "hex": "#54351f",
+   "share": 0.1,
+   "chroma": 22.1
+  }
+ ],
+ "avgBrightness": 42.6,
+ "avgSaturation": 23.6,
+ "perStill": [
+  {
+   "file": "/lFBWf5TgvWpoQivn8M6YuEl1xe1.jpg",
+   "hex": "#82895f",
+   "brightness": 49.6,
+   "saturation": 21.7
+  },
+  {
+   "file": "/1H1LbygTe4Bnb43nFp55SdmvAut.jpg",
+   "hex": "#baab75",
+   "brightness": 38.4,
+   "saturation": 15.9
+  },
+  {
+   "file": "/tAlKqtPjSnem1qXRNJ8WRV8Kfg7.jpg",
+   "hex": "#849abd",
+   "brightness": 43.3,
+   "saturation": 16.1
+  },
+  {
+   "file": "/uUiCQhiod7i7nVpYfz2VFnAodP4.jpg",
+   "hex": "#75a770",
+   "brightness": 60.1,
+   "saturation": 35.0
+  },
+  {
+   "file": "/7VoieEmRVcEJyjSQAFSEJWeFZcJ.jpg",
+   "hex": "#b5a95e",
+   "brightness": 45.7,
+   "saturation": 17.5
+  },
+  {
+   "file": "/giE0vCOFerEL4bNvlTryLSU16xf.jpg",
+   "hex": "#632016",
+   "brightness": 18.1,
+   "saturation": 10.3
+  },
+  {
+   "file": "/nLEsQzrGmFPbmETENaSZeC0jECq.jpg",
+   "hex": "#667f1f",
+   "brightness": 50.7,
+   "saturation": 29.8
+  },
+  {
+   "file": "/mBZ2sjAwwOuHetGXhWyPZ5KDqpE.jpg",
+   "hex": "#62995a",
+   "brightness": 55.2,
+   "saturation": 39.7
+  },
+  {
+   "file": "/adO3fPN5X773bIwc7mHch2f3Ds2.jpg",
+   "hex": "#669e62",
+   "brightness": 54.6,
+   "saturation": 38.9
+  },
+  {
+   "file": "/54Gjr1oPOBRNDhskAWN7DdWTscp.jpg",
+   "hex": "#6d2e10",
+   "brightness": 10.5,
+   "saturation": 10.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1421153
+}

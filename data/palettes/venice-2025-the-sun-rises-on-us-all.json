@@ -1,0 +1,128 @@
+{
+ "filmId": "venice-2025-the-sun-rises-on-us-all",
+ "computedAt": "2026-12-10T21:17:51+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 14,
+ "palette": [
+  {
+   "hex": "#cd3032",
+   "share": 0.052,
+   "chroma": 70.8
+  },
+  {
+   "hex": "#b77d55",
+   "share": 0.126,
+   "chroma": 35.6
+  },
+  {
+   "hex": "#6b3c2a",
+   "share": 0.161,
+   "chroma": 27.4
+  },
+  {
+   "hex": "#2a3229",
+   "share": 0.185,
+   "chroma": 6.2
+  },
+  {
+   "hex": "#7b7a63",
+   "share": 0.11,
+   "chroma": 13.3
+  }
+ ],
+ "avgBrightness": 38.5,
+ "avgSaturation": 17.5,
+ "perStill": [
+  {
+   "file": "/wyRPdkvk6o9lTETouyFvFcrSd62.jpg",
+   "hex": "#ad8555",
+   "brightness": 43.1,
+   "saturation": 17.7
+  },
+  {
+   "file": "/yMu52uR6jUcv9TC78iyY2NpKIOb.jpg",
+   "hex": "#b67433",
+   "brightness": 30.6,
+   "saturation": 13.6
+  },
+  {
+   "file": "/kDRhvKxJ1lx7vmvfJ8D18MmItUb.jpg",
+   "hex": "#cc9270",
+   "brightness": 47.0,
+   "saturation": 23.5
+  },
+  {
+   "file": "/tmkQPmWGzq6Tt2K22mD5qltR0gL.jpg",
+   "hex": "#15402d",
+   "brightness": 34.0,
+   "saturation": 14.0
+  },
+  {
+   "file": "/qqgb4eaTmNHo05VOimJAk4RX1W0.jpg",
+   "hex": "#34281b",
+   "brightness": 17.5,
+   "saturation": 6.5
+  },
+  {
+   "file": "/e3o65QLUCiFtKepUa3peU7HhSHG.jpg",
+   "hex": "#d92c34",
+   "brightness": 40.1,
+   "saturation": 57.4
+  },
+  {
+   "file": "/AhXSGwi7aeUBJROITX4vU6fn9zn.jpg",
+   "hex": "#a0af96",
+   "brightness": 47.9,
+   "saturation": 17.0
+  },
+  {
+   "file": "/pDpCGyXhTQ48v951THBswFCBD7R.jpg",
+   "hex": "#c88944",
+   "brightness": 30.9,
+   "saturation": 13.6
+  },
+  {
+   "file": "/kwAxrJmcOPVOhmVl3a1QJggEkwa.jpg",
+   "hex": "#bb7b59",
+   "brightness": 48.7,
+   "saturation": 23.9
+  },
+  {
+   "file": "/7BDL2foNiBoSJf1daU02EvH08jS.jpg",
+   "hex": "#54392e",
+   "brightness": 33.3,
+   "saturation": 6.4
+  },
+  {
+   "file": "/1XPl5TSXgOJY0K9Gf1ZAptwSfWy.jpg",
+   "hex": "#663617",
+   "brightness": 49.1,
+   "saturation": 14.6
+  },
+  {
+   "file": "/y1hmcuZhwsKREaxZprq3lraEHYa.jpg",
+   "hex": "#163f2d",
+   "brightness": 33.4,
+   "saturation": 13.9
+  },
+  {
+   "file": "/wllJ8IUubhvpS8654wXXcbf5Bv7.jpg",
+   "hex": "#8f8b72",
+   "brightness": 43.9,
+   "saturation": 11.7
+  },
+  {
+   "file": "/w7RMZ3rRnUj1H6HZznhlItXs4uR.jpg",
+   "hex": "#ab5b76",
+   "brightness": 39.1,
+   "saturation": 10.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1329673
+}

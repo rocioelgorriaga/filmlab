@@ -1,0 +1,164 @@
+{
+ "filmId": "berlin-2025-the-ice-tower",
+ "computedAt": "2026-12-10T21:20:54+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#073554",
+   "share": 0.099,
+   "chroma": 23.1
+  },
+  {
+   "hex": "#7b9997",
+   "share": 0.164,
+   "chroma": 11.1
+  },
+  {
+   "hex": "#5d726b",
+   "share": 0.152,
+   "chroma": 9.1
+  },
+  {
+   "hex": "#412c1d",
+   "share": 0.093,
+   "chroma": 15.5
+  },
+  {
+   "hex": "#242d28",
+   "share": 0.178,
+   "chroma": 5.3
+  }
+ ],
+ "avgBrightness": 24.6,
+ "avgSaturation": 8.7,
+ "perStill": [
+  {
+   "file": "/y72IAmAJaZg1Ed20weH89GMZP8R.jpg",
+   "hex": "#d8e6c4",
+   "brightness": 20.9,
+   "saturation": 6.4
+  },
+  {
+   "file": "/lfFkRgcsqEnIsF67biFuSm1Dzgt.jpg",
+   "hex": "#bccaaf",
+   "brightness": 19.8,
+   "saturation": 5.6
+  },
+  {
+   "file": "/8kginerboeuLP44S5KgWEznqQjz.jpg",
+   "hex": "#0b0b0d",
+   "brightness": 6.0,
+   "saturation": 2.6
+  },
+  {
+   "file": "/hg4xlBIkhoMjnTfaedaPvrnV1Kc.jpg",
+   "hex": "#40514e",
+   "brightness": 39.0,
+   "saturation": 8.3
+  },
+  {
+   "file": "/yElrbipNxhkpjmX5opaZxphORJm.jpg",
+   "hex": "#3d2d21",
+   "brightness": 13.9,
+   "saturation": 6.6
+  },
+  {
+   "file": "/rHzQHbg9VcyM5AgFwNKIx2Mz9V0.jpg",
+   "hex": "#6e8c8e",
+   "brightness": 52.8,
+   "saturation": 11.5
+  },
+  {
+   "file": "/xOJuVBzf9OIvQwswc7GuiWWzfTt.jpg",
+   "hex": "#7f5223",
+   "brightness": 9.4,
+   "saturation": 10.0
+  },
+  {
+   "file": "/rMcz1AWyeFUvbVsHhLpqvoEJAEy.jpg",
+   "hex": "#77999a",
+   "brightness": 58.1,
+   "saturation": 12.5
+  },
+  {
+   "file": "/zM2IBK9jMh0LTFUU4LRxNAzQNqo.jpg",
+   "hex": "#272921",
+   "brightness": 13.3,
+   "saturation": 4.9
+  },
+  {
+   "file": "/j7CWilFbXTxuLbrEcaUjra8R7Yi.jpg",
+   "hex": "#5d371f",
+   "brightness": 10.5,
+   "saturation": 9.8
+  },
+  {
+   "file": "/1sSnCVzJ1BVq7sVvSzTSAFjxAty.jpg",
+   "hex": "#112b35",
+   "brightness": 15.7,
+   "saturation": 6.8
+  },
+  {
+   "file": "/i0hqYPunKL3FqSI6udRQ6n8LhXY.jpg",
+   "hex": "#012753",
+   "brightness": 17.0,
+   "saturation": 26.4
+  },
+  {
+   "file": "/18wCd5uaKgZkYzN3VE1feevbHwR.jpg",
+   "hex": "#b5bfa4",
+   "brightness": 19.6,
+   "saturation": 5.7
+  },
+  {
+   "file": "/j0Xeb9a4zDpYdkXEEZhfPjz71UN.jpg",
+   "hex": "#24282c",
+   "brightness": 9.8,
+   "saturation": 3.3
+  },
+  {
+   "file": "/aXvcqtcfBcsibBKslEwSy4Fb42X.jpg",
+   "hex": "#d3e4e1",
+   "brightness": 73.1,
+   "saturation": 7.8
+  },
+  {
+   "file": "/qmtfhNJGX9Qawosl3sKwy2mEIj3.jpg",
+   "hex": "#5b6f68",
+   "brightness": 38.5,
+   "saturation": 8.3
+  },
+  {
+   "file": "/3QcxXQpb1SJnmL4Oq8GBx9o2dPD.jpg",
+   "hex": "#123343",
+   "brightness": 29.9,
+   "saturation": 11.0
+  },
+  {
+   "file": "/qCE9VeXwSc3wKfN4AbEjyKyjKl7.jpg",
+   "hex": "#1d2b1f",
+   "brightness": 30.1,
+   "saturation": 12.4
+  },
+  {
+   "file": "/jn32BNAVh0MfTJVVhZtD75HJHj6.jpg",
+   "hex": "#362615",
+   "brightness": 8.4,
+   "saturation": 6.7
+  },
+  {
+   "file": "/o6AcxFqfvGz5BAOrIAmPLZXYi6j.jpg",
+   "hex": "#0f0e08",
+   "brightness": 6.8,
+   "saturation": 6.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1143440
+}

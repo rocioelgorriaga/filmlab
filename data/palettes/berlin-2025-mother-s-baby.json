@@ -1,0 +1,110 @@
+{
+ "filmId": "berlin-2025-mother-s-baby",
+ "computedAt": "2026-12-10T21:20:24+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 11,
+ "palette": [
+  {
+   "hex": "#db537f",
+   "share": 0.182,
+   "chroma": 56.7
+  },
+  {
+   "hex": "#ed2f78",
+   "share": 0.051,
+   "chroma": 72.7
+  },
+  {
+   "hex": "#613c28",
+   "share": 0.091,
+   "chroma": 23.8
+  },
+  {
+   "hex": "#707d69",
+   "share": 0.149,
+   "chroma": 12.7
+  },
+  {
+   "hex": "#aec6ac",
+   "share": 0.12,
+   "chroma": 16.5
+  }
+ ],
+ "avgBrightness": 34.1,
+ "avgSaturation": 21.6,
+ "perStill": [
+  {
+   "file": "/6qQfRmIQ0p4sgFhVRqC8ItJO27E.jpg",
+   "hex": "#d95380",
+   "brightness": 43.5,
+   "saturation": 46.8
+  },
+  {
+   "file": "/lQowuDPOyE4k2GeNxIzv73fPU30.jpg",
+   "hex": "#ec317b",
+   "brightness": 36.1,
+   "saturation": 54.2
+  },
+  {
+   "file": "/pulBNQ0dWPCy5sTwid88wZqQLOq.jpg",
+   "hex": "#1d2c28",
+   "brightness": 14.5,
+   "saturation": 5.9
+  },
+  {
+   "file": "/wwdEdC7B3TOl9WBKnwcH1vhQhZz.jpg",
+   "hex": "#2e3838",
+   "brightness": 37.7,
+   "saturation": 8.1
+  },
+  {
+   "file": "/nt8uRFUDMerBWtJITpZR2Ic97DN.jpg",
+   "hex": "#da5380",
+   "brightness": 43.5,
+   "saturation": 46.9
+  },
+  {
+   "file": "/kvQpl130NZi7XeEEa5t0PckJ8ia.jpg",
+   "hex": "#839484",
+   "brightness": 39.3,
+   "saturation": 7.7
+  },
+  {
+   "file": "/bpb66XVUhgrB9L9NuHpBskXEksF.jpg",
+   "hex": "#17555a",
+   "brightness": 29.4,
+   "saturation": 11.2
+  },
+  {
+   "file": "/41VfuaTSRak9tW2DAdn7sFdzjYI.jpg",
+   "hex": "#344734",
+   "brightness": 26.7,
+   "saturation": 13.5
+  },
+  {
+   "file": "/aQCWwjpKcQEc0apvLx8Zaj5qx6c.jpg",
+   "hex": "#add4bc",
+   "brightness": 38.2,
+   "saturation": 12.7
+  },
+  {
+   "file": "/wMveK9cwZsWkU9MPALskwszdY6q.jpg",
+   "hex": "#6b4527",
+   "brightness": 35.1,
+   "saturation": 16.6
+  },
+  {
+   "file": "/jZBAEa0cmRUcz6ih1w5qcN4vRNT.jpg",
+   "hex": "#672d16",
+   "brightness": 31.3,
+   "saturation": 14.1
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1421148
+}

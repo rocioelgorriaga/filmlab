@@ -1,0 +1,164 @@
+{
+ "filmId": "venice-2025-the-testament-of-ann-lee",
+ "computedAt": "2026-12-10T21:18:16+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#4a2a11",
+   "share": 0.201,
+   "chroma": 25.4
+  },
+  {
+   "hex": "#a88357",
+   "share": 0.064,
+   "chroma": 30.8
+  },
+  {
+   "hex": "#796453",
+   "share": 0.107,
+   "chroma": 14.1
+  },
+  {
+   "hex": "#45372b",
+   "share": 0.128,
+   "chroma": 10.6
+  },
+  {
+   "hex": "#86908f",
+   "share": 0.156,
+   "chroma": 3.5
+  }
+ ],
+ "avgBrightness": 30.3,
+ "avgSaturation": 10.4,
+ "perStill": [
+  {
+   "file": "/pJptfzINz4foLJoUGlhPD2MwAmT.jpg",
+   "hex": "#6b9bb8",
+   "brightness": 36.0,
+   "saturation": 10.9
+  },
+  {
+   "file": "/jZNR5onRZijwyGr5iWbs3J9QcYr.jpg",
+   "hex": "#45290f",
+   "brightness": 29.3,
+   "saturation": 26.5
+  },
+  {
+   "file": "/fhrXCXKfBFNoCfpA0pdkBZ65P4a.jpg",
+   "hex": "#42260e",
+   "brightness": 22.7,
+   "saturation": 24.2
+  },
+  {
+   "file": "/tAmDsWttW4eRpmWHexvEUf6qB9z.jpg",
+   "hex": "#6b4638",
+   "brightness": 31.5,
+   "saturation": 7.5
+  },
+  {
+   "file": "/iyeBixbAlpzgEC3qJnHgedW5yzM.jpg",
+   "hex": "#2c2927",
+   "brightness": 14.6,
+   "saturation": 3.3
+  },
+  {
+   "file": "/hYKaxaGeQEheedmNwq3aA1aV10r.jpg",
+   "hex": "#778a83",
+   "brightness": 46.1,
+   "saturation": 10.4
+  },
+  {
+   "file": "/kZCQp8RnPCCILHVb1d7TWKDtvsI.jpg",
+   "hex": "#aa9664",
+   "brightness": 17.8,
+   "saturation": 8.4
+  },
+  {
+   "file": "/iNn7RN6GkTcF1X79TIw7jxq6B92.jpg",
+   "hex": "#dae8e7",
+   "brightness": 58.8,
+   "saturation": 7.2
+  },
+  {
+   "file": "/5SEmmfZ5CUlNPNM1UUuyyQ3S8MZ.jpg",
+   "hex": "#dfeae8",
+   "brightness": 62.6,
+   "saturation": 4.7
+  },
+  {
+   "file": "/edipzVFSdw0tWMKdC4RKo74A778.jpg",
+   "hex": "#567482",
+   "brightness": 46.4,
+   "saturation": 13.4
+  },
+  {
+   "file": "/vXnN38RcNwzfm1jll3s31jUBqIr.jpg",
+   "hex": "#43270f",
+   "brightness": 29.0,
+   "saturation": 26.4
+  },
+  {
+   "file": "/leDJuvcE9dbdWlLs6V9P3AQQzae.jpg",
+   "hex": "#282e32",
+   "brightness": 12.2,
+   "saturation": 3.8
+  },
+  {
+   "file": "/4AiublmsxfMJYiqBWzDrpsonRkv.jpg",
+   "hex": "#2c2828",
+   "brightness": 13.3,
+   "saturation": 3.5
+  },
+  {
+   "file": "/yGDkRUBmzvJBZPSMOBfkl3LTpP7.jpg",
+   "hex": "#494c49",
+   "brightness": 18.8,
+   "saturation": 3.5
+  },
+  {
+   "file": "/rjA71hAmZMeFbuyrrzZ6fP1n0NV.jpg",
+   "hex": "#3e2e1d",
+   "brightness": 20.7,
+   "saturation": 12.9
+  },
+  {
+   "file": "/gdjAwWGRwqkEOZj9UX1sUZsHy47.jpg",
+   "hex": "#ad8d72",
+   "brightness": 41.1,
+   "saturation": 8.6
+  },
+  {
+   "file": "/davsTUyEesg6ifHz0Waz3eg0RgW.jpg",
+   "hex": "#69584a",
+   "brightness": 25.4,
+   "saturation": 7.2
+  },
+  {
+   "file": "/dLuwsp0fqIPERgTJs4E8t7NZu73.jpg",
+   "hex": "#35342c",
+   "brightness": 18.8,
+   "saturation": 4.3
+  },
+  {
+   "file": "/6VWg0lSqbPFtUKRoWyK6aEp00kz.jpg",
+   "hex": "#90877f",
+   "brightness": 35.8,
+   "saturation": 6.0
+  },
+  {
+   "file": "/WrBKD0twkVmfhPV5kZonh2zxtP.jpg",
+   "hex": "#713d1d",
+   "brightness": 24.6,
+   "saturation": 15.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1401281
+}

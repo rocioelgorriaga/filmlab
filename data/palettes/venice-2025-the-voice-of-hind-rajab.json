@@ -1,0 +1,104 @@
+{
+ "filmId": "venice-2025-the-voice-of-hind-rajab",
+ "computedAt": "2026-12-10T21:17:36+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 10,
+ "palette": [
+  {
+   "hex": "#3d3414",
+   "share": 0.251,
+   "chroma": 20.5
+  },
+  {
+   "hex": "#784e20",
+   "share": 0.117,
+   "chroma": 35.7
+  },
+  {
+   "hex": "#bfa97a",
+   "share": 0.13,
+   "chroma": 27.1
+  },
+  {
+   "hex": "#6f6242",
+   "share": 0.157,
+   "chroma": 19.9
+  },
+  {
+   "hex": "#2c382e",
+   "share": 0.183,
+   "chroma": 8.5
+  }
+ ],
+ "avgBrightness": 33.4,
+ "avgSaturation": 18.0,
+ "perStill": [
+  {
+   "file": "/nBraEAWIC4DMf5lybx8fNiidtW3.jpg",
+   "hex": "#3f280f",
+   "brightness": 18.0,
+   "saturation": 9.3
+  },
+  {
+   "file": "/kdUmu49P3uv49ljOU2lo6ticFz.jpg",
+   "hex": "#37351b",
+   "brightness": 37.1,
+   "saturation": 18.5
+  },
+  {
+   "file": "/tythOQk2aXCKZUIu0bg0KIqyiLH.jpg",
+   "hex": "#6e4617",
+   "brightness": 33.1,
+   "saturation": 23.4
+  },
+  {
+   "file": "/rNu7OkOeZyylZcUqIA7DpclTjur.jpg",
+   "hex": "#292f20",
+   "brightness": 21.2,
+   "saturation": 10.0
+  },
+  {
+   "file": "/pTgi0YC992aadhi8Ag8SaKuHMHr.jpg",
+   "hex": "#253a31",
+   "brightness": 39.3,
+   "saturation": 15.4
+  },
+  {
+   "file": "/d6LFR7R8TY9EbqUJMFQjbkUtqQL.jpg",
+   "hex": "#3e3813",
+   "brightness": 33.2,
+   "saturation": 23.4
+  },
+  {
+   "file": "/uyjotvvvGTqYFjVxdF6Fqe7jcCJ.jpg",
+   "hex": "#653f12",
+   "brightness": 38.9,
+   "saturation": 25.7
+  },
+  {
+   "file": "/alLKink1suM5FoLrXKBxnJzPmE8.jpg",
+   "hex": "#744a1a",
+   "brightness": 33.2,
+   "saturation": 23.4
+  },
+  {
+   "file": "/aKOWxuD1SPofQrC8Sr2JFtIsz5p.jpg",
+   "hex": "#432c12",
+   "brightness": 17.9,
+   "saturation": 9.1
+  },
+  {
+   "file": "/wCwda6d7dispc8bW7ayzOmS17Kv.jpg",
+   "hex": "#e6bfcb",
+   "brightness": 61.7,
+   "saturation": 21.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1480382
+}

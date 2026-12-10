@@ -1,0 +1,52 @@
+{
+ "filmId": "san-sebastian-2025-ungrateful-beings",
+ "computedAt": "2026-12-10T21:22:56+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#bfcdbf",
+   "share": 0.37,
+   "chroma": 9.0
+  },
+  {
+   "hex": "#82745b",
+   "share": 0.112,
+   "chroma": 16.2
+  },
+  {
+   "hex": "#453831",
+   "share": 0.179,
+   "chroma": 7.9
+  },
+  {
+   "hex": "#969783",
+   "share": 0.113,
+   "chroma": 11.6
+  },
+  {
+   "hex": "#8aa297",
+   "share": 0.112,
+   "chroma": 10.5
+  }
+ ],
+ "avgBrightness": 56.6,
+ "avgSaturation": 10.2,
+ "perStill": [
+  {
+   "file": "/cDLNsLNFEABqahk7atQP1OkBqVJ.jpg",
+   "hex": "#c4d1c4",
+   "brightness": 56.6,
+   "saturation": 10.2
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1532470
+}

@@ -1,0 +1,92 @@
+{
+ "filmId": "berlin-2025-what-does-that-nature-say-to-you",
+ "computedAt": "2026-12-10T21:19:46+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#903e37",
+   "share": 0.071,
+   "chroma": 39.7
+  },
+  {
+   "hex": "#678325",
+   "share": 0.051,
+   "chroma": 50.0
+  },
+  {
+   "hex": "#412d2a",
+   "share": 0.225,
+   "chroma": 11.2
+  },
+  {
+   "hex": "#726d66",
+   "share": 0.301,
+   "chroma": 4.8
+  },
+  {
+   "hex": "#334418",
+   "share": 0.08,
+   "chroma": 27.4
+  }
+ ],
+ "avgBrightness": 35.9,
+ "avgSaturation": 14.7,
+ "perStill": [
+  {
+   "file": "/fZ6cXVESqUp2mq9NkYykrjz3EEG.jpg",
+   "hex": "#314615",
+   "brightness": 27.9,
+   "saturation": 21.3
+  },
+  {
+   "file": "/myB56jt2S5js5Lpwl6FJQgbjIVh.jpg",
+   "hex": "#6a5449",
+   "brightness": 31.1,
+   "saturation": 12.4
+  },
+  {
+   "file": "/ttJZnMfbt6sCwfBnRib0vPcSdOh.jpg",
+   "hex": "#496117",
+   "brightness": 50.6,
+   "saturation": 21.0
+  },
+  {
+   "file": "/vZUKjqfgkvstrzkUlKAT09PhJXA.jpg",
+   "hex": "#9db99f",
+   "brightness": 48.4,
+   "saturation": 8.2
+  },
+  {
+   "file": "/m4Su9JfPaZVs0pqO7GXXJAJrpG.jpg",
+   "hex": "#5f251a",
+   "brightness": 34.0,
+   "saturation": 20.9
+  },
+  {
+   "file": "/sQH6DczEcqLv0NUpsE9En0KesKN.jpg",
+   "hex": "#967270",
+   "brightness": 36.7,
+   "saturation": 18.2
+  },
+  {
+   "file": "/7bKJqRtDOSjSDuyBFNtBnj1zIPT.jpg",
+   "hex": "#47241e",
+   "brightness": 8.7,
+   "saturation": 8.2
+  },
+  {
+   "file": "/jhPH8IJTQZuhbp61hHw9r9ffmtT.jpg",
+   "hex": "#a5c0a8",
+   "brightness": 49.7,
+   "saturation": 7.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1418849
+}

@@ -1,0 +1,52 @@
+{
+ "filmId": "locarno-2025-the-seasons",
+ "computedAt": "2026-12-10T21:23:56+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#a28760",
+   "share": 0.158,
+   "chroma": 25.6
+  },
+  {
+   "hex": "#726143",
+   "share": 0.158,
+   "chroma": 20.0
+  },
+  {
+   "hex": "#414523",
+   "share": 0.137,
+   "chroma": 21.3
+  },
+  {
+   "hex": "#4b402b",
+   "share": 0.187,
+   "chroma": 14.6
+  },
+  {
+   "hex": "#2f2a1b",
+   "share": 0.186,
+   "chroma": 10.6
+  }
+ ],
+ "avgBrightness": 34.6,
+ "avgSaturation": 17.3,
+ "perStill": [
+  {
+   "file": "/atpdTJCPSt4K7jZ6wNzRlH2HeB4.jpg",
+   "hex": "#a0865e",
+   "brightness": 34.6,
+   "saturation": 17.3
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1042910
+}

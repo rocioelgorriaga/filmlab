@@ -1,0 +1,82 @@
+{
+ "filmId": "locarno-2025-the-lake",
+ "computedAt": "2026-12-10T21:23:32+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 6,
+ "palette": [
+  {
+   "hex": "#485f72",
+   "share": 0.226,
+   "chroma": 13.7
+  },
+  {
+   "hex": "#273a5d",
+   "share": 0.124,
+   "chroma": 23.2
+  },
+  {
+   "hex": "#be7a65",
+   "share": 0.068,
+   "chroma": 32.8
+  },
+  {
+   "hex": "#2e353b",
+   "share": 0.262,
+   "chroma": 5.1
+  },
+  {
+   "hex": "#7c92a3",
+   "share": 0.15,
+   "chroma": 12.0
+  }
+ ],
+ "avgBrightness": 30.1,
+ "avgSaturation": 12.5,
+ "perStill": [
+  {
+   "file": "/hoopYvKkaIlNAa8cFI4u0ylMi5j.jpg",
+   "hex": "#424950",
+   "brightness": 29.6,
+   "saturation": 5.0
+  },
+  {
+   "file": "/92YulojGCH336JDmJHgoMO5XRat.jpg",
+   "hex": "#102e5d",
+   "brightness": 32.4,
+   "saturation": 22.1
+  },
+  {
+   "file": "/enHsfxc06FqN8HdZU3sQeppfoC4.jpg",
+   "hex": "#9b8166",
+   "brightness": 16.1,
+   "saturation": 4.8
+  },
+  {
+   "file": "/w26lx0A3A2XvCcpQtCimYNIkxQ2.jpg",
+   "hex": "#2f4356",
+   "brightness": 23.5,
+   "saturation": 12.4
+  },
+  {
+   "file": "/jByi34RvrlYexrmtEaiUpPAWbi0.jpg",
+   "hex": "#7d8d9c",
+   "brightness": 41.3,
+   "saturation": 9.1
+  },
+  {
+   "file": "/nT1eFVdKHlQNHM0AsOmELayYAxp.jpg",
+   "hex": "#ce8266",
+   "brightness": 37.7,
+   "saturation": 21.6
+  }
+ ],
+ "warnings": [
+  "only 6 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 846580
+}

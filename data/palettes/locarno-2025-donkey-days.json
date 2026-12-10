@@ -1,0 +1,64 @@
+{
+ "filmId": "locarno-2025-donkey-days",
+ "computedAt": "2026-12-10T21:23:04+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#5d4e32",
+   "share": 0.16,
+   "chroma": 19.0
+  },
+  {
+   "hex": "#817252",
+   "share": 0.14,
+   "chroma": 19.8
+  },
+  {
+   "hex": "#668683",
+   "share": 0.139,
+   "chroma": 11.9
+  },
+  {
+   "hex": "#4c5d5b",
+   "share": 0.176,
+   "chroma": 6.8
+  },
+  {
+   "hex": "#312e28",
+   "share": 0.202,
+   "chroma": 4.5
+  }
+ ],
+ "avgBrightness": 38.1,
+ "avgSaturation": 10.8,
+ "perStill": [
+  {
+   "file": "/rlj5dH3uNWb3KrvrTUvuRTsTFsq.jpg",
+   "hex": "#776b46",
+   "brightness": 39.4,
+   "saturation": 11.5
+  },
+  {
+   "file": "/wu6zyVwS05Po3VJ6sOUgPcNi15D.jpg",
+   "hex": "#587b75",
+   "brightness": 41.7,
+   "saturation": 10.2
+  },
+  {
+   "file": "/2w8ReWYmw57kEJ9NQyJdORG415b.jpg",
+   "hex": "#574a3a",
+   "brightness": 33.3,
+   "saturation": 10.8
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1510304
+}

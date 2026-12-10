@@ -1,0 +1,164 @@
+{
+ "filmId": "berlin-2025-what-marielle-knows",
+ "computedAt": "2026-12-10T21:21:16+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#e07737",
+   "share": 0.06,
+   "chroma": 62.9
+  },
+  {
+   "hex": "#604130",
+   "share": 0.124,
+   "chroma": 19.3
+  },
+  {
+   "hex": "#332d29",
+   "share": 0.226,
+   "chroma": 4.5
+  },
+  {
+   "hex": "#e1ded2",
+   "share": 0.176,
+   "chroma": 6.4
+  },
+  {
+   "hex": "#939690",
+   "share": 0.179,
+   "chroma": 3.6
+  }
+ ],
+ "avgBrightness": 37.8,
+ "avgSaturation": 12.4,
+ "perStill": [
+  {
+   "file": "/9D2PaWH8RupHEYnneLuap4hPVaF.jpg",
+   "hex": "#2e2724",
+   "brightness": 25.6,
+   "saturation": 5.4
+  },
+  {
+   "file": "/dSekk1zqcmMkrOBWFtDXL1p7Usa.jpg",
+   "hex": "#d7561f",
+   "brightness": 56.9,
+   "saturation": 44.9
+  },
+  {
+   "file": "/tL18mh0HDI1M2ACSHZi0IVVXFAZ.jpg",
+   "hex": "#ea710d",
+   "brightness": 64.0,
+   "saturation": 38.8
+  },
+  {
+   "file": "/dwd9lMUVQTo2fD3KzkzujuKwCb4.jpg",
+   "hex": "#49362c",
+   "brightness": 34.5,
+   "saturation": 6.2
+  },
+  {
+   "file": "/3CefR0ft8ThCjChx1WdQlC48xxp.jpg",
+   "hex": "#664d36",
+   "brightness": 30.4,
+   "saturation": 12.1
+  },
+  {
+   "file": "/4gqxfxJZd08aM3AfihAW2WwOyip.jpg",
+   "hex": "#6b747b",
+   "brightness": 33.6,
+   "saturation": 5.6
+  },
+  {
+   "file": "/mwVvrgsBAmqOykhV5bnUcKVo7aP.jpg",
+   "hex": "#14293a",
+   "brightness": 32.0,
+   "saturation": 12.0
+  },
+  {
+   "file": "/b3C98WMWVWYcmDRxqHItvFzTqOW.jpg",
+   "hex": "#5a6c78",
+   "brightness": 40.3,
+   "saturation": 9.7
+  },
+  {
+   "file": "/tPP5YhG4HgpHRGyMPT6qjoLzlTP.jpg",
+   "hex": "#392a21",
+   "brightness": 37.5,
+   "saturation": 7.0
+  },
+  {
+   "file": "/n9q20ZdbMOGTamLdFgblktS23rQ.jpg",
+   "hex": "#5a3f35",
+   "brightness": 29.9,
+   "saturation": 6.6
+  },
+  {
+   "file": "/bTBiFvQ4aIiimbWZaUznB1eUWGm.jpg",
+   "hex": "#bbcfd4",
+   "brightness": 29.9,
+   "saturation": 4.4
+  },
+  {
+   "file": "/o9aWW2cBbz4kVyBgJ5Cbhb8eqaF.jpg",
+   "hex": "#6d543d",
+   "brightness": 33.5,
+   "saturation": 13.0
+  },
+  {
+   "file": "/6e83GlFDUg7H9pJq75h9onTAD3z.jpg",
+   "hex": "#553f37",
+   "brightness": 21.6,
+   "saturation": 6.3
+  },
+  {
+   "file": "/g67S6UNvycHjgmPgouw8UKvWhCl.jpg",
+   "hex": "#818077",
+   "brightness": 45.4,
+   "saturation": 6.4
+  },
+  {
+   "file": "/8GUflUsA3WXzyHmt5O9iW9gjOVn.jpg",
+   "hex": "#2e2522",
+   "brightness": 25.5,
+   "saturation": 5.5
+  },
+  {
+   "file": "/7I2UpJFQUkE3e3cwxmjwHQcnJ2U.jpg",
+   "hex": "#423027",
+   "brightness": 34.2,
+   "saturation": 6.3
+  },
+  {
+   "file": "/wSglJkiSyiZ4JeTg13eCQEu3AF5.jpg",
+   "hex": "#879490",
+   "brightness": 35.1,
+   "saturation": 5.7
+  },
+  {
+   "file": "/sMoN4Cd6WdJc3sgLrjVBGKbLFJH.jpg",
+   "hex": "#eff2ed",
+   "brightness": 56.5,
+   "saturation": 5.9
+  },
+  {
+   "file": "/aoYJJ11mN2s74Bjy11t4FwdvnYN.jpg",
+   "hex": "#3b8ade",
+   "brightness": 43.2,
+   "saturation": 39.8
+  },
+  {
+   "file": "/rsfYCnN7ErwKwIVksRoPiH5hEnf.jpg",
+   "hex": "#7c6f69",
+   "brightness": 46.9,
+   "saturation": 7.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1416893
+}

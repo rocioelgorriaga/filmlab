@@ -1,0 +1,98 @@
+{
+ "filmId": "cannes-2025-the-little-sister",
+ "computedAt": "2026-12-10T21:15:16+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#642415",
+   "share": 0.108,
+   "chroma": 36.3
+  },
+  {
+   "hex": "#9e663d",
+   "share": 0.095,
+   "chroma": 37.1
+  },
+  {
+   "hex": "#749ab4",
+   "share": 0.16,
+   "chroma": 18.4
+  },
+  {
+   "hex": "#b6a286",
+   "share": 0.145,
+   "chroma": 17.9
+  },
+  {
+   "hex": "#6c6850",
+   "share": 0.15,
+   "chroma": 14.4
+  }
+ ],
+ "avgBrightness": 27.8,
+ "avgSaturation": 14.0,
+ "perStill": [
+  {
+   "file": "/5mxQJ4t8Nv08HyY9iCldVRero4D.jpg",
+   "hex": "#80684a",
+   "brightness": 28.7,
+   "saturation": 13.4
+  },
+  {
+   "file": "/vzIKxaav4Q5KBDDfYpphMzRQEOG.jpg",
+   "hex": "#80a1b5",
+   "brightness": 40.3,
+   "saturation": 13.0
+  },
+  {
+   "file": "/esHMpy4lQQ9ngpp3l4JTVMNGs45.jpg",
+   "hex": "#a56541",
+   "brightness": 46.0,
+   "saturation": 18.2
+  },
+  {
+   "file": "/8WfltEhkeSDn45SQyInf1t0kKUE.jpg",
+   "hex": "#721210",
+   "brightness": 12.5,
+   "saturation": 20.9
+  },
+  {
+   "file": "/zTzgDnCxLLXB0lw27SR9mb8HJvK.jpg",
+   "hex": "#b38750",
+   "brightness": 40.4,
+   "saturation": 20.0
+  },
+  {
+   "file": "/bmWMQbpY3GOg9L2aYNCYHCAiFEx.jpg",
+   "hex": "#7e9fb3",
+   "brightness": 34.7,
+   "saturation": 11.7
+  },
+  {
+   "file": "/4vGf5Qf7238CSR9oLxhE1vN1GVn.jpg",
+   "hex": "#2e2a1f",
+   "brightness": 11.7,
+   "saturation": 5.6
+  },
+  {
+   "file": "/9O6OdPnK7QIakQx8Eo9Snwt6Swt.jpg",
+   "hex": "#948b6e",
+   "brightness": 28.5,
+   "saturation": 13.4
+  },
+  {
+   "file": "/ekdcaEoTcac61L4Ei3I1CF6s6O7.jpg",
+   "hex": "#592f13",
+   "brightness": 7.2,
+   "saturation": 10.1
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 961077
+}

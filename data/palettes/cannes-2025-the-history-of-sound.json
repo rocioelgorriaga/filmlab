@@ -1,0 +1,164 @@
+{
+ "filmId": "cannes-2025-the-history-of-sound",
+ "computedAt": "2026-12-10T21:15:13+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#49290d",
+   "share": 0.125,
+   "chroma": 25.9
+  },
+  {
+   "hex": "#77542e",
+   "share": 0.08,
+   "chroma": 29.2
+  },
+  {
+   "hex": "#322a20",
+   "share": 0.225,
+   "chroma": 8.0
+  },
+  {
+   "hex": "#544b3f",
+   "share": 0.184,
+   "chroma": 8.8
+  },
+  {
+   "hex": "#a79b82",
+   "share": 0.1,
+   "chroma": 14.7
+  }
+ ],
+ "avgBrightness": 27.9,
+ "avgSaturation": 11.2,
+ "perStill": [
+  {
+   "file": "/e13Io18jl6p5UiS5Cxhug9ptTPU.jpg",
+   "hex": "#402507",
+   "brightness": 10.5,
+   "saturation": 13.0
+  },
+  {
+   "file": "/8SGhH2H2e2W47saB0F44p0DmJZE.jpg",
+   "hex": "#3f2206",
+   "brightness": 17.9,
+   "saturation": 21.9
+  },
+  {
+   "file": "/kYMyOV6VA9hYuXLV1RS0P389sAd.jpg",
+   "hex": "#6c6c6d",
+   "brightness": 41.4,
+   "saturation": 0.2
+  },
+  {
+   "file": "/zrZAO7WOEszukhOhriLzdCIcEg2.jpg",
+   "hex": "#9b7b54",
+   "brightness": 38.5,
+   "saturation": 19.6
+  },
+  {
+   "file": "/fV6kxzMleek7AgUydOClrs7KigJ.jpg",
+   "hex": "#d0c3a9",
+   "brightness": 39.1,
+   "saturation": 10.5
+  },
+  {
+   "file": "/ircGvbEFZUWdYPlJjRKcjfBq5mH.jpg",
+   "hex": "#40372e",
+   "brightness": 35.3,
+   "saturation": 7.0
+  },
+  {
+   "file": "/vOySLc17PvW06ksgK7dLgHh2Te.jpg",
+   "hex": "#69614a",
+   "brightness": 47.7,
+   "saturation": 14.5
+  },
+  {
+   "file": "/jVVNR2PgiVDK1tTLO6EqxO9MOaQ.jpg",
+   "hex": "#635c4e",
+   "brightness": 32.9,
+   "saturation": 9.0
+  },
+  {
+   "file": "/7PPXThqbuml1HaU813Thyl8LrHj.jpg",
+   "hex": "#58350c",
+   "brightness": 18.5,
+   "saturation": 25.0
+  },
+  {
+   "file": "/z8loI5rfPusOv8ouESKBB9862lq.jpg",
+   "hex": "#432711",
+   "brightness": 23.8,
+   "saturation": 18.1
+  },
+  {
+   "file": "/mtnMpbqugCffmyi2OvnPRsAX35W.jpg",
+   "hex": "#9a937b",
+   "brightness": 51.8,
+   "saturation": 14.1
+  },
+  {
+   "file": "/eTmzujQ1LIf1ZOzFRb6uhvGLX7P.jpg",
+   "hex": "#31261d",
+   "brightness": 12.9,
+   "saturation": 6.0
+  },
+  {
+   "file": "/39cRcOva08rYAnnUnW5siYra1rf.jpg",
+   "hex": "#6c3f16",
+   "brightness": 10.0,
+   "saturation": 11.2
+  },
+  {
+   "file": "/lBJe3MSzW7wRioc6ec5pkvOmNsC.jpg",
+   "hex": "#c1b099",
+   "brightness": 41.3,
+   "saturation": 13.2
+  },
+  {
+   "file": "/j2k3JQDh00Jo0YpCQX7JEbxVft3.jpg",
+   "hex": "#665645",
+   "brightness": 27.6,
+   "saturation": 7.5
+  },
+  {
+   "file": "/vyWVheWhczRXI56IoDboUA1VJcx.jpg",
+   "hex": "#6b6b6b",
+   "brightness": 37.0,
+   "saturation": 0.0
+  },
+  {
+   "file": "/htPbwFBKtXThImXW2YqNDjgf3jL.jpg",
+   "hex": "#392e1b",
+   "brightness": 15.3,
+   "saturation": 11.3
+  },
+  {
+   "file": "/lmSfGO2IJbeXYsJDgUpElSCYWJM.jpg",
+   "hex": "#594b3f",
+   "brightness": 19.3,
+   "saturation": 7.1
+  },
+  {
+   "file": "/ytAkMVKCQZ5BKbxgTVfoJq5ISmn.jpg",
+   "hex": "#332922",
+   "brightness": 16.9,
+   "saturation": 6.7
+  },
+  {
+   "file": "/1iW8W11cCEyoAQHWsJh14E1nIs1.jpg",
+   "hex": "#665949",
+   "brightness": 20.5,
+   "saturation": 7.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 891584
+}

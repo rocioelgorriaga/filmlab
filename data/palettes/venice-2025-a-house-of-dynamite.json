@@ -1,0 +1,152 @@
+{
+ "filmId": "venice-2025-a-house-of-dynamite",
+ "computedAt": "2026-12-10T21:17:44+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 18,
+ "palette": [
+  {
+   "hex": "#ad050f",
+   "share": 0.064,
+   "chroma": 73.9
+  },
+  {
+   "hex": "#3f769d",
+   "share": 0.112,
+   "chroma": 25.6
+  },
+  {
+   "hex": "#1f3645",
+   "share": 0.2,
+   "chroma": 11.8
+  },
+  {
+   "hex": "#6b7f7b",
+   "share": 0.23,
+   "chroma": 7.1
+  },
+  {
+   "hex": "#3a352a",
+   "share": 0.18,
+   "chroma": 7.6
+  }
+ ],
+ "avgBrightness": 28.6,
+ "avgSaturation": 14.3,
+ "perStill": [
+  {
+   "file": "/unohAbSOUuSIUFznzqDZGLN9pIR.jpg",
+   "hex": "#ae040e",
+   "brightness": 28.1,
+   "saturation": 59.9
+  },
+  {
+   "file": "/7Wozg3sJBa4BscLGh2OPWQnq73a.jpg",
+   "hex": "#509bbc",
+   "brightness": 36.6,
+   "saturation": 15.3
+  },
+  {
+   "file": "/5SVRVwBfHCIkffiq0MmbdvnHWSz.jpg",
+   "hex": "#643b36",
+   "brightness": 32.1,
+   "saturation": 14.9
+  },
+  {
+   "file": "/lI0G6wPKIcthPaY0x4vCuY6JeSW.jpg",
+   "hex": "#cde0e6",
+   "brightness": 35.0,
+   "saturation": 7.7
+  },
+  {
+   "file": "/nltdNQIuApsuNuVxGj3r9F1HZc.jpg",
+   "hex": "#8d887d",
+   "brightness": 22.4,
+   "saturation": 3.0
+  },
+  {
+   "file": "/fYrUwD19VAkUlG2Cuy5Ll77vlXc.jpg",
+   "hex": "#484740",
+   "brightness": 22.7,
+   "saturation": 7.3
+  },
+  {
+   "file": "/cTGWi5M1QibDIhnpNVemgIPdnHE.jpg",
+   "hex": "#908064",
+   "brightness": 41.0,
+   "saturation": 7.9
+  },
+  {
+   "file": "/xViUA1kfaLpsv5JRp9PFk5AeZKl.jpg",
+   "hex": "#174972",
+   "brightness": 14.0,
+   "saturation": 16.2
+  },
+  {
+   "file": "/nwSsfO5MbRNVK9hqKrL1f3iEgi7.jpg",
+   "hex": "#908ca3",
+   "brightness": 33.8,
+   "saturation": 10.0
+  },
+  {
+   "file": "/ebxkx9lo6rmLwchVYjAc9Td3xXX.jpg",
+   "hex": "#495a2b",
+   "brightness": 43.3,
+   "saturation": 15.5
+  },
+  {
+   "file": "/c7ePh8VvzEL5sS6KYxKAhW8n66j.jpg",
+   "hex": "#3f210e",
+   "brightness": 22.1,
+   "saturation": 8.6
+  },
+  {
+   "file": "/7upJL70RQ9WdxJZSedhvlSEgDCZ.jpg",
+   "hex": "#2e7aa3",
+   "brightness": 41.2,
+   "saturation": 17.2
+  },
+  {
+   "file": "/mEUiXllT3Z9KBoxq4tMkbMylMlA.jpg",
+   "hex": "#3c8aad",
+   "brightness": 36.3,
+   "saturation": 15.4
+  },
+  {
+   "file": "/eHOccDswbu3I0lQSQzc7JzI9U2d.jpg",
+   "hex": "#0b6194",
+   "brightness": 19.2,
+   "saturation": 17.9
+  },
+  {
+   "file": "/ol72vAq4PZzABEiZxprGm9RLVJI.jpg",
+   "hex": "#2b2219",
+   "brightness": 10.6,
+   "saturation": 5.7
+  },
+  {
+   "file": "/m18dTWlGevDwrvADWyOHSekK9T8.jpg",
+   "hex": "#397575",
+   "brightness": 31.2,
+   "saturation": 15.1
+  },
+  {
+   "file": "/vKxcYwjl3B8uigKZCwpijZe1jwW.jpg",
+   "hex": "#428481",
+   "brightness": 30.0,
+   "saturation": 12.5
+  },
+  {
+   "file": "/wq5P4dx6tf6AZXK4jHjQ2rP4Jd9.jpg",
+   "hex": "#21d289",
+   "brightness": 14.5,
+   "saturation": 7.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1290159
+}

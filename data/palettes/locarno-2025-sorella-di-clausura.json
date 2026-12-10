@@ -1,0 +1,52 @@
+{
+ "filmId": "locarno-2025-sorella-di-clausura",
+ "computedAt": "2026-12-10T21:24:00+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#48360b",
+   "share": 0.335,
+   "chroma": 28.0
+  },
+  {
+   "hex": "#785925",
+   "share": 0.169,
+   "chroma": 34.5
+  },
+  {
+   "hex": "#b9420c",
+   "share": 0.064,
+   "chroma": 68.0
+  },
+  {
+   "hex": "#7f1003",
+   "share": 0.078,
+   "chroma": 57.4
+  },
+  {
+   "hex": "#312608",
+   "share": 0.215,
+   "chroma": 19.4
+  }
+ ],
+ "avgBrightness": 13.0,
+ "avgSaturation": 16.8,
+ "perStill": [
+  {
+   "file": "/nxHSjDbWF53PcanbPKgTz3xbB2G.jpg",
+   "hex": "#3c2d08",
+   "brightness": 13.0,
+   "saturation": 16.8
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1510305
+}

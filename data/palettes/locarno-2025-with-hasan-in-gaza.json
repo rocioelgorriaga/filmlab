@@ -1,0 +1,140 @@
+{
+ "filmId": "locarno-2025-with-hasan-in-gaza",
+ "computedAt": "2026-12-10T21:24:24+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 16,
+ "palette": [
+  {
+   "hex": "#7c4d30",
+   "share": 0.085,
+   "chroma": 30.6
+  },
+  {
+   "hex": "#b9a07c",
+   "share": 0.119,
+   "chroma": 22.4
+  },
+  {
+   "hex": "#5f5c4f",
+   "share": 0.175,
+   "chroma": 7.9
+  },
+  {
+   "hex": "#362f2a",
+   "share": 0.209,
+   "chroma": 5.2
+  },
+  {
+   "hex": "#8a8f8a",
+   "share": 0.173,
+   "chroma": 3.2
+  }
+ ],
+ "avgBrightness": 41.8,
+ "avgSaturation": 12.0,
+ "perStill": [
+  {
+   "file": "/mmMVvxTU5d2DMjH6NpgN9skJMZl.jpg",
+   "hex": "#7f4c30",
+   "brightness": 44.1,
+   "saturation": 14.0
+  },
+  {
+   "file": "/sJZpLA8q4yJKwjmhXcfEtW55sPH.jpg",
+   "hex": "#637f98",
+   "brightness": 47.4,
+   "saturation": 15.7
+  },
+  {
+   "file": "/81r0Qpcii72SNSzUl47ZDVRd3YK.jpg",
+   "hex": "#796041",
+   "brightness": 45.3,
+   "saturation": 15.2
+  },
+  {
+   "file": "/wy1obwLEXAoSikgvnB7Ty9lHXSc.jpg",
+   "hex": "#91a569",
+   "brightness": 31.9,
+   "saturation": 8.8
+  },
+  {
+   "file": "/nVtQppoamBpkcOde89NUg7R1E8n.jpg",
+   "hex": "#c8b48f",
+   "brightness": 51.8,
+   "saturation": 18.0
+  },
+  {
+   "file": "/yiTSbDlWVcjzdEtH6FNhkomHEKD.jpg",
+   "hex": "#5d6578",
+   "brightness": 44.6,
+   "saturation": 9.8
+  },
+  {
+   "file": "/gFfEXtPhySdMP7l590sycO1hWUg.jpg",
+   "hex": "#2b2d42",
+   "brightness": 40.2,
+   "saturation": 10.0
+  },
+  {
+   "file": "/mZST2UWdIyu8vVF2UozwMo6fi7Y.jpg",
+   "hex": "#848186",
+   "brightness": 45.5,
+   "saturation": 8.0
+  },
+  {
+   "file": "/sj9ItwvOFBFEBZLJ1LsXoF7RMhn.jpg",
+   "hex": "#353333",
+   "brightness": 25.0,
+   "saturation": 6.6
+  },
+  {
+   "file": "/mtqyI2xTrVSrFQiMmQBqzLQ1QAT.jpg",
+   "hex": "#845631",
+   "brightness": 19.5,
+   "saturation": 15.8
+  },
+  {
+   "file": "/5D8TkNSUrSOgjEm1Lt7QSCIveqH.jpg",
+   "hex": "#839791",
+   "brightness": 45.5,
+   "saturation": 9.8
+  },
+  {
+   "file": "/nXW4r7AbCy7PigL3CLPahRR2OnZ.jpg",
+   "hex": "#525d5a",
+   "brightness": 26.7,
+   "saturation": 5.2
+  },
+  {
+   "file": "/mitwmh9kHHMA6PjEaOb1Mxp7IP1.jpg",
+   "hex": "#9f6e4e",
+   "brightness": 41.9,
+   "saturation": 15.7
+  },
+  {
+   "file": "/9s74XCgSkBbpCB6rMp2jfY4Z6iJ.jpg",
+   "hex": "#837857",
+   "brightness": 55.0,
+   "saturation": 18.8
+  },
+  {
+   "file": "/lUtoknYQER4fbgiFhqJ4O3E3z.jpg",
+   "hex": "#8b8269",
+   "brightness": 50.2,
+   "saturation": 9.9
+  },
+  {
+   "file": "/owJhHIzOzsDCved5nXDLRGjD520.jpg",
+   "hex": "#5b574d",
+   "brightness": 54.7,
+   "saturation": 10.5
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1510306
+}

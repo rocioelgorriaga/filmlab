@@ -1,0 +1,110 @@
+{
+ "filmId": "locarno-2025-mare-s-nest",
+ "computedAt": "2026-12-10T21:23:39+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 11,
+ "palette": [
+  {
+   "hex": "#897f4d",
+   "share": 0.143,
+   "chroma": 28.7
+  },
+  {
+   "hex": "#59381f",
+   "share": 0.106,
+   "chroma": 24.2
+  },
+  {
+   "hex": "#685f48",
+   "share": 0.155,
+   "chroma": 14.4
+  },
+  {
+   "hex": "#34331c",
+   "share": 0.137,
+   "chroma": 15.3
+  },
+  {
+   "hex": "#364148",
+   "share": 0.217,
+   "chroma": 5.7
+  }
+ ],
+ "avgBrightness": 33.5,
+ "avgSaturation": 11.7,
+ "perStill": [
+  {
+   "file": "/dThiMcNSvtIt9EsbrVrilz61hgK.jpg",
+   "hex": "#8a8048",
+   "brightness": 41.1,
+   "saturation": 26.6
+  },
+  {
+   "file": "/xZbIgk0CkcQBc2u31DxNOHYREZK.jpg",
+   "hex": "#6c5942",
+   "brightness": 21.5,
+   "saturation": 16.8
+  },
+  {
+   "file": "/rt7Oj76isSvLrls17Yh7f9vbEJB.jpg",
+   "hex": "#81806b",
+   "brightness": 45.5,
+   "saturation": 13.2
+  },
+  {
+   "file": "/xIqIBeolWOt8zGruhf96D6oNNbP.jpg",
+   "hex": "#3e3e3e",
+   "brightness": 23.9,
+   "saturation": 0.0
+  },
+  {
+   "file": "/orrI4wXlMDY6kAOhcAf2ExguJky.jpg",
+   "hex": "#533620",
+   "brightness": 17.1,
+   "saturation": 15.3
+  },
+  {
+   "file": "/vwTX7htC0H61fMnxM0QxhqpvkBj.jpg",
+   "hex": "#434343",
+   "brightness": 6.3,
+   "saturation": 0.0
+  },
+  {
+   "file": "/lAT8OFwkWpbLDCPQoh4cz142yHH.jpg",
+   "hex": "#8a8152",
+   "brightness": 40.9,
+   "saturation": 23.0
+  },
+  {
+   "file": "/e0mtBSAPDQtpbpobIuJ3V9NQH9j.jpg",
+   "hex": "#6a644e",
+   "brightness": 42.0,
+   "saturation": 9.5
+  },
+  {
+   "file": "/zLuUOmDO3CgFGJ749sKD4u7TKAE.jpg",
+   "hex": "#2a485b",
+   "brightness": 36.4,
+   "saturation": 13.9
+  },
+  {
+   "file": "/zeeJJ9tLzewxtfMq9WDGrM06QFL.jpg",
+   "hex": "#dddddd",
+   "brightness": 72.5,
+   "saturation": 0.0
+  },
+  {
+   "file": "/r3rWVEquRQSvqfA48BsjkrLAsG4.jpg",
+   "hex": "#24401c",
+   "brightness": 21.3,
+   "saturation": 10.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1510310
+}

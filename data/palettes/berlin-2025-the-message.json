@@ -1,0 +1,76 @@
+{
+ "filmId": "berlin-2025-the-message",
+ "computedAt": "2026-12-10T21:20:19+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#646563",
+   "share": 0.241,
+   "chroma": 1.3
+  },
+  {
+   "hex": "#c4c5c3",
+   "share": 0.148,
+   "chroma": 1.1
+  },
+  {
+   "hex": "#8b8c8a",
+   "share": 0.127,
+   "chroma": 1.2
+  },
+  {
+   "hex": "#a6a7a4",
+   "share": 0.125,
+   "chroma": 1.4
+  },
+  {
+   "hex": "#282828",
+   "share": 0.131,
+   "chroma": 0.3
+  }
+ ],
+ "avgBrightness": 40.6,
+ "avgSaturation": 0.8,
+ "perStill": [
+  {
+   "file": "/bonQbx2jQ9FSFF8cth6bTnzuzH5.jpg",
+   "hex": "#40403f",
+   "brightness": 31.7,
+   "saturation": 0.5
+  },
+  {
+   "file": "/tFLzJlGjpIUeKbblL4Xl72DpbnX.jpg",
+   "hex": "#cbccca",
+   "brightness": 62.3,
+   "saturation": 1.1
+  },
+  {
+   "file": "/tZ7rlo33Z8XM2BPFoguqanT9g9B.jpg",
+   "hex": "#a9aaa7",
+   "brightness": 39.4,
+   "saturation": 0.7
+  },
+  {
+   "file": "/ysJHQgWyNGH9TMQ4rJK0btHBPTF.jpg",
+   "hex": "#2f2f2f",
+   "brightness": 19.6,
+   "saturation": 0.3
+  },
+  {
+   "file": "/kMXWEEvThc7bpvuvPrSQVQqcLux.jpg",
+   "hex": "#e7e8e6",
+   "brightness": 49.8,
+   "saturation": 1.2
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1339361
+}

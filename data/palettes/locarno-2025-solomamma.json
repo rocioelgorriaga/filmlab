@@ -1,0 +1,76 @@
+{
+ "filmId": "locarno-2025-solomamma",
+ "computedAt": "2026-12-10T21:24:00+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#4a3929",
+   "share": 0.13,
+   "chroma": 13.7
+  },
+  {
+   "hex": "#899894",
+   "share": 0.214,
+   "chroma": 5.8
+  },
+  {
+   "hex": "#5b6a4f",
+   "share": 0.103,
+   "chroma": 17.1
+  },
+  {
+   "hex": "#3c493c",
+   "share": 0.145,
+   "chroma": 10.8
+  },
+  {
+   "hex": "#9a6e50",
+   "share": 0.05,
+   "chroma": 27.4
+  }
+ ],
+ "avgBrightness": 32.9,
+ "avgSaturation": 9.1,
+ "perStill": [
+  {
+   "file": "/4BNEdfmgM2cZF1yNeE6bT0tIK63.jpg",
+   "hex": "#405543",
+   "brightness": 34.7,
+   "saturation": 14.6
+  },
+  {
+   "file": "/woj79HYujic3bNJIigGuxPFF4An.jpg",
+   "hex": "#6f8b92",
+   "brightness": 47.1,
+   "saturation": 7.0
+  },
+  {
+   "file": "/pjrWwGFL3zp5tEls2IPP5UZNqAj.jpg",
+   "hex": "#919d97",
+   "brightness": 40.3,
+   "saturation": 6.9
+  },
+  {
+   "file": "/pJFTrGTb0x6cRR1PLarkA0ptlLK.jpg",
+   "hex": "#3c453b",
+   "brightness": 20.0,
+   "saturation": 7.4
+  },
+  {
+   "file": "/dttqNMNS9BTzzZXMcTxyjKGogez.jpg",
+   "hex": "#c58e66",
+   "brightness": 22.6,
+   "saturation": 9.5
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1471537
+}

@@ -1,0 +1,164 @@
+{
+ "filmId": "cannes-2025-the-mastermind",
+ "computedAt": "2026-12-10T21:16:26+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#372d20",
+   "share": 0.359,
+   "chroma": 10.3
+  },
+  {
+   "hex": "#765e3f",
+   "share": 0.085,
+   "chroma": 22.1
+  },
+  {
+   "hex": "#575145",
+   "share": 0.168,
+   "chroma": 7.8
+  },
+  {
+   "hex": "#a49881",
+   "share": 0.094,
+   "chroma": 13.9
+  },
+  {
+   "hex": "#777870",
+   "share": 0.115,
+   "chroma": 4.7
+  }
+ ],
+ "avgBrightness": 32.1,
+ "avgSaturation": 8.8,
+ "perStill": [
+  {
+   "file": "/fSPrXBPu0WXn2zPBjVOnHCocfjN.jpg",
+   "hex": "#696558",
+   "brightness": 32.0,
+   "saturation": 8.3
+  },
+  {
+   "file": "/j8yqf3zi5Fw3zkmTJYNcx9H7dq0.jpg",
+   "hex": "#61533e",
+   "brightness": 36.7,
+   "saturation": 12.6
+  },
+  {
+   "file": "/tyTYIkZud731bkPOncMtbzK1fsN.jpg",
+   "hex": "#393d3a",
+   "brightness": 20.8,
+   "saturation": 4.2
+  },
+  {
+   "file": "/v7mVYIjN5DXBigq6faDltRL5xzy.jpg",
+   "hex": "#3a2b16",
+   "brightness": 28.6,
+   "saturation": 11.3
+  },
+  {
+   "file": "/zFK6Abddsh9FE8GAH61uO2Oq0St.jpg",
+   "hex": "#e8e8e8",
+   "brightness": 83.4,
+   "saturation": 0.0
+  },
+  {
+   "file": "/cfnrMVUAGOIMoxH5aXg1nBXR8xk.jpg",
+   "hex": "#4a4436",
+   "brightness": 34.8,
+   "saturation": 7.6
+  },
+  {
+   "file": "/s2g3ew931NCYfMcmPHyTKwrhwc.jpg",
+   "hex": "#272920",
+   "brightness": 18.9,
+   "saturation": 9.5
+  },
+  {
+   "file": "/5KqyiHu03GMtuVeoBXNjGUC2ZXs.jpg",
+   "hex": "#625747",
+   "brightness": 43.2,
+   "saturation": 13.7
+  },
+  {
+   "file": "/waBNRi7qZjSgJF3SDRx31yPIUcW.jpg",
+   "hex": "#5f5a56",
+   "brightness": 49.7,
+   "saturation": 5.0
+  },
+  {
+   "file": "/ucHEoia1MWtuNpayxzSfiwAljnD.jpg",
+   "hex": "#9a8263",
+   "brightness": 9.2,
+   "saturation": 3.7
+  },
+  {
+   "file": "/uA5D2QRxK7EyfKZIJpshiShsK7Z.jpg",
+   "hex": "#3c4347",
+   "brightness": 48.2,
+   "saturation": 7.5
+  },
+  {
+   "file": "/84zLndLA41ruDe5SRBUPIUQbFJm.jpg",
+   "hex": "#483f33",
+   "brightness": 33.9,
+   "saturation": 6.1
+  },
+  {
+   "file": "/mG0ANTvdJoh4bZxP9e9nnEIb93R.jpg",
+   "hex": "#31291f",
+   "brightness": 31.1,
+   "saturation": 7.6
+  },
+  {
+   "file": "/stKMtbeOoVvVd8PHBjWX3N9dfnj.jpg",
+   "hex": "#8a7c58",
+   "brightness": 25.0,
+   "saturation": 11.2
+  },
+  {
+   "file": "/ud44yhe2my57w2qE6EPe6UYiTsk.jpg",
+   "hex": "#3b3023",
+   "brightness": 31.2,
+   "saturation": 15.2
+  },
+  {
+   "file": "/m3sFfIwpYjT26pAywO3v10jHoja.jpg",
+   "hex": "#3a2e21",
+   "brightness": 31.2,
+   "saturation": 15.1
+  },
+  {
+   "file": "/cF3t4Bk4Vvb5uvVAVYAHCygrIgc.jpg",
+   "hex": "#352a21",
+   "brightness": 19.9,
+   "saturation": 5.2
+  },
+  {
+   "file": "/tHJRkq24pmW4ogaXYJg6AfFv8Ht.jpg",
+   "hex": "#392b1a",
+   "brightness": 17.1,
+   "saturation": 10.1
+  },
+  {
+   "file": "/gkNSCnccM82jcqLEV43sS5S1J8Z.jpg",
+   "hex": "#392d1d",
+   "brightness": 24.7,
+   "saturation": 9.7
+  },
+  {
+   "file": "/12YTRkfIK9tlX2POfclkNw4bE6L.jpg",
+   "hex": "#4c3d2a",
+   "brightness": 21.8,
+   "saturation": 12.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1352624
+}

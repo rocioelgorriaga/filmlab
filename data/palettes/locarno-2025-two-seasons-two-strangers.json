@@ -1,0 +1,128 @@
+{
+ "filmId": "locarno-2025-two-seasons-two-strangers",
+ "computedAt": "2026-12-10T21:24:08+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 14,
+ "palette": [
+  {
+   "hex": "#6190a6",
+   "share": 0.112,
+   "chroma": 17.9
+  },
+  {
+   "hex": "#38342b",
+   "share": 0.212,
+   "chroma": 6.5
+  },
+  {
+   "hex": "#78695a",
+   "share": 0.109,
+   "chroma": 11.5
+  },
+  {
+   "hex": "#2e3d50",
+   "share": 0.098,
+   "chroma": 12.7
+  },
+  {
+   "hex": "#b9c3c9",
+   "share": 0.151,
+   "chroma": 4.7
+  }
+ ],
+ "avgBrightness": 45.7,
+ "avgSaturation": 9.3,
+ "perStill": [
+  {
+   "file": "/aJM7KIdC5mNPjqKp8NdwvzyHceS.jpg",
+   "hex": "#d5d6d8",
+   "brightness": 70.6,
+   "saturation": 5.1
+  },
+  {
+   "file": "/hO7nwvpweIbnxGvVF6mc3eQkHKb.jpg",
+   "hex": "#229bb1",
+   "brightness": 44.0,
+   "saturation": 9.3
+  },
+  {
+   "file": "/wDI2jGf42RAHymKkagKwEfIJYDi.jpg",
+   "hex": "#bc835b",
+   "brightness": 21.7,
+   "saturation": 9.6
+  },
+  {
+   "file": "/3KQcqxz4cXGMysprp9H9Qqt3JFZ.jpg",
+   "hex": "#6d8d4c",
+   "brightness": 39.5,
+   "saturation": 19.5
+  },
+  {
+   "file": "/uN2PYncSeSHR2be9YBq0I4Zi5dq.jpg",
+   "hex": "#899eb9",
+   "brightness": 43.2,
+   "saturation": 11.8
+  },
+  {
+   "file": "/4SDrvWW75BAyND1TQYI6EOf1Mxu.jpg",
+   "hex": "#e5e3e3",
+   "brightness": 69.9,
+   "saturation": 3.8
+  },
+  {
+   "file": "/1o9Q95pOPjKDhGSCJJ31yERYOgV.jpg",
+   "hex": "#f4f5f7",
+   "brightness": 92.4,
+   "saturation": 2.0
+  },
+  {
+   "file": "/f2pZl506tipwjaDrsMGVB5EpS7Y.jpg",
+   "hex": "#d3dce8",
+   "brightness": 54.0,
+   "saturation": 7.3
+  },
+  {
+   "file": "/qjkukfqAWTh8CNri7HxRxJm6xCf.jpg",
+   "hex": "#a2a247",
+   "brightness": 47.4,
+   "saturation": 13.5
+  },
+  {
+   "file": "/zhWmpHFAI8DVaqQKwHIFpk1WPM0.jpg",
+   "hex": "#312a1f",
+   "brightness": 23.0,
+   "saturation": 9.2
+  },
+  {
+   "file": "/3SDQcE9NWUGW3GnU2LkvFlvfLEM.jpg",
+   "hex": "#452e1f",
+   "brightness": 23.8,
+   "saturation": 7.1
+  },
+  {
+   "file": "/xFqjoKOqj7LffBfvdrFBOljZ0Bm.jpg",
+   "hex": "#4d97a6",
+   "brightness": 73.5,
+   "saturation": 11.4
+  },
+  {
+   "file": "/rwCQqCv2dlu3lcU2rK2gGPxcy47.jpg",
+   "hex": "#8fbfcc",
+   "brightness": 26.4,
+   "saturation": 8.2
+  },
+  {
+   "file": "/n3fZoIzwurfoNLgOXTOWnmwn9Xq.jpg",
+   "hex": "#122a5c",
+   "brightness": 9.9,
+   "saturation": 12.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1462735
+}

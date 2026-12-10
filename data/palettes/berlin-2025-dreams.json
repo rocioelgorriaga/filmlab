@@ -1,0 +1,164 @@
+{
+ "filmId": "berlin-2025-dreams",
+ "computedAt": "2026-12-10T21:19:36+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#644236",
+   "share": 0.114,
+   "chroma": 18.6
+  },
+  {
+   "hex": "#342f2f",
+   "share": 0.255,
+   "chroma": 2.8
+  },
+  {
+   "hex": "#f8efee",
+   "share": 0.206,
+   "chroma": 3.2
+  },
+  {
+   "hex": "#6d6c6c",
+   "share": 0.177,
+   "chroma": 1.1
+  },
+  {
+   "hex": "#9a9c9c",
+   "share": 0.112,
+   "chroma": 0.6
+  }
+ ],
+ "avgBrightness": 37.9,
+ "avgSaturation": 6.6,
+ "perStill": [
+  {
+   "file": "/i1Aa25l2TtKwp528wM5g2MK4ER6.jpg",
+   "hex": "#f9eeed",
+   "brightness": 83.3,
+   "saturation": 8.7
+  },
+  {
+   "file": "/yvfde7RZROxOKDf1HkUManEe12s.jpg",
+   "hex": "#fef5f4",
+   "brightness": 91.4,
+   "saturation": 5.6
+  },
+  {
+   "file": "/de3Nk3aylnE8Z4z7lGmVq9IG7qt.jpg",
+   "hex": "#ece3e2",
+   "brightness": 78.8,
+   "saturation": 8.8
+  },
+  {
+   "file": "/u7Ae9HhaK8yvN4eOTEXuySKek3K.jpg",
+   "hex": "#6f7578",
+   "brightness": 36.5,
+   "saturation": 4.3
+  },
+  {
+   "file": "/uDzPBNg7TTJMSL8SZjxTKYOBtfd.jpg",
+   "hex": "#ece2e2",
+   "brightness": 78.7,
+   "saturation": 9.0
+  },
+  {
+   "file": "/9DrKWSlxmUjjm0PJHVbneVQXPTA.jpg",
+   "hex": "#422d23",
+   "brightness": 13.1,
+   "saturation": 7.9
+  },
+  {
+   "file": "/7DpleF0PRfVLEm23AWkpanwpYnO.jpg",
+   "hex": "#3b2820",
+   "brightness": 13.0,
+   "saturation": 7.9
+  },
+  {
+   "file": "/2Lwv9AIn94VgoTViCW08lpC96Ne.jpg",
+   "hex": "#995e46",
+   "brightness": 39.8,
+   "saturation": 8.1
+  },
+  {
+   "file": "/9v7bG2npvVWYwwW2tuFuMOtRTi4.jpg",
+   "hex": "#6a686b",
+   "brightness": 42.5,
+   "saturation": 5.8
+  },
+  {
+   "file": "/9gnAkY82NvjkewDuUier5rDSH6b.jpg",
+   "hex": "#a37f6a",
+   "brightness": 34.9,
+   "saturation": 10.7
+  },
+  {
+   "file": "/wgfPqhU17LKderGvlxgwgluEANq.jpg",
+   "hex": "#55586d",
+   "brightness": 16.6,
+   "saturation": 7.1
+  },
+  {
+   "file": "/l3AVrqufRtm5aonH3GyOU8j2pIi.jpg",
+   "hex": "#322c2b",
+   "brightness": 15.2,
+   "saturation": 4.2
+  },
+  {
+   "file": "/7uxEovxxn7w0peJt2oR64ZecNQf.jpg",
+   "hex": "#b9babe",
+   "brightness": 42.6,
+   "saturation": 3.7
+  },
+  {
+   "file": "/t2orm8W7lrerxJQduzKy1pNffgu.jpg",
+   "hex": "#b3bbbe",
+   "brightness": 64.0,
+   "saturation": 4.5
+  },
+  {
+   "file": "/1zHwWz92fEhR2DcCj80RWCdc4m1.jpg",
+   "hex": "#6d5651",
+   "brightness": 33.9,
+   "saturation": 6.3
+  },
+  {
+   "file": "/urrsQumiLaN3WZ43nf11IZC1dtr.jpg",
+   "hex": "#332e2b",
+   "brightness": 13.3,
+   "saturation": 4.9
+  },
+  {
+   "file": "/rrMIWdBStS8bgexjUGsEbTvdLaY.jpg",
+   "hex": "#0e0907",
+   "brightness": 4.4,
+   "saturation": 3.5
+  },
+  {
+   "file": "/uojhWfdIUQZLgZWdZ5LLY3vDqBz.jpg",
+   "hex": "#816b5c",
+   "brightness": 32.2,
+   "saturation": 7.9
+  },
+  {
+   "file": "/9j0o9h6lDCutWQApzmMXKWd6AlV.jpg",
+   "hex": "#402b22",
+   "brightness": 13.0,
+   "saturation": 8.1
+  },
+  {
+   "file": "/lXEwelGQVrSSFHxdtBs7dnXyQ9Y.jpg",
+   "hex": "#39251e",
+   "brightness": 9.8,
+   "saturation": 5.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1134463
+}

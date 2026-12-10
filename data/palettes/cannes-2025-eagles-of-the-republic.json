@@ -1,0 +1,122 @@
+{
+ "filmId": "cannes-2025-eagles-of-the-republic",
+ "computedAt": "2026-12-10T21:16:38+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 13,
+ "palette": [
+  {
+   "hex": "#df1a18",
+   "share": 0.069,
+   "chroma": 86.4
+  },
+  {
+   "hex": "#905a3d",
+   "share": 0.192,
+   "chroma": 32.1
+  },
+  {
+   "hex": "#d2a782",
+   "share": 0.186,
+   "chroma": 27.6
+  },
+  {
+   "hex": "#4e3683",
+   "share": 0.053,
+   "chroma": 46.3
+  },
+  {
+   "hex": "#42302c",
+   "share": 0.195,
+   "chroma": 10.2
+  }
+ ],
+ "avgBrightness": 41.6,
+ "avgSaturation": 23.5,
+ "perStill": [
+  {
+   "file": "/84DgFoFDppvf3i5MKZzOctx9HFz.jpg",
+   "hex": "#ee8c07",
+   "brightness": 18.4,
+   "saturation": 17.0
+  },
+  {
+   "file": "/hboAVJQi2odezzdB8S2BKYQMXgP.jpg",
+   "hex": "#736c5d",
+   "brightness": 46.5,
+   "saturation": 16.5
+  },
+  {
+   "file": "/58OY9eFRI6EyFf05mUA0ULLP1Gj.jpg",
+   "hex": "#daa484",
+   "brightness": 43.3,
+   "saturation": 19.6
+  },
+  {
+   "file": "/rR6KE18F6u9q6uTwaSGf4314BYJ.jpg",
+   "hex": "#b49e59",
+   "brightness": 49.0,
+   "saturation": 27.2
+  },
+  {
+   "file": "/yFo6475Cd5uRv1k2C1IdYNxfUCI.jpg",
+   "hex": "#6a32b5",
+   "brightness": 27.9,
+   "saturation": 33.3
+  },
+  {
+   "file": "/sjWqKp7ZOeXMbae95kJhbzCC8xM.jpg",
+   "hex": "#c3b0a0",
+   "brightness": 53.6,
+   "saturation": 11.0
+  },
+  {
+   "file": "/fzxCOdmWIEPGUusIhJOfUxCvXii.jpg",
+   "hex": "#986d5b",
+   "brightness": 43.7,
+   "saturation": 20.7
+  },
+  {
+   "file": "/nUYasgq22yCTJiFqwNvRYF0UAVL.jpg",
+   "hex": "#3d2b3e",
+   "brightness": 24.1,
+   "saturation": 14.3
+  },
+  {
+   "file": "/3tClhUCiQ5HTPQJuCajIZjnqY3H.jpg",
+   "hex": "#12327c",
+   "brightness": 59.5,
+   "saturation": 12.5
+  },
+  {
+   "file": "/mGWkDsBYyCcchXf9t3vpD33h9yh.jpg",
+   "hex": "#bb7e5a",
+   "brightness": 44.0,
+   "saturation": 30.5
+  },
+  {
+   "file": "/cpon1W5Ba4Nm9od90ikIrc80Lz3.jpg",
+   "hex": "#b27456",
+   "brightness": 62.7,
+   "saturation": 19.9
+  },
+  {
+   "file": "/cWwNPzGsk0wCaPM9EG7akDasJXe.jpg",
+   "hex": "#e71313",
+   "brightness": 48.7,
+   "saturation": 63.9
+  },
+  {
+   "file": "/iah0tChByQXtRxDbf9eQaCINoh0.jpg",
+   "hex": "#f79b0d",
+   "brightness": 20.0,
+   "saturation": 18.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1220566
+}

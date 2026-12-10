@@ -1,0 +1,58 @@
+{
+ "filmId": "san-sebastian-2025-good-valley-stories",
+ "computedAt": "2026-12-10T21:22:33+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#6d84aa",
+   "share": 0.149,
+   "chroma": 22.9
+  },
+  {
+   "hex": "#475b35",
+   "share": 0.121,
+   "chroma": 24.0
+  },
+  {
+   "hex": "#25303f",
+   "share": 0.148,
+   "chroma": 10.5
+  },
+  {
+   "hex": "#4a5c76",
+   "share": 0.1,
+   "chroma": 16.8
+  },
+  {
+   "hex": "#757767",
+   "share": 0.124,
+   "chroma": 9.1
+  }
+ ],
+ "avgBrightness": 46.2,
+ "avgSaturation": 12.7,
+ "perStill": [
+  {
+   "file": "/k0spx3gGnrFHYG7EZJuMqIz7ZPG.jpg",
+   "hex": "#5f7aa4",
+   "brightness": 39.1,
+   "saturation": 13.0
+  },
+  {
+   "file": "/6xMTahcNVJHTPlJRihXisHGFiDP.jpg",
+   "hex": "#3c5534",
+   "brightness": 53.2,
+   "saturation": 12.3
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1457842
+}

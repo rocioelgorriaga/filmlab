@@ -1,0 +1,164 @@
+{
+ "filmId": "berlin-2025-reflection-in-a-dead-diamond",
+ "computedAt": "2026-12-10T21:20:39+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#713c25",
+   "share": 0.11,
+   "chroma": 31.5
+  },
+  {
+   "hex": "#b08960",
+   "share": 0.08,
+   "chroma": 29.6
+  },
+  {
+   "hex": "#342e2a",
+   "share": 0.247,
+   "chroma": 4.5
+  },
+  {
+   "hex": "#9ed1ef",
+   "share": 0.073,
+   "chroma": 21.3
+  },
+  {
+   "hex": "#6c6a63",
+   "share": 0.158,
+   "chroma": 4.5
+  }
+ ],
+ "avgBrightness": 32.9,
+ "avgSaturation": 10.6,
+ "perStill": [
+  {
+   "file": "/tOcHTDJYLnIyg5KIcHPXBunkiU1.jpg",
+   "hex": "#ae6a41",
+   "brightness": 10.5,
+   "saturation": 4.2
+  },
+  {
+   "file": "/4sLSJ9njP8WJC5K4DfDnvyoA2qA.jpg",
+   "hex": "#125fc1",
+   "brightness": 14.3,
+   "saturation": 20.9
+  },
+  {
+   "file": "/30rlAdfx7u6hVhcADWx9GxU8n0L.jpg",
+   "hex": "#c68960",
+   "brightness": 12.6,
+   "saturation": 4.5
+  },
+  {
+   "file": "/lp3gD78bvN1lof2k5J3e0owjFsa.jpg",
+   "hex": "#010102",
+   "brightness": 2.4,
+   "saturation": 1.0
+  },
+  {
+   "file": "/6VikeoegTvqwHI8YTYeDXnBqxFo.jpg",
+   "hex": "#d3cdcb",
+   "brightness": 76.4,
+   "saturation": 4.3
+  },
+  {
+   "file": "/afVXNKeCLcs0NQbVQ6mOgXV5pPo.jpg",
+   "hex": "#cad6f6",
+   "brightness": 52.9,
+   "saturation": 16.8
+  },
+  {
+   "file": "/xEVRm5Sd5VpyqrkNfum1tMIpv9t.jpg",
+   "hex": "#844e2a",
+   "brightness": 13.0,
+   "saturation": 9.8
+  },
+  {
+   "file": "/hnOT8lkc6fshNGQj7CxNboYcU3V.jpg",
+   "hex": "#bb985a",
+   "brightness": 54.4,
+   "saturation": 19.9
+  },
+  {
+   "file": "/dCw9GOb0a7OaOravjk4wPyCQdAv.jpg",
+   "hex": "#562f15",
+   "brightness": 19.1,
+   "saturation": 11.9
+  },
+  {
+   "file": "/ntvyfzAa8M53L9TsWTybzESxTXb.jpg",
+   "hex": "#aa6e42",
+   "brightness": 20.6,
+   "saturation": 13.1
+  },
+  {
+   "file": "/hZCwmxbTawbAiBXjVT8JJzdk0Jn.jpg",
+   "hex": "#34230e",
+   "brightness": 18.0,
+   "saturation": 18.1
+  },
+  {
+   "file": "/uK6iuNufqEMyk1uXkKIsd7O69vY.jpg",
+   "hex": "#98ecfd",
+   "brightness": 53.9,
+   "saturation": 14.4
+  },
+  {
+   "file": "/75WXlJKbrvZVIl9jnmJ5lJVicn1.jpg",
+   "hex": "#cbc3c0",
+   "brightness": 76.2,
+   "saturation": 4.8
+  },
+  {
+   "file": "/kLpBxiJmDOG7TaRKXa5E4ptIj83.jpg",
+   "hex": "#6a452e",
+   "brightness": 21.1,
+   "saturation": 14.7
+  },
+  {
+   "file": "/3XgTBboxxvIbG9yYGnMKtSxixrW.jpg",
+   "hex": "#03060a",
+   "brightness": 2.9,
+   "saturation": 2.3
+  },
+  {
+   "file": "/4d8px1ms9oWBH7THG0wIxrp0BRY.jpg",
+   "hex": "#2d2932",
+   "brightness": 34.0,
+   "saturation": 9.0
+  },
+  {
+   "file": "/iZPOYfJEvoqdi1SFzBnXIGyfmmB.jpg",
+   "hex": "#252c36",
+   "brightness": 23.9,
+   "saturation": 9.1
+  },
+  {
+   "file": "/lW0xGOe6ZexTmOoFNs9DSssmNc1.jpg",
+   "hex": "#938e7d",
+   "brightness": 45.5,
+   "saturation": 11.6
+  },
+  {
+   "file": "/ssSjGZLXBRm7xAVbbzj48hlBEJp.jpg",
+   "hex": "#987c65",
+   "brightness": 48.0,
+   "saturation": 16.8
+  },
+  {
+   "file": "/ihs28fUFcbvOhkofeBlPAzBeyFW.jpg",
+   "hex": "#d3dae0",
+   "brightness": 58.6,
+   "saturation": 5.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1013446
+}

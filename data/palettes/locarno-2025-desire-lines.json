@@ -1,0 +1,92 @@
+{
+ "filmId": "locarno-2025-desire-lines",
+ "computedAt": "2026-12-10T21:23:02+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#1c2e1d",
+   "share": 0.198,
+   "chroma": 14.9
+  },
+  {
+   "hex": "#314a33",
+   "share": 0.151,
+   "chroma": 18.4
+  },
+  {
+   "hex": "#485659",
+   "share": 0.174,
+   "chroma": 5.6
+  },
+  {
+   "hex": "#586f4c",
+   "share": 0.056,
+   "chroma": 22.4
+  },
+  {
+   "hex": "#272d2b",
+   "share": 0.17,
+   "chroma": 2.7
+  }
+ ],
+ "avgBrightness": 22.6,
+ "avgSaturation": 9.1,
+ "perStill": [
+  {
+   "file": "/2fTrY26RsoVmw7xrik6rLaJ8H8V.jpg",
+   "hex": "#292d29",
+   "brightness": 20.8,
+   "saturation": 4.9
+  },
+  {
+   "file": "/4OMCtQ85JA5OcLfvElhRvh1n8vL.jpg",
+   "hex": "#0b0b06",
+   "brightness": 4.2,
+   "saturation": 2.6
+  },
+  {
+   "file": "/iO9FBfpEvWLiyjfRIkPP0ZnNeaz.jpg",
+   "hex": "#24371c",
+   "brightness": 40.3,
+   "saturation": 13.2
+  },
+  {
+   "file": "/kwwDTLiBhLmAbhR1kFoK8B3REYO.jpg",
+   "hex": "#192f1f",
+   "brightness": 14.9,
+   "saturation": 12.2
+  },
+  {
+   "file": "/83C8UByajzjV29FZZPpBRlblChd.jpg",
+   "hex": "#2d442e",
+   "brightness": 27.4,
+   "saturation": 15.1
+  },
+  {
+   "file": "/rh46N8E5faVALiJ8OtMIlRoVyIr.jpg",
+   "hex": "#31462b",
+   "brightness": 23.2,
+   "saturation": 11.1
+  },
+  {
+   "file": "/o1DZqo1b3C2gDK9fjFUuZuMbxSA.jpg",
+   "hex": "#1f2d1f",
+   "brightness": 25.0,
+   "saturation": 9.2
+  },
+  {
+   "file": "/beledFmdx6QFtdt5Le4SBYnfUKB.jpg",
+   "hex": "#2e3536",
+   "brightness": 25.2,
+   "saturation": 4.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1268429
+}

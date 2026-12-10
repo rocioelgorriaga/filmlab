@@ -1,0 +1,98 @@
+{
+ "filmId": "cannes-2025-two-prosecutors",
+ "computedAt": "2026-12-10T21:15:46+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#a1622c",
+   "share": 0.085,
+   "chroma": 45.3
+  },
+  {
+   "hex": "#2f2c2a",
+   "share": 0.457,
+   "chroma": 2.3
+  },
+  {
+   "hex": "#5b2a0f",
+   "share": 0.068,
+   "chroma": 32.9
+  },
+  {
+   "hex": "#57504a",
+   "share": 0.163,
+   "chroma": 4.9
+  },
+  {
+   "hex": "#b7c3bf",
+   "share": 0.098,
+   "chroma": 4.9
+  }
+ ],
+ "avgBrightness": 20.2,
+ "avgSaturation": 7.1,
+ "perStill": [
+  {
+   "file": "/3IZPY1mCgAKJTCvGVJv9ufyUz2f.jpg",
+   "hex": "#3a3736",
+   "brightness": 16.2,
+   "saturation": 2.2
+  },
+  {
+   "file": "/61yoIjmKjf8gr6T7arhHnwFi1wb.jpg",
+   "hex": "#262627",
+   "brightness": 14.0,
+   "saturation": 3.4
+  },
+  {
+   "file": "/zoj9I1Kw4BEpttbttmavWqO6x4v.jpg",
+   "hex": "#2d2929",
+   "brightness": 19.4,
+   "saturation": 3.1
+  },
+  {
+   "file": "/x2RTDdtUyONBdQQi7P5NlBsbyt3.jpg",
+   "hex": "#2b251d",
+   "brightness": 15.3,
+   "saturation": 5.6
+  },
+  {
+   "file": "/2zBqPkANe70GarFOwZ7X1b0ngVT.jpg",
+   "hex": "#4c4947",
+   "brightness": 19.8,
+   "saturation": 2.1
+  },
+  {
+   "file": "/3bFyBL1gFghrWH3FG0wNwZc1BGp.jpg",
+   "hex": "#743a12",
+   "brightness": 19.5,
+   "saturation": 19.4
+  },
+  {
+   "file": "/sfnDGPNsklupcgRriLDWA6ZBLZ5.jpg",
+   "hex": "#2c2a27",
+   "brightness": 21.2,
+   "saturation": 4.0
+  },
+  {
+   "file": "/zeZvwPPoAlKsXBETdT289RRMeYE.jpg",
+   "hex": "#a8c4cb",
+   "brightness": 37.4,
+   "saturation": 8.4
+  },
+  {
+   "file": "/s03SXzKP0HdqWT1EbFaYjl41DZM.jpg",
+   "hex": "#9a541b",
+   "brightness": 18.9,
+   "saturation": 15.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1257406
+}

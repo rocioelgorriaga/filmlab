@@ -1,0 +1,98 @@
+{
+ "filmId": "san-sebastian-2025-couture",
+ "computedAt": "2026-12-10T21:21:55+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#89663a",
+   "share": 0.184,
+   "chroma": 31.2
+  },
+  {
+   "hex": "#604423",
+   "share": 0.137,
+   "chroma": 25.5
+  },
+  {
+   "hex": "#d0a461",
+   "share": 0.07,
+   "chroma": 41.2
+  },
+  {
+   "hex": "#3f2e1c",
+   "share": 0.139,
+   "chroma": 15.5
+  },
+  {
+   "hex": "#655f51",
+   "share": 0.146,
+   "chroma": 9.1
+  }
+ ],
+ "avgBrightness": 31.8,
+ "avgSaturation": 14.4,
+ "perStill": [
+  {
+   "file": "/9GBiwvuJahvlfEQtuGhpS384Ei5.jpg",
+   "hex": "#725d37",
+   "brightness": 32.6,
+   "saturation": 20.4
+  },
+  {
+   "file": "/7MtfQcyAYD8xUtnr2kei9phnt8M.jpg",
+   "hex": "#816032",
+   "brightness": 33.0,
+   "saturation": 23.9
+  },
+  {
+   "file": "/6N69t2LAt6ptlxzbGvTsgfNR2fz.jpg",
+   "hex": "#685344",
+   "brightness": 21.9,
+   "saturation": 8.1
+  },
+  {
+   "file": "/5lEkxVkhxYyLYQu59q8mwypzpez.jpg",
+   "hex": "#929079",
+   "brightness": 38.8,
+   "saturation": 9.4
+  },
+  {
+   "file": "/hEUUtxlvmmK9krvOOMq5CmcRyMw.jpg",
+   "hex": "#c6c09c",
+   "brightness": 39.2,
+   "saturation": 11.2
+  },
+  {
+   "file": "/5sPamHzeqHQeVXtBhzZC6VwlLc2.jpg",
+   "hex": "#f1c36a",
+   "brightness": 25.8,
+   "saturation": 12.7
+  },
+  {
+   "file": "/oxnRfZWjRTNHUYjT8YEft26McMK.jpg",
+   "hex": "#895a39",
+   "brightness": 45.1,
+   "saturation": 16.1
+  },
+  {
+   "file": "/8xzTBUraInks8JmmpuZ4bkyVJ5a.jpg",
+   "hex": "#816438",
+   "brightness": 32.0,
+   "saturation": 24.4
+  },
+  {
+   "file": "/wiL9RAJxKNWt2nwFQUxleOJXIpD.jpg",
+   "hex": "#a2947f",
+   "brightness": 18.2,
+   "saturation": 3.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1390382
+}

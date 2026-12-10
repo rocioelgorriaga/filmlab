@@ -1,0 +1,110 @@
+{
+ "filmId": "cannes-2025-woman-and-child",
+ "computedAt": "2026-12-10T21:16:31+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 11,
+ "palette": [
+  {
+   "hex": "#6d6551",
+   "share": 0.248,
+   "chroma": 12.6
+  },
+  {
+   "hex": "#ac9e7f",
+   "share": 0.092,
+   "chroma": 18.0
+  },
+  {
+   "hex": "#734030",
+   "share": 0.054,
+   "chroma": 27.8
+  },
+  {
+   "hex": "#352e29",
+   "share": 0.195,
+   "chroma": 5.0
+  },
+  {
+   "hex": "#8b939e",
+   "share": 0.136,
+   "chroma": 6.5
+  }
+ ],
+ "avgBrightness": 38.3,
+ "avgSaturation": 9.2,
+ "perStill": [
+  {
+   "file": "/xSWNVHdRufMGMRQH5KYAiFGK3pt.jpg",
+   "hex": "#382c24",
+   "brightness": 29.9,
+   "saturation": 10.6
+  },
+  {
+   "file": "/pSvZcHQtgwCmyUrR265AHbmi5x9.jpg",
+   "hex": "#f6f8f9",
+   "brightness": 66.1,
+   "saturation": 4.5
+  },
+  {
+   "file": "/dZJUe4DfUJrRkhmpelb0UmFY86n.jpg",
+   "hex": "#778698",
+   "brightness": 25.3,
+   "saturation": 7.7
+  },
+  {
+   "file": "/oPpjdzMp2S8qBdSV5vAp3IBXkFf.jpg",
+   "hex": "#c5b180",
+   "brightness": 35.4,
+   "saturation": 12.4
+  },
+  {
+   "file": "/wKB9JQ5yQ0wP8twUwXm2aRZBDRo.jpg",
+   "hex": "#847358",
+   "brightness": 29.4,
+   "saturation": 8.3
+  },
+  {
+   "file": "/zjzZyDUsbA3LuPEGJzfyGVEx55Y.jpg",
+   "hex": "#7b7359",
+   "brightness": 48.1,
+   "saturation": 11.3
+  },
+  {
+   "file": "/zKyhoXwE1HQj5N7zHREO3Jr6SC4.jpg",
+   "hex": "#858f8f",
+   "brightness": 57.5,
+   "saturation": 5.2
+  },
+  {
+   "file": "/u6E1d5G6ha5WXuozmqw6YqTBuK6.jpg",
+   "hex": "#e32f36",
+   "brightness": 16.9,
+   "saturation": 16.6
+  },
+  {
+   "file": "/f7XHzKFKJwrlNMcYuLHYU58EJg3.jpg",
+   "hex": "#706952",
+   "brightness": 44.8,
+   "saturation": 10.2
+  },
+  {
+   "file": "/23tuXRkuiPratkxbK465mwKq02F.jpg",
+   "hex": "#741c29",
+   "brightness": 48.3,
+   "saturation": 7.4
+  },
+  {
+   "file": "/9VOxxFXjPTNwk3HlYPbwyOX3GVG.jpg",
+   "hex": "#5e6c7f",
+   "brightness": 19.4,
+   "saturation": 7.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1430386
+}

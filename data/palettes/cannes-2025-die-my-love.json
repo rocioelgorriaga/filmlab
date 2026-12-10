@@ -1,0 +1,164 @@
+{
+ "filmId": "cannes-2025-die-my-love",
+ "computedAt": "2026-12-10T21:16:18+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#59b970",
+   "share": 0.072,
+   "chroma": 51.5
+  },
+  {
+   "hex": "#1f718d",
+   "share": 0.115,
+   "chroma": 25.4
+  },
+  {
+   "hex": "#966f41",
+   "share": 0.082,
+   "chroma": 33.0
+  },
+  {
+   "hex": "#2e3829",
+   "share": 0.226,
+   "chroma": 10.9
+  },
+  {
+   "hex": "#4c301c",
+   "share": 0.127,
+   "chroma": 20.5
+  }
+ ],
+ "avgBrightness": 30.0,
+ "avgSaturation": 17.2,
+ "perStill": [
+  {
+   "file": "/dEkFlZzj2cb5F7SShvqkL54E4lr.jpg",
+   "hex": "#946734",
+   "brightness": 28.3,
+   "saturation": 21.0
+  },
+  {
+   "file": "/p1asSQvR2lRKuuHO0wCdjqRiRm5.jpg",
+   "hex": "#65cace",
+   "brightness": 19.0,
+   "saturation": 6.9
+  },
+  {
+   "file": "/ngJH672tWJiGh7Zd82kphzeb78u.jpg",
+   "hex": "#7f5223",
+   "brightness": 20.8,
+   "saturation": 15.9
+  },
+  {
+   "file": "/qTX2H80kqY8E8nATqa4Mebx3TRV.jpg",
+   "hex": "#33382b",
+   "brightness": 35.3,
+   "saturation": 12.8
+  },
+  {
+   "file": "/9nmhEBcQiOztudjSQgucp4tXron.jpg",
+   "hex": "#232c23",
+   "brightness": 9.8,
+   "saturation": 3.8
+  },
+  {
+   "file": "/viAiRh3TIySt3PheGwSHVoAXUHX.jpg",
+   "hex": "#212b2a",
+   "brightness": 24.2,
+   "saturation": 5.1
+  },
+  {
+   "file": "/siX5sWrg8u3ebpOobZrkLcAwCyS.jpg",
+   "hex": "#66112c",
+   "brightness": 22.4,
+   "saturation": 15.8
+  },
+  {
+   "file": "/r4x0ZUfbLEQciyzfiPU8Avrbm81.jpg",
+   "hex": "#8d5527",
+   "brightness": 24.8,
+   "saturation": 23.1
+  },
+  {
+   "file": "/z7Jta8OWQ7kBFSQvwjLUpal99hB.jpg",
+   "hex": "#377182",
+   "brightness": 24.8,
+   "saturation": 12.2
+  },
+  {
+   "file": "/wL2Bou2wDFhEegkAmx5Lpto9nEW.jpg",
+   "hex": "#6cc886",
+   "brightness": 54.8,
+   "saturation": 35.6
+  },
+  {
+   "file": "/zfBQQCYrGV5q0sqpdHKade9NF0c.jpg",
+   "hex": "#3d6456",
+   "brightness": 37.2,
+   "saturation": 13.0
+  },
+  {
+   "file": "/8fGkoDsUn2UITW6LXEGIFDWzx9W.jpg",
+   "hex": "#312d14",
+   "brightness": 21.2,
+   "saturation": 15.9
+  },
+  {
+   "file": "/tdmOmOJbZzc9JBmHcDnGgUxlLIJ.jpg",
+   "hex": "#33271e",
+   "brightness": 30.7,
+   "saturation": 9.9
+  },
+  {
+   "file": "/93fqseUSCtD05b6DUzFH5FwzPN.jpg",
+   "hex": "#46bf58",
+   "brightness": 60.6,
+   "saturation": 44.6
+  },
+  {
+   "file": "/daVOhXDmGkGCN18sisJnYzy5cv8.jpg",
+   "hex": "#24748a",
+   "brightness": 30.1,
+   "saturation": 19.2
+  },
+  {
+   "file": "/jb0SSlxGcXrVy6XslmDt3qOlQ9w.jpg",
+   "hex": "#209cc8",
+   "brightness": 41.7,
+   "saturation": 25.9
+  },
+  {
+   "file": "/xj59IStOMFidHxTIGjB5JqM3Pes.jpg",
+   "hex": "#208fb0",
+   "brightness": 46.1,
+   "saturation": 21.8
+  },
+  {
+   "file": "/poXLHuAqzrFcYxVH4kfqStlX82P.jpg",
+   "hex": "#2e2921",
+   "brightness": 26.7,
+   "saturation": 11.2
+  },
+  {
+   "file": "/z1ND7liWxWDbYJpqhuTuwxdk35h.jpg",
+   "hex": "#534c26",
+   "brightness": 26.8,
+   "saturation": 17.0
+  },
+  {
+   "file": "/2yA0rYyiBoP0sCpTKEijp0n4dKa.jpg",
+   "hex": "#034558",
+   "brightness": 14.4,
+   "saturation": 12.5
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1033148
+}

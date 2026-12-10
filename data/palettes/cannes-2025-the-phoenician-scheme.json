@@ -1,0 +1,164 @@
+{
+ "filmId": "cannes-2025-the-phoenician-scheme",
+ "computedAt": "2026-12-10T21:14:13+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#a6a78b",
+   "share": 0.194,
+   "chroma": 15.8
+  },
+  {
+   "hex": "#542f1d",
+   "share": 0.101,
+   "chroma": 23.7
+  },
+  {
+   "hex": "#866c4a",
+   "share": 0.086,
+   "chroma": 23.7
+  },
+  {
+   "hex": "#cbae78",
+   "share": 0.061,
+   "chroma": 31.6
+  },
+  {
+   "hex": "#425648",
+   "share": 0.154,
+   "chroma": 11.8
+  }
+ ],
+ "avgBrightness": 43.7,
+ "avgSaturation": 15.8,
+ "perStill": [
+  {
+   "file": "/bajke0ThKJ2V2iHE9DDYOJGdS7a.jpg",
+   "hex": "#babfa3",
+   "brightness": 67.6,
+   "saturation": 15.0
+  },
+  {
+   "file": "/qocKcY8QVgWiG4HKD7CP5yApXDr.jpg",
+   "hex": "#bec3a6",
+   "brightness": 67.4,
+   "saturation": 14.8
+  },
+  {
+   "file": "/w3RDV3pSpxN0C2DZ4Xpw4o5LWpI.jpg",
+   "hex": "#2a463e",
+   "brightness": 30.6,
+   "saturation": 13.6
+  },
+  {
+   "file": "/rv8GUBnQnHHt4M5iQUyD0lO1pPw.jpg",
+   "hex": "#55685a",
+   "brightness": 35.4,
+   "saturation": 10.7
+  },
+  {
+   "file": "/gba75uSxNCOdgTyc4jJqQCUncsk.jpg",
+   "hex": "#573b1e",
+   "brightness": 30.2,
+   "saturation": 14.2
+  },
+  {
+   "file": "/58DPzAAoE4zVrj9ubfRziVcJ1ut.jpg",
+   "hex": "#203933",
+   "brightness": 26.9,
+   "saturation": 12.6
+  },
+  {
+   "file": "/tpBWLT2zJ5IabzeQbveVwxpVkYj.jpg",
+   "hex": "#203733",
+   "brightness": 29.1,
+   "saturation": 13.0
+  },
+  {
+   "file": "/mumZlhM54Ub7fmgDH1Loord9xcP.jpg",
+   "hex": "#78987c",
+   "brightness": 50.4,
+   "saturation": 21.2
+  },
+  {
+   "file": "/1hfJ8mR9nlrlK0hEaG1QMGO6NCu.jpg",
+   "hex": "#b4ae8e",
+   "brightness": 62.5,
+   "saturation": 15.7
+  },
+  {
+   "file": "/dmLheo9XTZi3m0YE3jPleEebl4j.jpg",
+   "hex": "#2e4d47",
+   "brightness": 31.8,
+   "saturation": 14.5
+  },
+  {
+   "file": "/s4pWQL6fAfgaFI1VGsnnsqsd6e8.jpg",
+   "hex": "#beaf7a",
+   "brightness": 43.8,
+   "saturation": 22.4
+  },
+  {
+   "file": "/eJI3HNNY9hlvNkX3AYMXsRdNJ98.jpg",
+   "hex": "#a59862",
+   "brightness": 9.8,
+   "saturation": 6.4
+  },
+  {
+   "file": "/eraKjDyRaq67K8MRQBDB80bUmZ9.jpg",
+   "hex": "#afb499",
+   "brightness": 65.5,
+   "saturation": 14.8
+  },
+  {
+   "file": "/m3dig7udOxUDJCr2kP5aPYbKEGV.jpg",
+   "hex": "#a29b80",
+   "brightness": 61.0,
+   "saturation": 14.7
+  },
+  {
+   "file": "/sZX6rEU61npRMOZsdwT6uauzXkm.jpg",
+   "hex": "#9c8c5c",
+   "brightness": 44.5,
+   "saturation": 22.6
+  },
+  {
+   "file": "/lifyPHxhu2g7Ay7QwcwTjYm59bI.jpg",
+   "hex": "#c49064",
+   "brightness": 38.1,
+   "saturation": 23.0
+  },
+  {
+   "file": "/y04uJzLEVW8q0PcKSZmktRmsuj1.jpg",
+   "hex": "#3f5a35",
+   "brightness": 34.8,
+   "saturation": 14.5
+  },
+  {
+   "file": "/2oDzPX7ikCYYNmJ80nK64L88g8f.jpg",
+   "hex": "#82825b",
+   "brightness": 34.1,
+   "saturation": 13.5
+  },
+  {
+   "file": "/5XQUAvq6KFItji9vo50VNTzTsix.jpg",
+   "hex": "#d9c48a",
+   "brightness": 78.5,
+   "saturation": 22.7
+  },
+  {
+   "file": "/fAORqfXTi5fcm4OzAVv8TKUqslF.jpg",
+   "hex": "#532e21",
+   "brightness": 32.2,
+   "saturation": 15.5
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1137350
+}

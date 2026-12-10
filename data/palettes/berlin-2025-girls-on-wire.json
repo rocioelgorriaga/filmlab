@@ -1,0 +1,164 @@
+{
+ "filmId": "berlin-2025-girls-on-wire",
+ "computedAt": "2026-12-10T21:21:27+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#824a10",
+   "share": 0.145,
+   "chroma": 45.5
+  },
+  {
+   "hex": "#473515",
+   "share": 0.211,
+   "chroma": 22.6
+  },
+  {
+   "hex": "#a48b58",
+   "share": 0.141,
+   "chroma": 30.9
+  },
+  {
+   "hex": "#501c1d",
+   "share": 0.088,
+   "chroma": 27.0
+  },
+  {
+   "hex": "#c8d4cd",
+   "share": 0.117,
+   "chroma": 6.0
+  }
+ ],
+ "avgBrightness": 28.2,
+ "avgSaturation": 18.5,
+ "perStill": [
+  {
+   "file": "/pfUTJH47XrW9ssRF2gRMFqtfoZM.jpg",
+   "hex": "#6c2c2d",
+   "brightness": 35.9,
+   "saturation": 21.2
+  },
+  {
+   "file": "/us6iItgmQEyA1Qj8xqtZrZQJ8rb.jpg",
+   "hex": "#533105",
+   "brightness": 16.2,
+   "saturation": 20.4
+  },
+  {
+   "file": "/rzPdATCfrJo90E3rWrzqQ13MP43.jpg",
+   "hex": "#484c4b",
+   "brightness": 35.8,
+   "saturation": 2.8
+  },
+  {
+   "file": "/vL2VgxcmiQuYRkOnYc20Z34gbQs.jpg",
+   "hex": "#495e7b",
+   "brightness": 23.0,
+   "saturation": 11.3
+  },
+  {
+   "file": "/nqWZcexLOhwHXkSwraxKDwwjCm4.jpg",
+   "hex": "#c4e2e4",
+   "brightness": 61.2,
+   "saturation": 13.5
+  },
+  {
+   "file": "/iEYskOo5jPlcuv5y8mOKAsnuZx.jpg",
+   "hex": "#74590f",
+   "brightness": 20.5,
+   "saturation": 25.0
+  },
+  {
+   "file": "/bS7fhY3rl4wqlBiLwuvmatP54nm.jpg",
+   "hex": "#545c3d",
+   "brightness": 19.1,
+   "saturation": 14.5
+  },
+  {
+   "file": "/rU779pDdXHs2VEeQSkz9WluLAzC.jpg",
+   "hex": "#b8d1cf",
+   "brightness": 38.7,
+   "saturation": 11.1
+  },
+  {
+   "file": "/iIKmRAgU2M9RRgOM5ZiKCTVGLpc.jpg",
+   "hex": "#9c8658",
+   "brightness": 34.6,
+   "saturation": 22.5
+  },
+  {
+   "file": "/1diiwmVr93i0Sy9I5XNRICjRTla.jpg",
+   "hex": "#792636",
+   "brightness": 41.6,
+   "saturation": 18.2
+  },
+  {
+   "file": "/4DdzP6U5CNYyIuyn5O5fKZIZO75.jpg",
+   "hex": "#581424",
+   "brightness": 21.2,
+   "saturation": 11.7
+  },
+  {
+   "file": "/qmrCFCrLzYP4xGzNH7g3dLM2gT7.jpg",
+   "hex": "#453e26",
+   "brightness": 30.2,
+   "saturation": 19.2
+  },
+  {
+   "file": "/nHT9ilWJTCORcDv8Q6830k1iEyv.jpg",
+   "hex": "#7d480a",
+   "brightness": 22.2,
+   "saturation": 29.5
+  },
+  {
+   "file": "/vsFLbS4rcf7PyUJDb7kw89SsNBS.jpg",
+   "hex": "#9b5211",
+   "brightness": 9.9,
+   "saturation": 14.4
+  },
+  {
+   "file": "/qx0hGg55cmMwgF7M7nUjvdjStS7.jpg",
+   "hex": "#100402",
+   "brightness": 5.4,
+   "saturation": 10.5
+  },
+  {
+   "file": "/79SPSUxxr9cr3Vy8ocLXdQk3Ggb.jpg",
+   "hex": "#d6aa5c",
+   "brightness": 27.6,
+   "saturation": 26.0
+  },
+  {
+   "file": "/5vnFmWoICTgKchOLOKzTfSpN01x.jpg",
+   "hex": "#813b07",
+   "brightness": 27.6,
+   "saturation": 38.8
+  },
+  {
+   "file": "/3JALMQOGXErH8r1w2CQT5Pt5xNE.jpg",
+   "hex": "#84562b",
+   "brightness": 19.6,
+   "saturation": 15.6
+  },
+  {
+   "file": "/igQhmBxJq8RaV5DwffjJQOUXxE.jpg",
+   "hex": "#074060",
+   "brightness": 20.9,
+   "saturation": 17.5
+  },
+  {
+   "file": "/slMtbv4YLMV14UIuHRgWzpmwhRa.jpg",
+   "hex": "#927835",
+   "brightness": 53.4,
+   "saturation": 25.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1275332
+}

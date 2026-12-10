@@ -1,0 +1,164 @@
+{
+ "filmId": "cannes-2025-nouvelle-vague",
+ "computedAt": "2026-12-10T21:15:42+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#bcbbbb",
+   "share": 0.253,
+   "chroma": 0.1
+  },
+  {
+   "hex": "#949494",
+   "share": 0.147,
+   "chroma": 0.2
+  },
+  {
+   "hex": "#777776",
+   "share": 0.137,
+   "chroma": 0.3
+  },
+  {
+   "hex": "#292929",
+   "share": 0.138,
+   "chroma": 0.1
+  },
+  {
+   "hex": "#40403f",
+   "share": 0.131,
+   "chroma": 0.2
+  }
+ ],
+ "avgBrightness": 40.9,
+ "avgSaturation": 0.2,
+ "perStill": [
+  {
+   "file": "/c15Fg4jvclF5VjxCi1mtjUg4a6H.jpg",
+   "hex": "#70716f",
+   "brightness": 48.6,
+   "saturation": 1.3
+  },
+  {
+   "file": "/qj5Syh6TdxDPpKTlXtKXe02dLvu.jpg",
+   "hex": "#2d2c2c",
+   "brightness": 10.8,
+   "saturation": 0.2
+  },
+  {
+   "file": "/nRq6HyQzvXMQGt7whXNHUzXntOr.jpg",
+   "hex": "#c0c0c0",
+   "brightness": 48.2,
+   "saturation": 0.0
+  },
+  {
+   "file": "/sQin2qhlgODMjqQK6FyFxoJDrl3.jpg",
+   "hex": "#bdbdbd",
+   "brightness": 51.5,
+   "saturation": 0.0
+  },
+  {
+   "file": "/rUZEHKmX15msdLidUmYrMlC5z0J.jpg",
+   "hex": "#313131",
+   "brightness": 36.7,
+   "saturation": 0.0
+  },
+  {
+   "file": "/ixg5pfN9nh7TJNsL5DKqr0bjp27.jpg",
+   "hex": "#e1e1e1",
+   "brightness": 53.4,
+   "saturation": 0.0
+  },
+  {
+   "file": "/rJrnhAyarVEWw0f1sw0JSJLxSSW.jpg",
+   "hex": "#323232",
+   "brightness": 45.1,
+   "saturation": 0.0
+  },
+  {
+   "file": "/xr0qXEW4jPHqrQRz65p2c3YOYgR.jpg",
+   "hex": "#2c2c2c",
+   "brightness": 14.4,
+   "saturation": 0.0
+  },
+  {
+   "file": "/bbjMEaTSKzW0irYX7avn0ETzUN9.jpg",
+   "hex": "#2d2d2d",
+   "brightness": 29.1,
+   "saturation": 0.0
+  },
+  {
+   "file": "/p11XZhspu1xY6JhdlrVfJ6W7Lb4.jpg",
+   "hex": "#2e2e2e",
+   "brightness": 33.2,
+   "saturation": 0.0
+  },
+  {
+   "file": "/e5B7WzFfUD9DnZV71DeZtNXh4RI.jpg",
+   "hex": "#b3b3b3",
+   "brightness": 51.5,
+   "saturation": 0.0
+  },
+  {
+   "file": "/1EtRbPrRQwixzq0ymWXLW3vKwSf.jpg",
+   "hex": "#999999",
+   "brightness": 58.7,
+   "saturation": 0.0
+  },
+  {
+   "file": "/gKVZ6PAzDoSpGf9l50mV92iwIVw.jpg",
+   "hex": "#989898",
+   "brightness": 33.1,
+   "saturation": 0.0
+  },
+  {
+   "file": "/Oktac7ueanOjaYHcj2s8JLEfwX.jpg",
+   "hex": "#cecece",
+   "brightness": 51.1,
+   "saturation": 0.0
+  },
+  {
+   "file": "/5tqdfgYC8XqDoQyjZ8BT65b33uq.jpg",
+   "hex": "#303030",
+   "brightness": 18.2,
+   "saturation": 0.0
+  },
+  {
+   "file": "/cSw1rCbf907zjPrr4JUAyRkTyXB.jpg",
+   "hex": "#b1b1b1",
+   "brightness": 48.8,
+   "saturation": 0.0
+  },
+  {
+   "file": "/1WoYdznJWf6Ws5C32spEXtVOHKH.jpg",
+   "hex": "#bcbcbc",
+   "brightness": 51.7,
+   "saturation": 0.0
+  },
+  {
+   "file": "/wkyPXL8bv8pToHjNwvnEl6vPRq8.jpg",
+   "hex": "#c3c2c1",
+   "brightness": 44.4,
+   "saturation": 0.6
+  },
+  {
+   "file": "/kzTcMxI3NjWp3KfWU9JWUuVWoYd.jpg",
+   "hex": "#bababa",
+   "brightness": 43.0,
+   "saturation": 0.0
+  },
+  {
+   "file": "/aOe5OF0qMf6rweZ5hrzNuP2i8ur.jpg",
+   "hex": "#817e7d",
+   "brightness": 46.7,
+   "saturation": 1.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1254808
+}

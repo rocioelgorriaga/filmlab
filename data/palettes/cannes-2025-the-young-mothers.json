@@ -1,0 +1,122 @@
+{
+ "filmId": "cannes-2025-the-young-mothers",
+ "computedAt": "2026-12-10T21:14:42+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 13,
+ "palette": [
+  {
+   "hex": "#47382a",
+   "share": 0.204,
+   "chroma": 12.3
+  },
+  {
+   "hex": "#796a5d",
+   "share": 0.207,
+   "chroma": 10.5
+  },
+  {
+   "hex": "#aca08e",
+   "share": 0.188,
+   "chroma": 11.3
+  },
+  {
+   "hex": "#596734",
+   "share": 0.068,
+   "chroma": 30.0
+  },
+  {
+   "hex": "#50667a",
+   "share": 0.083,
+   "chroma": 14.0
+  }
+ ],
+ "avgBrightness": 41.4,
+ "avgSaturation": 13.3,
+ "perStill": [
+  {
+   "file": "/lkaDi4yVKncVlKHXRLkssZ2vCcc.jpg",
+   "hex": "#882c3e",
+   "brightness": 41.7,
+   "saturation": 12.5
+  },
+  {
+   "file": "/2LbCeTNBS8zftUeoT144SSscz54.jpg",
+   "hex": "#423965",
+   "brightness": 31.9,
+   "saturation": 13.4
+  },
+  {
+   "file": "/pXtdugOFJPwSeigkHrHJpyI7abM.jpg",
+   "hex": "#6f5f4e",
+   "brightness": 23.7,
+   "saturation": 8.0
+  },
+  {
+   "file": "/i5Dg18NBkto1ivzMpB6o0DGtoWZ.jpg",
+   "hex": "#8e1127",
+   "brightness": 33.2,
+   "saturation": 18.3
+  },
+  {
+   "file": "/7Pmupa0zZdWChtJvVSzf0CAR52L.jpg",
+   "hex": "#8c7a65",
+   "brightness": 57.5,
+   "saturation": 11.3
+  },
+  {
+   "file": "/61pLQUdMGYgRKjseqDVQIivgBpr.jpg",
+   "hex": "#7c2129",
+   "brightness": 50.1,
+   "saturation": 12.9
+  },
+  {
+   "file": "/nSjgxsOeuTBJJnCoMcHpXxPchN4.jpg",
+   "hex": "#3f3126",
+   "brightness": 47.6,
+   "saturation": 9.0
+  },
+  {
+   "file": "/pwaVpJY9JLHERFpAcr8wYTlgV6.jpg",
+   "hex": "#bfa67a",
+   "brightness": 62.5,
+   "saturation": 16.1
+  },
+  {
+   "file": "/hrXbdYmX2iLVSdan0uWTDz278yg.jpg",
+   "hex": "#620d24",
+   "brightness": 34.2,
+   "saturation": 9.9
+  },
+  {
+   "file": "/r7hNh0D3cAyj82tcDRQwa23fGZK.jpg",
+   "hex": "#8d847f",
+   "brightness": 42.4,
+   "saturation": 8.6
+  },
+  {
+   "file": "/pBxHE10Jg0azND91Nd45pKrSDtl.jpg",
+   "hex": "#952841",
+   "brightness": 41.8,
+   "saturation": 14.3
+  },
+  {
+   "file": "/7UsW6pKkCdCmceBmdQ0MvV6zKhL.jpg",
+   "hex": "#576735",
+   "brightness": 28.8,
+   "saturation": 14.9
+  },
+  {
+   "file": "/4omItUlgOg5gLV6IOwuNVTV5Kv5.jpg",
+   "hex": "#606131",
+   "brightness": 43.4,
+   "saturation": 24.3
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1242015
+}

@@ -1,0 +1,164 @@
+{
+ "filmId": "venice-2025-the-stranger",
+ "computedAt": "2026-12-10T21:18:45+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#fdfdfd",
+   "share": 0.214,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#333333",
+   "share": 0.188,
+   "chroma": 0.1
+  },
+  {
+   "hex": "#cccccc",
+   "share": 0.172,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#5a5a5b",
+   "share": 0.164,
+   "chroma": 0.1
+  },
+  {
+   "hex": "#848484",
+   "share": 0.145,
+   "chroma": 0.0
+  }
+ ],
+ "avgBrightness": 51.8,
+ "avgSaturation": 0.1,
+ "perStill": [
+  {
+   "file": "/isVOgjdMMWDpJCQEB2mwvg6KLSv.jpg",
+   "hex": "#fefefe",
+   "brightness": 73.0,
+   "saturation": 0.9
+  },
+  {
+   "file": "/sGBTulujyLiPSfzTovHnNxJkubp.jpg",
+   "hex": "#fefefe",
+   "brightness": 90.5,
+   "saturation": 0.1
+  },
+  {
+   "file": "/b1oJ5K2cVXMCC7p33YdhDYhhU0F.jpg",
+   "hex": "#d0d0d0",
+   "brightness": 47.4,
+   "saturation": 0.0
+  },
+  {
+   "file": "/i7Ne6Jon0BWYFmViw3SM0RxL56l.jpg",
+   "hex": "#555555",
+   "brightness": 42.9,
+   "saturation": 0.0
+  },
+  {
+   "file": "/lvjHZFyXoNZZGBjn43Z6sTis8xs.jpg",
+   "hex": "#d0d0d0",
+   "brightness": 59.8,
+   "saturation": 0.0
+  },
+  {
+   "file": "/3mykUaardjQ2jlH5NZaZ4zR54EI.jpg",
+   "hex": "#c7c7c7",
+   "brightness": 67.4,
+   "saturation": 0.0
+  },
+  {
+   "file": "/aTjFGxR7K32HPxrdvJOVeXX1UCe.jpg",
+   "hex": "#c0c0c0",
+   "brightness": 65.0,
+   "saturation": 0.1
+  },
+  {
+   "file": "/iNIcjsncXI1Trnk2aqVh5xT3Ts2.jpg",
+   "hex": "#ffffff",
+   "brightness": 84.3,
+   "saturation": 0.2
+  },
+  {
+   "file": "/4chxhR2ttAdv2dRHSBVPlIY0SUE.jpg",
+   "hex": "#ffffff",
+   "brightness": 78.2,
+   "saturation": 0.8
+  },
+  {
+   "file": "/pE2NggvEPafivDsHFqXFDt4qvts.jpg",
+   "hex": "#343434",
+   "brightness": 29.4,
+   "saturation": 0.0
+  },
+  {
+   "file": "/j0sygz6fe4uUruwiu59oYWy6C0u.jpg",
+   "hex": "#4d4d4d",
+   "brightness": 51.8,
+   "saturation": 0.0
+  },
+  {
+   "file": "/9Q0YS7n5INs8lVoH7tcjXOS3HXp.jpg",
+   "hex": "#c5c5c5",
+   "brightness": 67.0,
+   "saturation": 0.0
+  },
+  {
+   "file": "/4z1gqsEJxHY9tmGKe5crgzodKgS.jpg",
+   "hex": "#848484",
+   "brightness": 55.0,
+   "saturation": 0.0
+  },
+  {
+   "file": "/qAWCVge5onwzpB1ykfYgjUnz03P.jpg",
+   "hex": "#2b2b2b",
+   "brightness": 8.3,
+   "saturation": 0.0
+  },
+  {
+   "file": "/ea8EgzFKZ2s5SbAHg29iW6D0S9x.jpg",
+   "hex": "#b9b9b9",
+   "brightness": 48.8,
+   "saturation": 0.0
+  },
+  {
+   "file": "/wOXBfxNERMvw8AMQquEvnxIjWyQ.jpg",
+   "hex": "#343434",
+   "brightness": 31.3,
+   "saturation": 0.0
+  },
+  {
+   "file": "/Av2EzrPRiN2r1E6YKWVGW5x6zym.jpg",
+   "hex": "#343434",
+   "brightness": 30.6,
+   "saturation": 0.0
+  },
+  {
+   "file": "/cVEeCJhuf86N0dYaYpHDpTmx0aV.jpg",
+   "hex": "#3b3b3b",
+   "brightness": 42.5,
+   "saturation": 0.0
+  },
+  {
+   "file": "/rO2BNSXqAFe3rBuJaHm9Z8Zip7n.jpg",
+   "hex": "#d2d2d2",
+   "brightness": 55.5,
+   "saturation": 0.0
+  },
+  {
+   "file": "/1Mkbd0LcI19mutAT349FrD8YqAy.jpg",
+   "hex": "#0f0f0f",
+   "brightness": 7.5,
+   "saturation": 0.0
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1429348
+}

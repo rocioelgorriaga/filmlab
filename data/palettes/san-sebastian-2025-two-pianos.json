@@ -1,0 +1,104 @@
+{
+ "filmId": "san-sebastian-2025-two-pianos",
+ "computedAt": "2026-12-10T21:22:09+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 10,
+ "palette": [
+  {
+   "hex": "#7d4825",
+   "share": 0.098,
+   "chroma": 35.7
+  },
+  {
+   "hex": "#b98154",
+   "share": 0.07,
+   "chroma": 36.5
+  },
+  {
+   "hex": "#532d1d",
+   "share": 0.117,
+   "chroma": 23.5
+  },
+  {
+   "hex": "#918f63",
+   "share": 0.11,
+   "chroma": 24.7
+  },
+  {
+   "hex": "#c0b8ac",
+   "share": 0.217,
+   "chroma": 6.9
+  }
+ ],
+ "avgBrightness": 30.4,
+ "avgSaturation": 13.2,
+ "perStill": [
+  {
+   "file": "/e0fvn0vSAz8nFV8Ty0vMuTJVql5.jpg",
+   "hex": "#814816",
+   "brightness": 31.4,
+   "saturation": 26.2
+  },
+  {
+   "file": "/9HTJFm0VXPIf8xNsc8LAcDoYVrx.jpg",
+   "hex": "#6e3f40",
+   "brightness": 37.5,
+   "saturation": 14.8
+  },
+  {
+   "file": "/l0LC7zZhdF22yyLlcaj2gAIdWzV.jpg",
+   "hex": "#57351e",
+   "brightness": 13.9,
+   "saturation": 9.8
+  },
+  {
+   "file": "/2xtDHLNKOEXx7AZy5wQwhpT5Ckv.jpg",
+   "hex": "#c3bdb2",
+   "brightness": 64.2,
+   "saturation": 10.8
+  },
+  {
+   "file": "/zCQrtfrXNKzKaIksDbajfneXxHU.jpg",
+   "hex": "#af7c59",
+   "brightness": 19.6,
+   "saturation": 11.0
+  },
+  {
+   "file": "/djpZsXL0httmxG6JjMkp83HpL1B.jpg",
+   "hex": "#7f7a4b",
+   "brightness": 47.9,
+   "saturation": 20.0
+  },
+  {
+   "file": "/nTfTtcahK4UjofOIrFqzFm2Kle3.jpg",
+   "hex": "#481d0f",
+   "brightness": 9.8,
+   "saturation": 7.0
+  },
+  {
+   "file": "/xWjoTXUYt5Z6dE1gD9Or1leBd6.jpg",
+   "hex": "#73695a",
+   "brightness": 28.1,
+   "saturation": 9.3
+  },
+  {
+   "file": "/16CFTZK52SNDYYkWzOuJE625GAJ.jpg",
+   "hex": "#90af80",
+   "brightness": 40.3,
+   "saturation": 12.4
+  },
+  {
+   "file": "/oATFHiNjI0gYZKVr53mexS9QVys.jpg",
+   "hex": "#976534",
+   "brightness": 11.1,
+   "saturation": 10.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1331349
+}

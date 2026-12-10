@@ -1,0 +1,164 @@
+{
+ "filmId": "venice-2025-the-wizard-of-the-kremlin",
+ "computedAt": "2026-12-10T21:17:23+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#8f5233",
+   "share": 0.143,
+   "chroma": 36.1
+  },
+  {
+   "hex": "#452e1f",
+   "share": 0.236,
+   "chroma": 16.2
+  },
+  {
+   "hex": "#90785e",
+   "share": 0.15,
+   "chroma": 18.6
+  },
+  {
+   "hex": "#31556a",
+   "share": 0.098,
+   "chroma": 16.0
+  },
+  {
+   "hex": "#1b2e3c",
+   "share": 0.127,
+   "chroma": 10.9
+  }
+ ],
+ "avgBrightness": 28.8,
+ "avgSaturation": 13.1,
+ "perStill": [
+  {
+   "file": "/dbFiLEQcaAIeMYwXQ4vVn9c2EkX.jpg",
+   "hex": "#092d40",
+   "brightness": 34.1,
+   "saturation": 15.1
+  },
+  {
+   "file": "/mRLzlYlWT40sD4rIZVEpGhLIWko.jpg",
+   "hex": "#422010",
+   "brightness": 11.3,
+   "saturation": 10.4
+  },
+  {
+   "file": "/fo5zGXqjeEUby0TmX2sQgYqkNN4.jpg",
+   "hex": "#85775d",
+   "brightness": 42.3,
+   "saturation": 14.8
+  },
+  {
+   "file": "/muQBvHrG25EYQjgLVA6YQkcrnZH.jpg",
+   "hex": "#f6f2ea",
+   "brightness": 41.7,
+   "saturation": 5.3
+  },
+  {
+   "file": "/hU4UzCwzTkwD2FL7GJmcALEScBB.jpg",
+   "hex": "#2f616d",
+   "brightness": 27.0,
+   "saturation": 9.7
+  },
+  {
+   "file": "/8oeZFWC69tKn5QxHKFHWgyP9ipo.jpg",
+   "hex": "#7c5b3d",
+   "brightness": 28.7,
+   "saturation": 18.2
+  },
+  {
+   "file": "/gIAY3oBZqhXCsyovRsEsWLJOEod.jpg",
+   "hex": "#5c4123",
+   "brightness": 23.3,
+   "saturation": 11.5
+  },
+  {
+   "file": "/x3XuzZuFwZN3vY97vVFNhU3Dm59.jpg",
+   "hex": "#763f25",
+   "brightness": 27.9,
+   "saturation": 22.0
+  },
+  {
+   "file": "/hxTkBbxdFU6sgdAKAom70afBm3b.jpg",
+   "hex": "#38291c",
+   "brightness": 16.8,
+   "saturation": 10.7
+  },
+  {
+   "file": "/vTXvVOQshlv4tVtEMKCAPi2aImT.jpg",
+   "hex": "#74523f",
+   "brightness": 30.3,
+   "saturation": 11.7
+  },
+  {
+   "file": "/rUVtCqKEz3tWKIS6BbDZFkx8J8A.jpg",
+   "hex": "#725435",
+   "brightness": 20.3,
+   "saturation": 12.5
+  },
+  {
+   "file": "/5Av82rTZ7wmwVGoFlCDvcr6lkhw.jpg",
+   "hex": "#202e55",
+   "brightness": 19.8,
+   "saturation": 17.3
+  },
+  {
+   "file": "/aeaY4WyDZ0g8usX4w4ZiNZ1HGSW.jpg",
+   "hex": "#aab3a5",
+   "brightness": 67.3,
+   "saturation": 7.1
+  },
+  {
+   "file": "/jzBQoZ4KUiI1QPs6Hp6oePJpyuH.jpg",
+   "hex": "#98552c",
+   "brightness": 20.5,
+   "saturation": 16.2
+  },
+  {
+   "file": "/yscHnGqacUqnyz8RkkWpoAPGxcR.jpg",
+   "hex": "#d08c31",
+   "brightness": 8.9,
+   "saturation": 8.7
+  },
+  {
+   "file": "/2pIaSbyfxt7T3YmgVZsoExA7ggq.jpg",
+   "hex": "#9a5c45",
+   "brightness": 35.1,
+   "saturation": 29.3
+  },
+  {
+   "file": "/bDBVzSp24aesVWJBBmWxDcoOSRw.jpg",
+   "hex": "#3b5874",
+   "brightness": 44.6,
+   "saturation": 10.8
+  },
+  {
+   "file": "/6PdIdqUMvQClbOt0QIVc3gak7CN.jpg",
+   "hex": "#f7f3ec",
+   "brightness": 30.3,
+   "saturation": 4.6
+  },
+  {
+   "file": "/5tCFXydwQ3ubHeJKgvd93fJ1doS.jpg",
+   "hex": "#0a3044",
+   "brightness": 33.8,
+   "saturation": 15.1
+  },
+  {
+   "file": "/cOerusj78OSKIF2Hv4v3qKDjxdZ.jpg",
+   "hex": "#3e1e0f",
+   "brightness": 12.9,
+   "saturation": 11.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1291659
+}

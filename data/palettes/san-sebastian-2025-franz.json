@@ -1,0 +1,164 @@
+{
+ "filmId": "san-sebastian-2025-franz",
+ "computedAt": "2026-12-10T21:22:32+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#7d6952",
+   "share": 0.118,
+   "chroma": 16.8
+  },
+  {
+   "hex": "#412e22",
+   "share": 0.142,
+   "chroma": 13.1
+  },
+  {
+   "hex": "#2b332c",
+   "share": 0.18,
+   "chroma": 6.1
+  },
+  {
+   "hex": "#b1a695",
+   "share": 0.119,
+   "chroma": 10.0
+  },
+  {
+   "hex": "#273549",
+   "share": 0.074,
+   "chroma": 13.8
+  }
+ ],
+ "avgBrightness": 28.8,
+ "avgSaturation": 8.0,
+ "perStill": [
+  {
+   "file": "/nXqRGRhFxa3v5rJsJUApYdKdiKu.jpg",
+   "hex": "#2d3f33",
+   "brightness": 30.3,
+   "saturation": 11.8
+  },
+  {
+   "file": "/22T1KF2JINg9TktFaCswXDvYaS1.jpg",
+   "hex": "#675530",
+   "brightness": 35.2,
+   "saturation": 12.1
+  },
+  {
+   "file": "/qd12a1yiYJmV0NMivOyjdNM8EyD.jpg",
+   "hex": "#242c32",
+   "brightness": 37.1,
+   "saturation": 4.4
+  },
+  {
+   "file": "/3IAZipdv2EESahqaGA2iEOKNFDt.jpg",
+   "hex": "#555150",
+   "brightness": 33.4,
+   "saturation": 4.3
+  },
+  {
+   "file": "/7cngyZFSJmIB6bjKP16SAfuJJz3.jpg",
+   "hex": "#dee8e9",
+   "brightness": 38.8,
+   "saturation": 4.4
+  },
+  {
+   "file": "/tkjvUJuKGgmJteqPC6QC8bbeuEz.jpg",
+   "hex": "#7b755d",
+   "brightness": 42.8,
+   "saturation": 7.8
+  },
+  {
+   "file": "/qIOOeINtwHMBAd4dTGtFfZthgNV.jpg",
+   "hex": "#0f3328",
+   "brightness": 12.1,
+   "saturation": 6.9
+  },
+  {
+   "file": "/yxd9or5TG6eFsjMNCvCEEdbTF3z.jpg",
+   "hex": "#9ea19e",
+   "brightness": 35.0,
+   "saturation": 4.2
+  },
+  {
+   "file": "/7BVfH8q2syS1SwLDerwi8teSVzy.jpg",
+   "hex": "#342824",
+   "brightness": 38.0,
+   "saturation": 6.9
+  },
+  {
+   "file": "/kacMvHM4ofyiBUc7pqUolw5bui4.jpg",
+   "hex": "#3f2711",
+   "brightness": 9.4,
+   "saturation": 8.4
+  },
+  {
+   "file": "/pD4rHMU0ZKeY3uFYCyTzYoStnNY.jpg",
+   "hex": "#bfb098",
+   "brightness": 41.0,
+   "saturation": 11.1
+  },
+  {
+   "file": "/ntvfInIg7R0YQfWP4XUwF3QJwmE.jpg",
+   "hex": "#322f28",
+   "brightness": 29.6,
+   "saturation": 7.0
+  },
+  {
+   "file": "/70VqdtYcnJRro6xqfGTVkJLTVI4.jpg",
+   "hex": "#929da1",
+   "brightness": 35.5,
+   "saturation": 4.0
+  },
+  {
+   "file": "/ve4Q1FlAyJLtB0A3GBahCU55Pnn.jpg",
+   "hex": "#332d27",
+   "brightness": 16.4,
+   "saturation": 2.7
+  },
+  {
+   "file": "/j8TAbYMoplG5UgObgKooizyA1Zu.jpg",
+   "hex": "#4f2312",
+   "brightness": 12.9,
+   "saturation": 10.1
+  },
+  {
+   "file": "/m6CvQuSubjTvLJRI1Bl7ovJUWXQ.jpg",
+   "hex": "#818793",
+   "brightness": 28.6,
+   "saturation": 9.5
+  },
+  {
+   "file": "/xKeUDrFk9wZBxdnFXhTh8ip8DGl.jpg",
+   "hex": "#2a3025",
+   "brightness": 21.6,
+   "saturation": 7.6
+  },
+  {
+   "file": "/bRQ5lt8FQEoNrllcgk0CX1GmXUP.jpg",
+   "hex": "#1e2a41",
+   "brightness": 31.4,
+   "saturation": 16.6
+  },
+  {
+   "file": "/jmLUqhLxt4YWYlAchrXVI6EkY6B.jpg",
+   "hex": "#5d5136",
+   "brightness": 35.0,
+   "saturation": 12.0
+  },
+  {
+   "file": "/x4wbQ76wkexsRwTCaPnKWnHnrqP.jpg",
+   "hex": "#332411",
+   "brightness": 11.9,
+   "saturation": 8.0
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1157322
+}

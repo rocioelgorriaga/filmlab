@@ -1,0 +1,88 @@
+{
+ "filmId": "venice-2025-elisa",
+ "computedAt": "2026-12-10T21:17:59+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#7c553c",
+   "share": 0.117,
+   "chroma": 25.1
+  },
+  {
+   "hex": "#cb9a67",
+   "share": 0.068,
+   "chroma": 36.1
+  },
+  {
+   "hex": "#4d3122",
+   "share": 0.14,
+   "chroma": 18.6
+  },
+  {
+   "hex": "#32251a",
+   "share": 0.175,
+   "chroma": 10.4
+  },
+  {
+   "hex": "#e6e5da",
+   "share": 0.15,
+   "chroma": 5.9
+  }
+ ],
+ "avgBrightness": 23.3,
+ "avgSaturation": 8.7,
+ "perStill": [
+  {
+   "file": "/s477jLei4X5iERXXtiH6pQDmDif.jpg",
+   "hex": "#372718",
+   "brightness": 24.5,
+   "saturation": 13.1
+  },
+  {
+   "file": "/aSeAMPL17dhsErweejGJaRH6Vuu.jpg",
+   "hex": "#603c2d",
+   "brightness": 25.7,
+   "saturation": 8.0
+  },
+  {
+   "file": "/6NNNIJMDXVy5uzzt5VhbSFS27Bw.jpg",
+   "hex": "#8f5d38",
+   "brightness": 25.5,
+   "saturation": 17.4
+  },
+  {
+   "file": "/bKqI8Lx4B6PDjITtHGkI08nw3jT.jpg",
+   "hex": "#483020",
+   "brightness": 22.0,
+   "saturation": 5.8
+  },
+  {
+   "file": "/vzMVb66PTv7M8jBO9GJUl8qfIv4.jpg",
+   "hex": "#405057",
+   "brightness": 40.0,
+   "saturation": 6.5
+  },
+  {
+   "file": "/aCkt33jAEIQ1lU02yd6VbvimAHi.jpg",
+   "hex": "#322518",
+   "brightness": 16.7,
+   "saturation": 7.9
+  },
+  {
+   "file": "/ivRsJP9QIij6MnpycmTSnKvHdbl.jpg",
+   "hex": "#517264",
+   "brightness": 8.8,
+   "saturation": 2.4
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1438959
+}

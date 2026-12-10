@@ -1,0 +1,70 @@
+{
+ "filmId": "san-sebastian-2025-maspalomas",
+ "computedAt": "2026-12-10T21:22:34+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#7f4022",
+   "share": 0.149,
+   "chroma": 38.4
+  },
+  {
+   "hex": "#cc7832",
+   "share": 0.082,
+   "chroma": 57.2
+  },
+  {
+   "hex": "#bca966",
+   "share": 0.136,
+   "chroma": 37.0
+  },
+  {
+   "hex": "#173b71",
+   "share": 0.102,
+   "chroma": 35.4
+  },
+  {
+   "hex": "#4e2816",
+   "share": 0.147,
+   "chroma": 24.7
+  }
+ ],
+ "avgBrightness": 38.8,
+ "avgSaturation": 27.8,
+ "perStill": [
+  {
+   "file": "/odkJMgcYVeXxsw9N9XypMtcQnDp.jpg",
+   "hex": "#62361f",
+   "brightness": 45.1,
+   "saturation": 22.5
+  },
+  {
+   "file": "/s3LdCSq5g7MwNKndVaAcmq6tVQr.jpg",
+   "hex": "#12306c",
+   "brightness": 18.0,
+   "saturation": 26.7
+  },
+  {
+   "file": "/sEnwVITx3kufohbDqTqnpsQbola.jpg",
+   "hex": "#b65c25",
+   "brightness": 49.9,
+   "saturation": 37.6
+  },
+  {
+   "file": "/f9OKYB9vQvJX6W9VKavhvFUn2rz.jpg",
+   "hex": "#afa666",
+   "brightness": 42.3,
+   "saturation": 24.2
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1400214
+}

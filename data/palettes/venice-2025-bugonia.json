@@ -1,0 +1,164 @@
+{
+ "filmId": "venice-2025-bugonia",
+ "computedAt": "2026-12-10T21:18:28+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#916e36",
+   "share": 0.121,
+   "chroma": 36.3
+  },
+  {
+   "hex": "#732217",
+   "share": 0.083,
+   "chroma": 43.3
+  },
+  {
+   "hex": "#3a3521",
+   "share": 0.242,
+   "chroma": 13.3
+  },
+  {
+   "hex": "#e6e0d3",
+   "share": 0.183,
+   "chroma": 7.5
+  },
+  {
+   "hex": "#767b6c",
+   "share": 0.123,
+   "chroma": 9.0
+  }
+ ],
+ "avgBrightness": 39.6,
+ "avgSaturation": 14.9,
+ "perStill": [
+  {
+   "file": "/jihTSrMksmU5ujqRZnc6SBFSyfq.jpg",
+   "hex": "#a86127",
+   "brightness": 21.9,
+   "saturation": 16.7
+  },
+  {
+   "file": "/ulEVubPGxPXik31qcmBTt4oupgM.jpg",
+   "hex": "#781f1c",
+   "brightness": 59.3,
+   "saturation": 31.3
+  },
+  {
+   "file": "/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
+   "hex": "#731818",
+   "brightness": 55.5,
+   "saturation": 30.6
+  },
+  {
+   "file": "/k1pjgp4LFLZTT2lUWS1fLlm0aL8.jpg",
+   "hex": "#99a38b",
+   "brightness": 53.3,
+   "saturation": 10.5
+  },
+  {
+   "file": "/yq4qnZrCwghyUMrdRfnDtHtafZy.jpg",
+   "hex": "#6c6227",
+   "brightness": 12.1,
+   "saturation": 9.6
+  },
+  {
+   "file": "/fRRSgQObvUduBZtc2ta8nH7iEVI.jpg",
+   "hex": "#969a53",
+   "brightness": 21.9,
+   "saturation": 9.4
+  },
+  {
+   "file": "/cj2fug7Ayk0eaYOpW0npBaHXMCc.jpg",
+   "hex": "#c5c9c8",
+   "brightness": 58.9,
+   "saturation": 6.1
+  },
+  {
+   "file": "/16EHmLgyVwTCnX05SoI240qr3iR.jpg",
+   "hex": "#869d60",
+   "brightness": 61.1,
+   "saturation": 14.1
+  },
+  {
+   "file": "/rxB4T6M1nFH2es5SX8Ytm9Q2f3d.jpg",
+   "hex": "#ebf3ed",
+   "brightness": 35.5,
+   "saturation": 5.7
+  },
+  {
+   "file": "/sukDxjiGCNkldfGpXePqJxNU8V8.jpg",
+   "hex": "#6e5d1b",
+   "brightness": 36.3,
+   "saturation": 23.7
+  },
+  {
+   "file": "/4bf8B3lFQv9EyYt8eCfxsLlX1LC.jpg",
+   "hex": "#8ebacc",
+   "brightness": 42.9,
+   "saturation": 18.0
+  },
+  {
+   "file": "/plna0LjGMlfQkVwWTKXajHv1VxV.jpg",
+   "hex": "#cbbeb6",
+   "brightness": 37.6,
+   "saturation": 10.2
+  },
+  {
+   "file": "/8NvAMVVgjesESIHoJYh6tBorwgI.jpg",
+   "hex": "#2f2b11",
+   "brightness": 15.4,
+   "saturation": 12.1
+  },
+  {
+   "file": "/iW6ackYLGkOJ72BtSLYRrg6f0HW.jpg",
+   "hex": "#3b2b18",
+   "brightness": 23.3,
+   "saturation": 15.7
+  },
+  {
+   "file": "/pmjYkHPq2esPM61N10voixSKPE6.jpg",
+   "hex": "#8b8c8a",
+   "brightness": 46.5,
+   "saturation": 1.6
+  },
+  {
+   "file": "/kZVSqHp5Pq7o8IgfZdVBtIwDAz9.jpg",
+   "hex": "#89693e",
+   "brightness": 45.8,
+   "saturation": 17.6
+  },
+  {
+   "file": "/fth0uzekV4Fyr5zqLTCR2rcCuS.jpg",
+   "hex": "#accacc",
+   "brightness": 54.2,
+   "saturation": 11.9
+  },
+  {
+   "file": "/aKA2yY7EmDrGNGSJvnT7kK8HEIj.jpg",
+   "hex": "#e8d9c1",
+   "brightness": 43.3,
+   "saturation": 8.3
+  },
+  {
+   "file": "/uv2QglfswUynxr1I0tAxELIcwt5.jpg",
+   "hex": "#798e15",
+   "brightness": 54.7,
+   "saturation": 30.5
+  },
+  {
+   "file": "/cOhg4KhmIfSQsoAsEfR78EuLWr6.jpg",
+   "hex": "#e3b333",
+   "brightness": 11.8,
+   "saturation": 14.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 701387
+}

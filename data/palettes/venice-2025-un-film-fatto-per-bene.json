@@ -1,0 +1,52 @@
+{
+ "filmId": "venice-2025-un-film-fatto-per-bene",
+ "computedAt": "2026-12-10T21:18:31+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#67594f",
+   "share": 0.47,
+   "chroma": 8.9
+  },
+  {
+   "hex": "#9b8a81",
+   "share": 0.144,
+   "chroma": 8.7
+  },
+  {
+   "hex": "#bca99f",
+   "share": 0.082,
+   "chroma": 9.1
+  },
+  {
+   "hex": "#e6e5e5",
+   "share": 0.141,
+   "chroma": 0.4
+  },
+  {
+   "hex": "#d4cac5",
+   "share": 0.094,
+   "chroma": 4.7
+  }
+ ],
+ "avgBrightness": 53.7,
+ "avgSaturation": 7.3,
+ "perStill": [
+  {
+   "file": "/lYhpl0vilv0CwLH5rZypRSqxeZx.jpg",
+   "hex": "#65584e",
+   "brightness": 53.7,
+   "saturation": 7.3
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1276271
+}

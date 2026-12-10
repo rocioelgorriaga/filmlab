@@ -1,0 +1,70 @@
+{
+ "filmId": "berlin-2025-yunan",
+ "computedAt": "2026-12-10T21:21:28+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#404b29",
+   "share": 0.168,
+   "chroma": 21.6
+  },
+  {
+   "hex": "#2a2f20",
+   "share": 0.236,
+   "chroma": 10.8
+  },
+  {
+   "hex": "#503911",
+   "share": 0.094,
+   "chroma": 28.0
+  },
+  {
+   "hex": "#6b5125",
+   "share": 0.054,
+   "chroma": 29.8
+  },
+  {
+   "hex": "#39260a",
+   "share": 0.068,
+   "chroma": 20.7
+  }
+ ],
+ "avgBrightness": 25.7,
+ "avgSaturation": 11.0,
+ "perStill": [
+  {
+   "file": "/5mVwgp05MLQqFbFJiIbdoQjjWfO.jpg",
+   "hex": "#513a12",
+   "brightness": 17.4,
+   "saturation": 17.8
+  },
+  {
+   "file": "/vy4waUTzrKKxD91UK528hjzYsa2.jpg",
+   "hex": "#2a321d",
+   "brightness": 22.6,
+   "saturation": 14.7
+  },
+  {
+   "file": "/qQT0hGzZBZ0ztLCgTOxQPnpW97D.jpg",
+   "hex": "#303120",
+   "brightness": 16.4,
+   "saturation": 8.6
+  },
+  {
+   "file": "/uXLGX3q4O0k1ow2mloJooI1CY8x.jpg",
+   "hex": "#7e7e7e",
+   "brightness": 46.4,
+   "saturation": 3.0
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1189738
+}

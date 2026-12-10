@@ -1,0 +1,52 @@
+{
+ "filmId": "locarno-2025-tales-of-the-wounded-land",
+ "computedAt": "2026-12-10T21:24:01+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#716548",
+   "share": 0.117,
+   "chroma": 18.1
+  },
+  {
+   "hex": "#a29990",
+   "share": 0.225,
+   "chroma": 6.2
+  },
+  {
+   "hex": "#a89369",
+   "share": 0.067,
+   "chroma": 25.1
+  },
+  {
+   "hex": "#cabeb2",
+   "share": 0.159,
+   "chroma": 7.9
+  },
+  {
+   "hex": "#b8bdd1",
+   "share": 0.115,
+   "chroma": 11.0
+  }
+ ],
+ "avgBrightness": 55.3,
+ "avgSaturation": 12.2,
+ "perStill": [
+  {
+   "file": "/rqT15OcGHaEHfVAyEyv9ahvhn5y.jpg",
+   "hex": "#b6a99b",
+   "brightness": 55.3,
+   "saturation": 12.2
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1510307
+}

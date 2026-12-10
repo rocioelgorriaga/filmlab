@@ -1,0 +1,164 @@
+{
+ "filmId": "locarno-2025-mektoub-my-love-canto-due",
+ "computedAt": "2026-12-10T21:23:51+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#7f3029",
+   "share": 0.11,
+   "chroma": 39.9
+  },
+  {
+   "hex": "#ca875d",
+   "share": 0.109,
+   "chroma": 39.2
+  },
+  {
+   "hex": "#835f4b",
+   "share": 0.163,
+   "chroma": 21.3
+  },
+  {
+   "hex": "#512e22",
+   "share": 0.143,
+   "chroma": 20.5
+  },
+  {
+   "hex": "#afa18b",
+   "share": 0.129,
+   "chroma": 13.6
+  }
+ ],
+ "avgBrightness": 42.5,
+ "avgSaturation": 19.8,
+ "perStill": [
+  {
+   "file": "/cNRYvkHKoRw8AuZxf7XecRfSuvM.jpg",
+   "hex": "#77493c",
+   "brightness": 38.4,
+   "saturation": 17.2
+  },
+  {
+   "file": "/7XiilGDOjrXCrBzJriSTtxeclAq.jpg",
+   "hex": "#5b302e",
+   "brightness": 57.5,
+   "saturation": 14.7
+  },
+  {
+   "file": "/sKiGlk0RAtwAn45rA3hOhBDrmjX.jpg",
+   "hex": "#5e3331",
+   "brightness": 57.7,
+   "saturation": 14.5
+  },
+  {
+   "file": "/74HSljT8XdYwPnawGJG1jkAOK6z.jpg",
+   "hex": "#6b231e",
+   "brightness": 34.5,
+   "saturation": 19.5
+  },
+  {
+   "file": "/chmNs2k8IBlUalyovsnhykoW3JY.jpg",
+   "hex": "#b86c45",
+   "brightness": 47.9,
+   "saturation": 28.6
+  },
+  {
+   "file": "/v8sAD6QeHEePsrDY8oDcgaGPt0w.jpg",
+   "hex": "#96243d",
+   "brightness": 39.6,
+   "saturation": 25.8
+  },
+  {
+   "file": "/f6u5ZHx9YkZAIdnNXNfcvH5Reml.jpg",
+   "hex": "#895647",
+   "brightness": 38.2,
+   "saturation": 17.3
+  },
+  {
+   "file": "/681i29q5eOUdaXyclL1AIGM7aQG.jpg",
+   "hex": "#6e3621",
+   "brightness": 25.5,
+   "saturation": 19.6
+  },
+  {
+   "file": "/24OKzthq3TG2qBhVlOTesO4TETz.jpg",
+   "hex": "#975739",
+   "brightness": 49.2,
+   "saturation": 23.9
+  },
+  {
+   "file": "/7sKnwuMInUSnuUsMdc8ZdQA8Y7j.jpg",
+   "hex": "#b7deee",
+   "brightness": 80.4,
+   "saturation": 15.2
+  },
+  {
+   "file": "/7yiv4Dps7NubYB13zF1BQSoWroY.jpg",
+   "hex": "#a49b78",
+   "brightness": 49.3,
+   "saturation": 21.2
+  },
+  {
+   "file": "/yAcht0Othzj5FKDZ1h0NuUysuPh.jpg",
+   "hex": "#532617",
+   "brightness": 23.1,
+   "saturation": 19.0
+  },
+  {
+   "file": "/657qav8RV3Lyr60gi4we0q15kJE.jpg",
+   "hex": "#a6324b",
+   "brightness": 40.0,
+   "saturation": 25.5
+  },
+  {
+   "file": "/nRwldAdP826x2EztNlfd8rEiFw6.jpg",
+   "hex": "#6a201b",
+   "brightness": 33.7,
+   "saturation": 21.8
+  },
+  {
+   "file": "/iuJk68KC80CRWWdOLm7l7Dng1pl.jpg",
+   "hex": "#7b533e",
+   "brightness": 42.6,
+   "saturation": 14.8
+  },
+  {
+   "file": "/uHT35uTVSm2bXsJLYfdB0kgyIQ1.jpg",
+   "hex": "#5e341d",
+   "brightness": 25.9,
+   "saturation": 11.7
+  },
+  {
+   "file": "/5hRh0AtS3Tyl7uScxSYIp1kgr5O.jpg",
+   "hex": "#bb724b",
+   "brightness": 48.2,
+   "saturation": 28.8
+  },
+  {
+   "file": "/y7IaawdoBeWEBOgYRfq7uhasv7r.jpg",
+   "hex": "#ea985f",
+   "brightness": 50.1,
+   "saturation": 33.2
+  },
+  {
+   "file": "/wHPY7gnarhNwyTG3fc1nwwW7kKS.jpg",
+   "hex": "#507c77",
+   "brightness": 49.8,
+   "saturation": 15.5
+  },
+  {
+   "file": "/n8X9gu80ufXERZytTvIDUokE14f.jpg",
+   "hex": "#422e24",
+   "brightness": 19.2,
+   "saturation": 7.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 661568
+}

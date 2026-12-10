@@ -1,0 +1,64 @@
+{
+ "filmId": "san-sebastian-2025-27-nights",
+ "computedAt": "2026-12-10T21:21:30+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#ef670a",
+   "share": 0.343,
+   "chroma": 82.7
+  },
+  {
+   "hex": "#cd1008",
+   "share": 0.06,
+   "chroma": 85.3
+  },
+  {
+   "hex": "#c38f18",
+   "share": 0.065,
+   "chroma": 62.3
+  },
+  {
+   "hex": "#781e0e",
+   "share": 0.07,
+   "chroma": 48.2
+  },
+  {
+   "hex": "#493121",
+   "share": 0.133,
+   "chroma": 16.6
+  }
+ ],
+ "avgBrightness": 37.2,
+ "avgSaturation": 38.1,
+ "perStill": [
+  {
+   "file": "/28xIxuw60UNZ3Tsz1tT5Gg7MS67.jpg",
+   "hex": "#472b25",
+   "brightness": 20.3,
+   "saturation": 7.3
+  },
+  {
+   "file": "/5fwRgUF11NGJDXK4iDCLa2v1kCL.jpg",
+   "hex": "#e8630a",
+   "brightness": 42.0,
+   "saturation": 46.1
+  },
+  {
+   "file": "/qMvlRzq9RGwQT0Li0J2WlKD1TWo.jpg",
+   "hex": "#f2690b",
+   "brightness": 49.3,
+   "saturation": 60.9
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1327769
+}

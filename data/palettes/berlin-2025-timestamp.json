@@ -1,0 +1,52 @@
+{
+ "filmId": "berlin-2025-timestamp",
+ "computedAt": "2026-12-10T21:20:44+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#604736",
+   "share": 0.142,
+   "chroma": 16.5
+  },
+  {
+   "hex": "#37291f",
+   "share": 0.183,
+   "chroma": 10.3
+  },
+  {
+   "hex": "#737079",
+   "share": 0.21,
+   "chroma": 5.9
+  },
+  {
+   "hex": "#262d2c",
+   "share": 0.18,
+   "chroma": 3.1
+  },
+  {
+   "hex": "#1c3953",
+   "share": 0.051,
+   "chroma": 18.9
+  }
+ ],
+ "avgBrightness": 20.4,
+ "avgSaturation": 7.1,
+ "perStill": [
+  {
+   "file": "/zZRJD5mVrpEFGbPcgLMWtqscbS5.jpg",
+   "hex": "#5a4333",
+   "brightness": 20.4,
+   "saturation": 7.1
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1421157
+}

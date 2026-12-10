@@ -1,0 +1,158 @@
+{
+ "filmId": "berlin-2025-the-blue-trail",
+ "computedAt": "2026-12-10T21:21:03+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 19,
+ "palette": [
+  {
+   "hex": "#3f5427",
+   "share": 0.101,
+   "chroma": 27.9
+  },
+  {
+   "hex": "#563725",
+   "share": 0.1,
+   "chroma": 20.6
+  },
+  {
+   "hex": "#0c4e7a",
+   "share": 0.066,
+   "chroma": 29.8
+  },
+  {
+   "hex": "#9cc1bd",
+   "share": 0.135,
+   "chroma": 12.8
+  },
+  {
+   "hex": "#f0f0ee",
+   "share": 0.271,
+   "chroma": 1.4
+  }
+ ],
+ "avgBrightness": 42.3,
+ "avgSaturation": 12.3,
+ "perStill": [
+  {
+   "file": "/inJ4UQWt8WXg82ADgGW46h7MedT.jpg",
+   "hex": "#3a261d",
+   "brightness": 13.5,
+   "saturation": 5.9
+  },
+  {
+   "file": "/tTSTelMF7p565fDThuRVRCpHjhw.jpg",
+   "hex": "#f4f6f9",
+   "brightness": 90.9,
+   "saturation": 5.9
+  },
+  {
+   "file": "/uy4jbDEavQfrMKRV4BMetMZXvUe.jpg",
+   "hex": "#38241d",
+   "brightness": 12.0,
+   "saturation": 5.5
+  },
+  {
+   "file": "/2UXrkv2G1aXMyn3VY70krD9Anid.jpg",
+   "hex": "#3d3421",
+   "brightness": 23.5,
+   "saturation": 12.7
+  },
+  {
+   "file": "/kStM4ybSFKHtpdudcFZbDDrlT9Z.jpg",
+   "hex": "#304329",
+   "brightness": 34.3,
+   "saturation": 14.0
+  },
+  {
+   "file": "/Am2T4CauyiYXyGGFiOccMm7rcVr.jpg",
+   "hex": "#032e58",
+   "brightness": 30.0,
+   "saturation": 28.8
+  },
+  {
+   "file": "/lAZM3dLd1wFyBJXmfcFB2CyuyCc.jpg",
+   "hex": "#daefe0",
+   "brightness": 55.1,
+   "saturation": 10.6
+  },
+  {
+   "file": "/zGNnZNmJGW7EQTS8ZZyA1q4QBti.jpg",
+   "hex": "#8eb8b8",
+   "brightness": 45.5,
+   "saturation": 12.3
+  },
+  {
+   "file": "/mzUvyqVT54iGU5fW4pXNZ9uHbUw.jpg",
+   "hex": "#f0e2d1",
+   "brightness": 80.9,
+   "saturation": 13.2
+  },
+  {
+   "file": "/zmGnXaJIBZiBzh0jOljQJt246ZD.jpg",
+   "hex": "#5b3022",
+   "brightness": 20.3,
+   "saturation": 13.5
+  },
+  {
+   "file": "/dlSzHX4I1slZMF1AcHgmEyZjDEQ.jpg",
+   "hex": "#4a6744",
+   "brightness": 15.3,
+   "saturation": 10.0
+  },
+  {
+   "file": "/jvtW4KBjv5Zwu4d7bC5AuBgrSHD.jpg",
+   "hex": "#4a2918",
+   "brightness": 21.5,
+   "saturation": 12.4
+  },
+  {
+   "file": "/3OGzBIBpcvG4Facmmo8R0o13sKv.jpg",
+   "hex": "#f4f6f9",
+   "brightness": 92.0,
+   "saturation": 5.1
+  },
+  {
+   "file": "/ad4qGJwzDRuSO211fusfbcOJ1AX.jpg",
+   "hex": "#f5f6f9",
+   "brightness": 93.7,
+   "saturation": 3.9
+  },
+  {
+   "file": "/gUsxECJFH6YB2mXpY2nVTMAE5oo.jpg",
+   "hex": "#4b5d16",
+   "brightness": 31.3,
+   "saturation": 25.0
+  },
+  {
+   "file": "/5LDk7CFXYg2wHg7tDpInKLeoQ4W.jpg",
+   "hex": "#bdddd9",
+   "brightness": 41.7,
+   "saturation": 12.8
+  },
+  {
+   "file": "/pe0ngDpvs1FHM7f6ZLMkI30MkFb.jpg",
+   "hex": "#6e9481",
+   "brightness": 56.3,
+   "saturation": 18.7
+  },
+  {
+   "file": "/2HB3yprkXsh3DGnmbmyl3vrqM4T.jpg",
+   "hex": "#570403",
+   "brightness": 18.4,
+   "saturation": 7.2
+  },
+  {
+   "file": "/ujlqRRLZmn1lqaBk0gbx4aSGNSK.jpg",
+   "hex": "#7c9551",
+   "brightness": 26.8,
+   "saturation": 16.3
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1172265
+}

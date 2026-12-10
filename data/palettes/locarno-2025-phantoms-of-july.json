@@ -1,0 +1,88 @@
+{
+ "filmId": "locarno-2025-phantoms-of-july",
+ "computedAt": "2026-12-10T21:23:56+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#324529",
+   "share": 0.192,
+   "chroma": 19.8
+  },
+  {
+   "hex": "#342816",
+   "share": 0.177,
+   "chroma": 14.1
+  },
+  {
+   "hex": "#793e2f",
+   "share": 0.068,
+   "chroma": 31.7
+  },
+  {
+   "hex": "#594933",
+   "share": 0.138,
+   "chroma": 16.1
+  },
+  {
+   "hex": "#987c5d",
+   "share": 0.096,
+   "chroma": 22.3
+  }
+ ],
+ "avgBrightness": 28.2,
+ "avgSaturation": 14.2,
+ "perStill": [
+  {
+   "file": "/utBbZY6P0OjSjZbMB0ffm86Hbv5.jpg",
+   "hex": "#804a51",
+   "brightness": 31.7,
+   "saturation": 12.8
+  },
+  {
+   "file": "/qztXijDWepkdNqXHJB1xtEnluCX.jpg",
+   "hex": "#382a13",
+   "brightness": 19.5,
+   "saturation": 16.2
+  },
+  {
+   "file": "/kHwo5us4lku2mqtDGIYrA9HeYdK.jpg",
+   "hex": "#1f391f",
+   "brightness": 30.7,
+   "saturation": 20.3
+  },
+  {
+   "file": "/i3eouIvjBZ88Ct0DJ2JtW3oehQ0.jpg",
+   "hex": "#7e3519",
+   "brightness": 35.5,
+   "saturation": 13.4
+  },
+  {
+   "file": "/biqnFg3MASZZsYEnDD4btnWzitf.jpg",
+   "hex": "#a0a77d",
+   "brightness": 29.2,
+   "saturation": 14.4
+  },
+  {
+   "file": "/dYwovic2m74aq1aLlxUTxsVoT2y.jpg",
+   "hex": "#54655a",
+   "brightness": 11.2,
+   "saturation": 4.2
+  },
+  {
+   "file": "/9eUIXpQgsbjRHTTO02RzrN5sd1B.jpg",
+   "hex": "#333f25",
+   "brightness": 39.5,
+   "saturation": 18.3
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1426965
+}

@@ -1,0 +1,164 @@
+{
+ "filmId": "san-sebastian-2025-ballad-of-a-small-player",
+ "computedAt": "2026-12-10T21:21:41+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#c2351f",
+   "share": 0.089,
+   "chroma": 70.0
+  },
+  {
+   "hex": "#732724",
+   "share": 0.107,
+   "chroma": 38.6
+  },
+  {
+   "hex": "#ba9664",
+   "share": 0.084,
+   "chroma": 32.2
+  },
+  {
+   "hex": "#1b3a3f",
+   "share": 0.213,
+   "chroma": 10.4
+  },
+  {
+   "hex": "#307a79",
+   "share": 0.113,
+   "chroma": 20.8
+  }
+ ],
+ "avgBrightness": 29.5,
+ "avgSaturation": 19.2,
+ "perStill": [
+  {
+   "file": "/w7yq5g0v10y1QWnVmpXksccVnhJ.jpg",
+   "hex": "#9e2a29",
+   "brightness": 32.5,
+   "saturation": 46.2
+  },
+  {
+   "file": "/cc48kfehVAkgG73BsPcFLMoxa8h.jpg",
+   "hex": "#7a3d33",
+   "brightness": 30.7,
+   "saturation": 14.6
+  },
+  {
+   "file": "/fie95Vi5t3TNSZYeIVEaxfpNdEw.jpg",
+   "hex": "#b91f19",
+   "brightness": 44.0,
+   "saturation": 72.0
+  },
+  {
+   "file": "/qRJYnKpFjetFmow6KpAbyh8oLLE.jpg",
+   "hex": "#0d775f",
+   "brightness": 29.5,
+   "saturation": 16.1
+  },
+  {
+   "file": "/tqtNIB80k9XJgJ4NZ4iuPvK6SWI.jpg",
+   "hex": "#036b7b",
+   "brightness": 36.0,
+   "saturation": 24.6
+  },
+  {
+   "file": "/gIVIGpPEGWcrmnWFEQpnABMPA5g.jpg",
+   "hex": "#10e6a6",
+   "brightness": 34.4,
+   "saturation": 20.5
+  },
+  {
+   "file": "/4xYHmXyNC1VoAyschXHbISs78Qx.jpg",
+   "hex": "#914c39",
+   "brightness": 14.4,
+   "saturation": 10.3
+  },
+  {
+   "file": "/xdLV4AkcQ29WzucJExKFpzQPUDf.jpg",
+   "hex": "#aedcd2",
+   "brightness": 51.3,
+   "saturation": 14.2
+  },
+  {
+   "file": "/xo5VbOR7dyXQp4sF5sEzw3LqhD1.jpg",
+   "hex": "#513029",
+   "brightness": 25.0,
+   "saturation": 16.6
+  },
+  {
+   "file": "/fpi6MtK74QY3wcY0rtXnf9TPpTJ.jpg",
+   "hex": "#372a20",
+   "brightness": 23.9,
+   "saturation": 11.8
+  },
+  {
+   "file": "/nx8apZrtolBUVtAUtp0LXtlT2Ar.jpg",
+   "hex": "#ddb784",
+   "brightness": 35.8,
+   "saturation": 17.9
+  },
+  {
+   "file": "/GDyiv9U7y48Okh3XOx7OO3ldSr.jpg",
+   "hex": "#96492d",
+   "brightness": 13.0,
+   "saturation": 10.8
+  },
+  {
+   "file": "/2KxeAVVR9iapZjmEjyc0JkAeVc2.jpg",
+   "hex": "#559893",
+   "brightness": 30.6,
+   "saturation": 12.7
+  },
+  {
+   "file": "/uME7qWD5ysTICNuLfNrIVtEjjYW.jpg",
+   "hex": "#944b35",
+   "brightness": 9.9,
+   "saturation": 6.0
+  },
+  {
+   "file": "/2KzRxp6SB0AiNtxmrENeKKx5Tmb.jpg",
+   "hex": "#682526",
+   "brightness": 31.6,
+   "saturation": 18.2
+  },
+  {
+   "file": "/5BEdfc4YtstRUGcbVlXI6c56w5C.jpg",
+   "hex": "#192f33",
+   "brightness": 35.2,
+   "saturation": 11.3
+  },
+  {
+   "file": "/tzgjzBByOHiMb4zI9C3VJE334If.jpg",
+   "hex": "#ad8146",
+   "brightness": 35.0,
+   "saturation": 25.0
+  },
+  {
+   "file": "/1kcq02h4L0DBFQ596F1cKXQZbQY.jpg",
+   "hex": "#5e3831",
+   "brightness": 24.4,
+   "saturation": 10.0
+  },
+  {
+   "file": "/eWcWYWbFmPL067GLzvzHwsQOzX9.jpg",
+   "hex": "#562826",
+   "brightness": 24.3,
+   "saturation": 11.2
+  },
+  {
+   "file": "/bK9yjr7TSVXBAI6l4SZSfz2hXlZ.jpg",
+   "hex": "#664c3a",
+   "brightness": 28.5,
+   "saturation": 13.3
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1272166
+}
