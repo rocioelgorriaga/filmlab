@@ -1,6 +1,7 @@
 # filmlab
 
-Antes llamado Cine Data Lab. El repo y el proyecto de Vercel conservan el nombre `cine-data-lab`.
+Antes llamado Cine Data Lab. Proyecto de Vercel: `filmlab` (URL: filmlab-app.vercel.app).
+El repo de GitHub todavía se llama `cine-data-lab`.
 
 Laboratorio web de visualización de datos de cine (MVP). Plataforma en inglés.
 PRD completo: `docs/PRD-v1.1.md`.
