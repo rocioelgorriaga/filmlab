@@ -42,6 +42,8 @@ SAMPLE_WIDTH = 160          # frames are analysed tiny: color, not detail
 BLACK_LUMA = 0.06           # a pixel darker than this (0-1) counts as black
 BLACK_FRAME_SHARE = 0.85    # a frame with more black pixels than this is skipped (fades, black screens)
 KMEANS_K = 4
+SHADOW_L = 12.0             # pixels darker than this (CIE L*) are ignored when picking the dominant color
+MIN_LIT_SHARE = 0.15        # ...unless fewer than this share of pixels is lit (a truly dark segment)
 OUT_DIR = Path("data/pilot/metrics")
 
 
@@ -95,8 +97,13 @@ def hsv_saturation(rgb: np.ndarray) -> np.ndarray:
 
 
 def dominant_color(pixels: np.ndarray, k: int = KMEANS_K, iters: int = 12, seed: int = 0) -> np.ndarray:
-    """k-means in Lab space; returns the sRGB color (0-1) of the largest cluster."""
+    """k-means in Lab space; returns the sRGB color (0-1) of the largest cluster.
+    Deep shadows are left out: otherwise dark backgrounds win in almost every
+    segment and the fingerprint turns black, hiding the actual palette."""
     lab = rgb_to_lab(pixels)
+    lit = lab[:, 0] >= SHADOW_L
+    if lit.mean() >= MIN_LIT_SHARE:
+        pixels, lab = pixels[lit], lab[lit]
     rng = np.random.default_rng(seed)
     centers = lab[rng.choice(len(lab), size=k, replace=False)]
     for _ in range(iters):
@@ -131,21 +138,24 @@ def letterbox_rows(frames: list[np.ndarray]) -> tuple[int, int]:
 
 
 # ---------------- ASL ----------------
-def average_shot_length(video: Path, duration: float, detector: str = "adaptive") -> tuple[float, int]:
+def average_shot_length(video: Path, duration: float, detector: str = "adaptive", luma_only: bool = False) -> tuple[float, int]:
     """AdaptiveDetector tolerates camera motion better; 'content' is the classic one.
-    Validate against Cinemetrics on the pilot before trusting the numbers."""
+    luma_only=True for black & white films: hue and saturation carry no signal there,
+    and averaging them in dilutes every cut until most are missed.
+    Validate against known values on the pilot before trusting the numbers."""
     from scenedetect import AdaptiveDetector, ContentDetector, SceneManager, open_video
     stream = open_video(str(video))
     sm = SceneManager()
     sm.auto_downscale = True
-    sm.add_detector(AdaptiveDetector() if detector == "adaptive" else ContentDetector())
+    sm.add_detector(AdaptiveDetector(luma_only=luma_only) if detector == "adaptive" else ContentDetector(luma_only=luma_only))
     sm.detect_scenes(stream, show_progress=True)
     shots = max(1, len(sm.get_scene_list()))
     return round(duration / shots, 1), shots
 
 
 # ---------------- main analysis ----------------
-def analyse(film_id: str, video: Path, tmdb_runtime: float | None, with_asl: bool, detector: str = "adaptive") -> dict:
+def analyse(film_id: str, video: Path, tmdb_runtime: float | None, with_asl: bool, detector: str = "adaptive",
+            compare: bool = False) -> dict:
     t0 = time.time()
     info = probe(video)
     dur = info["duration"]
@@ -197,7 +207,7 @@ def analyse(film_id: str, video: Path, tmdb_runtime: float | None, with_asl: boo
             "segments": SEGMENTS, "framesPerSegment": FRAMES_PER_SEGMENT, "sampleWidth": SAMPLE_WIDTH,
             "brightness": "mean CIE L* (0-100)", "saturation": "mean HSV saturation x100",
             "colorVariation": "mean CIE76 Delta E between consecutive segment colors (capped at 100)",
-            "dominantColor": f"largest of {KMEANS_K} k-means clusters in Lab",
+            "dominantColor": f"largest of {KMEANS_K} k-means clusters in Lab, ignoring pixels below L* {SHADOW_L}",
             "asl": f"PySceneDetect {detector} detector, duration / number of shots" if with_asl else None,
         },
         "video": {"durationMin": round(dur / 60, 1), "width": info["width"], "height": info["height"],
@@ -216,8 +226,16 @@ def analyse(film_id: str, video: Path, tmdb_runtime: float | None, with_asl: boo
     }
 
     if with_asl:
-        print("  detecting cuts (full pass, this takes a while)…")
-        result["asl"], result["shots"] = average_shot_length(video, dur, detector)
+        bw = result["avgSaturation"] < 3.0
+        result["method"]["aslLumaOnly"] = bw
+        print(f"  detecting cuts ({detector}{', luma only: black & white' if bw else ''}; full pass, this takes a while)…")
+        result["asl"], result["shots"] = average_shot_length(video, dur, detector, luma_only=bw)
+        if compare:
+            other = "content" if detector == "adaptive" else "adaptive"
+            print(f"  comparing with the {other} detector (another full pass)…")
+            asl2, shots2 = average_shot_length(video, dur, other, luma_only=bw)
+            result["aslCandidates"] = {detector: {"asl": result["asl"], "shots": result["shots"]},
+                                       other: {"asl": asl2, "shots": shots2}}
 
     result["qa"]["secondsElapsed"] = round(time.time() - t0)
     diff = result["qa"]["runtimeDiffVsTmdbMin"]
@@ -243,6 +261,7 @@ def main() -> int:
     ap.add_argument("--no-asl", action="store_true", help="skip cut detection (much faster)")
     ap.add_argument("--only", help="with --pilot: process just this film_id")
     ap.add_argument("--detector", choices=["adaptive", "content"], default="adaptive", help="cut detector for ASL")
+    ap.add_argument("--asl-compare", action="store_true", help="also run the other detector and store both (pilot validation)")
     a = ap.parse_args()
 
     jobs: list[tuple[str, Path, float | None]] = []
@@ -272,7 +291,7 @@ def main() -> int:
             failed += 1
             continue
         try:
-            out = write(analyse(film_id, video, runtime, with_asl=not a.no_asl, detector=a.detector))
+            out = write(analyse(film_id, video, runtime, with_asl=not a.no_asl, detector=a.detector, compare=a.asl_compare))
             print(f"  wrote {out}")
         except Exception as e:  # keep going with the rest of the pilot
             print(f"  FAILED {film_id}: {e}")
