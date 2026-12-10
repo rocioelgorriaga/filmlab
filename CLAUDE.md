@@ -4,7 +4,7 @@ Antes llamado Cine Data Lab. Proyecto de Vercel: `filmlab` (URL: filmlab-app.ver
 Repo de GitHub: `rocioelgorriaga/filmlab`.
 
 Laboratorio web de visualización de datos de cine (MVP). Plataforma en inglés.
-PRD completo: `docs/PRD-v1.1.md`.
+PRD completo: `docs/PRD-v1.1.md` + cambios de `docs/PRD-v1.2-cambios.md` (dos niveles: Paleta y Huella).
 
 ## Antes de escribir código
 Leer `AGENTS.md`: esta versión de Next.js tiene cambios respecto a lo habitual;
@@ -28,6 +28,10 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 - Datos reales en preparación en `/data` (ver `data/README.md`): lista de competencias 2025 y metadata de TMDB
   (`scripts/fetch-tmdb.mjs`, se corre con el workflow "Fetch TMDB metadata"; secreto `TMDB_API_KEY`).
   No se usan en el sitio hasta tener las métricas visuales reales.
+- Paletas (nivel 1): fotos de prensa en `data/stills/<film_id>/` (locales, nunca se commitean) →
+  `etl/palette_metrics.py` (o doble clic en `Calcular paletas.command`) → `data/palettes/<film_id>.json`.
+- Color característico (opción B) compartido en `color_clusters()` de `etl/visual_metrics.py`.
+- No usar copias no autorizadas de películas (p. ej. releases de sitios de descargas) para ningún dato.
 - Piloto: `data/pilot/` (10 películas) + `etl/visual_metrics.py` (Python, ffmpeg, PySceneDetect). Corre en la
   computadora de Rocío sobre sus archivos; `videos.local.csv` (rutas locales) nunca se commitea.
 

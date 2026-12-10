@@ -41,7 +41,10 @@ FRAMES_PER_SEGMENT = 8
 SAMPLE_WIDTH = 160          # frames are analysed tiny: color, not detail
 BLACK_LUMA = 0.06           # a pixel darker than this (0-1) counts as black
 BLACK_FRAME_SHARE = 0.85    # a frame with more black pixels than this is skipped (fades, black screens)
-KMEANS_K = 4
+KMEANS_K = 6
+CHROMA_WEIGHT = 20.0        # option B: a cluster with chroma 20 counts double its area
+MIN_ACCENT_SHARE = 0.05     # a color must cover at least 5% of the lit pixels to be chosen
+MERGE_DELTA_E = 10.0        # clusters closer than this (CIE76) are one color to the eye
 SHADOW_L = 12.0             # pixels darker than this (CIE L*) are ignored when picking the dominant color
 MIN_LIT_SHARE = 0.15        # ...unless fewer than this share of pixels is lit (a truly dark segment)
 OUT_DIR = Path("data/pilot/metrics")
@@ -96,14 +99,18 @@ def hsv_saturation(rgb: np.ndarray) -> np.ndarray:
     return np.where(mx > 1e-6, (mx - mn) / np.maximum(mx, 1e-6), 0.0)
 
 
-def dominant_color(pixels: np.ndarray, k: int = KMEANS_K, iters: int = 12, seed: int = 0) -> np.ndarray:
-    """k-means in Lab space; returns the sRGB color (0-1) of the largest cluster.
-    Deep shadows are left out: otherwise dark backgrounds win in almost every
-    segment and the fingerprint turns black, hiding the actual palette."""
+def color_clusters(pixels: np.ndarray, k: int = KMEANS_K, iters: int = 12, seed: int = 0) -> list[dict]:
+    """k-means in Lab space over lit pixels. Returns clusters with their sRGB color,
+    share of pixels, chroma and a 'characteristic' score, best first.
+    Deep shadows are left out: otherwise dark backgrounds win almost everywhere."""
     lab = rgb_to_lab(pixels)
     lit = lab[:, 0] >= SHADOW_L
     if lit.mean() >= MIN_LIT_SHARE:
         pixels, lab = pixels[lit], lab[lit]
+    if len(lab) > 60000:                      # subsample big pools (many stills): same result, much faster
+        idx = np.random.default_rng(seed).choice(len(lab), 60000, replace=False)
+        pixels, lab = pixels[idx], lab[idx]
+    k = min(k, len(lab))
     rng = np.random.default_rng(seed)
     centers = lab[rng.choice(len(lab), size=k, replace=False)]
     for _ in range(iters):
@@ -113,8 +120,37 @@ def dominant_color(pixels: np.ndarray, k: int = KMEANS_K, iters: int = 12, seed:
             sel = labels == j
             if sel.any():
                 centers[j] = lab[sel].mean(0)
-    biggest = np.bincount(labels, minlength=k).argmax()
-    return pixels[labels == biggest].mean(0)
+    # Merge clusters the eye can't tell apart (k-means happily splits one wall into 4 beiges).
+    groups: list[dict] = []
+    for j in np.argsort(-np.bincount(labels, minlength=k)):
+        sel = labels == j
+        if not sel.any():
+            continue
+        for g in groups:
+            if np.linalg.norm(g["lab"] - centers[j]) < MERGE_DELTA_E:
+                g["sel"] |= sel
+                break
+        else:
+            groups.append({"lab": centers[j].copy(), "sel": sel.copy()})
+    out = []
+    for g in groups:
+        sel = g["sel"]
+        share = float(sel.mean())
+        mean_lab = lab[sel].mean(0)
+        chroma = float(np.hypot(mean_lab[1], mean_lab[2]))
+        # Option B ("characteristic color"): area weighted by vividness, so a strong
+        # accent can beat a large neutral wall. Clusters under MIN_ACCENT_SHARE never win
+        # (avoids crowning a tiny speck).
+        # sqrt(share) so area has diminishing returns: a vivid accent covering ~15% can beat
+        # a neutral background covering ~85%, but a 5% speck cannot.
+        score = np.sqrt(share) * (1 + chroma / CHROMA_WEIGHT) if share >= MIN_ACCENT_SHARE else 0.0
+        out.append({"rgb": pixels[sel].mean(0), "share": share, "chroma": chroma, "score": score})
+    return sorted(out, key=lambda c: (c["score"], c["share"]), reverse=True)
+
+
+def dominant_color(pixels: np.ndarray, k: int = KMEANS_K, iters: int = 12, seed: int = 0) -> np.ndarray:
+    """The segment's color for the fingerprint: the characteristic cluster (option B)."""
+    return color_clusters(pixels, k=k, iters=iters, seed=seed)[0]["rgb"]
 
 
 def to_hex(rgb: np.ndarray) -> str:
@@ -210,7 +246,7 @@ def analyse(film_id: str, video: Path, tmdb_runtime: float | None, with_asl: boo
             "segments": SEGMENTS, "framesPerSegment": FRAMES_PER_SEGMENT, "sampleWidth": SAMPLE_WIDTH,
             "brightness": "mean CIE L* (0-100)", "saturation": "mean CIE chroma C* (0-100)",
             "colorVariation": "mean a*b* distance between consecutive segment colors (capped at 100)",
-            "dominantColor": f"largest of {KMEANS_K} k-means clusters in Lab, ignoring pixels below L* {SHADOW_L}",
+            "dominantColor": f"characteristic color: of {KMEANS_K} k-means clusters in Lab (pixels below L* {SHADOW_L} ignored), highest sqrt(share) x (1 + chroma/{CHROMA_WEIGHT:g}) among clusters >= {MIN_ACCENT_SHARE:.0%}, near-identical clusters merged",
             "asl": f"PySceneDetect {detector} detector, duration / number of shots" if with_asl else None,
         },
         "video": {"durationMin": round(dur / 60, 1), "width": info["width"], "height": info["height"],

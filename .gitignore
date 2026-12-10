@@ -44,3 +44,7 @@ next-env.d.ts
 data/pilot/*.local.csv
 __pycache__/
 .venv/
+
+# press stills: local only, never committed (only data/stills/README.md is)
+data/stills/*
+!data/stills/README.md
