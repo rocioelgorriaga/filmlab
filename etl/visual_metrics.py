@@ -191,13 +191,16 @@ def analyse(film_id: str, video: Path, tmdb_runtime: float | None, with_asl: boo
             usable = [f[top:f.shape[0] - bottom] if (top or bottom) else f for f in seg]
         px = np.concatenate([u.reshape(-1, 3) for u in usable])
         dom = dominant_color(px, seed=s)
-        L = float(rgb_to_lab(px)[..., 0].mean())
-        sats.append(float(hsv_saturation(px).mean() * 100))
+        L = float(rgb_to_lab(px)[..., 0].mean())  # brightness over all pixels, shadows included
+        lab_px = rgb_to_lab(px)
+        sats.append(float(min(100.0, np.hypot(lab_px[..., 1], lab_px[..., 2]).mean())))
         segments.append({"index": s + 1, "hex": to_hex(dom), "brightness": round(L, 1)})
 
-    # color variation: mean Lab distance between consecutive dominant colors, capped at 100
+    # color variation: mean change of hue/chroma (a*, b*) between consecutive dominant colors.
+    # Lightness is left out on purpose: it already has its own curve, and including it
+    # made black & white films score higher "color" variation than color films.
     labs = rgb_to_lab(np.array([[int(sg["hex"][i:i + 2], 16) / 255 for i in (1, 3, 5)] for sg in segments]))
-    steps = np.linalg.norm(np.diff(labs, axis=0), axis=1)
+    steps = np.linalg.norm(np.diff(labs[:, 1:], axis=0), axis=1)
     color_variation = round(float(min(100.0, steps.mean())), 1)
 
     result = {
@@ -205,8 +208,8 @@ def analyse(film_id: str, video: Path, tmdb_runtime: float | None, with_asl: boo
         "computedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "method": {
             "segments": SEGMENTS, "framesPerSegment": FRAMES_PER_SEGMENT, "sampleWidth": SAMPLE_WIDTH,
-            "brightness": "mean CIE L* (0-100)", "saturation": "mean HSV saturation x100",
-            "colorVariation": "mean CIE76 Delta E between consecutive segment colors (capped at 100)",
+            "brightness": "mean CIE L* (0-100)", "saturation": "mean CIE chroma C* (0-100)",
+            "colorVariation": "mean a*b* distance between consecutive segment colors (capped at 100)",
             "dominantColor": f"largest of {KMEANS_K} k-means clusters in Lab, ignoring pixels below L* {SHADOW_L}",
             "asl": f"PySceneDetect {detector} detector, duration / number of shots" if with_asl else None,
         },
@@ -226,7 +229,7 @@ def analyse(film_id: str, video: Path, tmdb_runtime: float | None, with_asl: boo
     }
 
     if with_asl:
-        bw = result["avgSaturation"] < 3.0
+        bw = result["avgSaturation"] < 2.0
         result["method"]["aslLumaOnly"] = bw
         print(f"  detecting cuts ({detector}{', luma only: black & white' if bw else ''}; full pass, this takes a while)…")
         result["asl"], result["shots"] = average_shot_length(video, dur, detector, luma_only=bw)

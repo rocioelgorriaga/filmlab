@@ -1,0 +1,288 @@
+{
+ "filmId": "pd-1963-charade",
+ "computedAt": "2026-12-10T19:55:06+00:00",
+ "method": {
+  "segments": 48,
+  "framesPerSegment": 8,
+  "sampleWidth": 160,
+  "brightness": "mean CIE L* (0-100)",
+  "saturation": "mean HSV saturation x100 (older method; rerun for C*)",
+  "colorVariation": "mean a*b* distance between consecutive segment colors (capped at 100); recomputed from segments",
+  "dominantColor": "largest of 4 k-means clusters in Lab, ignoring pixels below L* 12.0",
+  "asl": "PySceneDetect adaptive detector, duration / number of shots",
+  "aslLumaOnly": false
+ },
+ "video": {
+  "durationMin": 113.4,
+  "width": 1280,
+  "height": 720,
+  "letterboxRows": {
+   "top": 0,
+   "bottom": 0,
+   "ofHeight": 90
+  }
+ },
+ "qa": {
+  "framesSampled": 384,
+  "framesSkippedAsBlack": 3,
+  "runtimeDiffVsTmdbMin": 0.4,
+  "secondsElapsed": 599
+ },
+ "avgBrightness": 18.6,
+ "avgSaturation": 31.9,
+ "colorVariation": 3.3,
+ "asl": 3.8,
+ "shots": 1801,
+ "segments": [
+  {
+   "index": 1,
+   "hex": "#3b4152",
+   "brightness": 14.6
+  },
+  {
+   "index": 2,
+   "hex": "#6b626b",
+   "brightness": 33.1
+  },
+  {
+   "index": 3,
+   "hex": "#595155",
+   "brightness": 31.7
+  },
+  {
+   "index": 4,
+   "hex": "#43413d",
+   "brightness": 25.5
+  },
+  {
+   "index": 5,
+   "hex": "#584f4e",
+   "brightness": 23.8
+  },
+  {
+   "index": 6,
+   "hex": "#504949",
+   "brightness": 19.5
+  },
+  {
+   "index": 7,
+   "hex": "#352f31",
+   "brightness": 18.5
+  },
+  {
+   "index": 8,
+   "hex": "#4e4543",
+   "brightness": 13.3
+  },
+  {
+   "index": 9,
+   "hex": "#3d322f",
+   "brightness": 21.8
+  },
+  {
+   "index": 10,
+   "hex": "#3c2d2a",
+   "brightness": 21.0
+  },
+  {
+   "index": 11,
+   "hex": "#3a2f2c",
+   "brightness": 23.3
+  },
+  {
+   "index": 12,
+   "hex": "#302d2f",
+   "brightness": 18.0
+  },
+  {
+   "index": 13,
+   "hex": "#2e282d",
+   "brightness": 10.9
+  },
+  {
+   "index": 14,
+   "hex": "#554946",
+   "brightness": 12.3
+  },
+  {
+   "index": 15,
+   "hex": "#55504e",
+   "brightness": 14.4
+  },
+  {
+   "index": 16,
+   "hex": "#3b3838",
+   "brightness": 11.3
+  },
+  {
+   "index": 17,
+   "hex": "#4b4647",
+   "brightness": 15.7
+  },
+  {
+   "index": 18,
+   "hex": "#454541",
+   "brightness": 16.2
+  },
+  {
+   "index": 19,
+   "hex": "#454042",
+   "brightness": 15.4
+  },
+  {
+   "index": 20,
+   "hex": "#2f312a",
+   "brightness": 12.2
+  },
+  {
+   "index": 21,
+   "hex": "#383032",
+   "brightness": 19.1
+  },
+  {
+   "index": 22,
+   "hex": "#5b5050",
+   "brightness": 24.8
+  },
+  {
+   "index": 23,
+   "hex": "#484546",
+   "brightness": 18.6
+  },
+  {
+   "index": 24,
+   "hex": "#29272b",
+   "brightness": 8.3
+  },
+  {
+   "index": 25,
+   "hex": "#443f3f",
+   "brightness": 19.7
+  },
+  {
+   "index": 26,
+   "hex": "#302d2c",
+   "brightness": 18.6
+  },
+  {
+   "index": 27,
+   "hex": "#2e2b2b",
+   "brightness": 22.7
+  },
+  {
+   "index": 28,
+   "hex": "#4c4a47",
+   "brightness": 19.9
+  },
+  {
+   "index": 29,
+   "hex": "#322f31",
+   "brightness": 19.0
+  },
+  {
+   "index": 30,
+   "hex": "#3f2c31",
+   "brightness": 25.8
+  },
+  {
+   "index": 31,
+   "hex": "#373534",
+   "brightness": 27.4
+  },
+  {
+   "index": 32,
+   "hex": "#373432",
+   "brightness": 20.2
+  },
+  {
+   "index": 33,
+   "hex": "#1f2b33",
+   "brightness": 9.3
+  },
+  {
+   "index": 34,
+   "hex": "#222b2f",
+   "brightness": 9.7
+  },
+  {
+   "index": 35,
+   "hex": "#2c2a2a",
+   "brightness": 9.7
+  },
+  {
+   "index": 36,
+   "hex": "#2d2b2c",
+   "brightness": 16.2
+  },
+  {
+   "index": 37,
+   "hex": "#313030",
+   "brightness": 21.7
+  },
+  {
+   "index": 38,
+   "hex": "#312e2b",
+   "brightness": 31.3
+  },
+  {
+   "index": 39,
+   "hex": "#373534",
+   "brightness": 29.1
+  },
+  {
+   "index": 40,
+   "hex": "#372e2d",
+   "brightness": 23.1
+  },
+  {
+   "index": 41,
+   "hex": "#4b4b48",
+   "brightness": 20.4
+  },
+  {
+   "index": 42,
+   "hex": "#322c2d",
+   "brightness": 16.5
+  },
+  {
+   "index": 43,
+   "hex": "#383131",
+   "brightness": 22.5
+  },
+  {
+   "index": 44,
+   "hex": "#312d2e",
+   "brightness": 16.0
+  },
+  {
+   "index": 45,
+   "hex": "#2f2d2f",
+   "brightness": 7.6
+  },
+  {
+   "index": 46,
+   "hex": "#464447",
+   "brightness": 10.2
+  },
+  {
+   "index": 47,
+   "hex": "#514c50",
+   "brightness": 13.8
+  },
+  {
+   "index": 48,
+   "hex": "#655755",
+   "brightness": 17.9
+  }
+ ],
+ "aslCandidates": {
+  "adaptive": {
+   "asl": 3.8,
+   "shots": 1801
+  },
+  "content": {
+   "asl": 4.3,
+   "shots": 1599
+  }
+ }
+}
