@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local video paths for the ETL (never committed)
+data/pilot/videos.local.csv

@@ -28,6 +28,8 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 - Datos reales en preparación en `/data` (ver `data/README.md`): lista de competencias 2025 y metadata de TMDB
   (`scripts/fetch-tmdb.mjs`, se corre con el workflow "Fetch TMDB metadata"; secreto `TMDB_API_KEY`).
   No se usan en el sitio hasta tener las métricas visuales reales.
+- Piloto: `data/pilot/` (10 películas) + `etl/visual_metrics.py` (Python, ffmpeg, PySceneDetect). Corre en la
+  computadora de Rocío sobre sus archivos; `videos.local.csv` (rutas locales) nunca se commitea.
 
 ## Forma de trabajo
 Tareas chicas, una por vez. No agregar dependencias sin avisar.

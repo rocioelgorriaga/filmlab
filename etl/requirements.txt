@@ -1,0 +1,2 @@
+numpy>=1.26
+scenedetect[opencv]>=0.6.4
