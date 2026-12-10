@@ -58,6 +58,8 @@ async function tmdb(path, params = {}) {
 const norm = (s) => (s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
   .replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
 const lastName = (s) => norm(s).split(" ").pop();
+// "Hong Sangsoo" vs "Hong Sang-soo": compare names with spaces and hyphens removed too
+const squash = (s) => norm(s).replace(/ /g, "");
 
 const detailsCache = new Map();
 async function details(id) {
@@ -75,7 +77,12 @@ async function match(film) {
   const seedDirectors = film.director.split(";").map((s) => s.trim()).filter(Boolean);
   const titles = [...new Set([film.title, film.original_title].filter(Boolean))];
   const candidates = new Map();
-  for (const t of titles) {
+  // A manual IMDb id in the seed wins over title search (for generic titles like "Girl").
+  if (film.imdb_id) {
+    const r = await tmdb(`/find/${film.imdb_id}`, { external_source: "imdb_id" });
+    for (const m of r.movie_results ?? []) candidates.set(m.id, { m, query: film.imdb_id });
+  }
+  for (const t of film.imdb_id && candidates.size ? [] : titles) {
     for (const year of [film.edition, String(Number(film.edition) - 1), ""]) {
       const r = await tmdb("/search/movie", { query: t, year, include_adult: "false" });
       for (const m of (r.results ?? []).slice(0, 5)) if (!candidates.has(m.id)) candidates.set(m.id, { m, query: t });
@@ -87,7 +94,7 @@ async function match(film) {
   for (const { m, query } of candidates.values()) {
     const d = await details(m.id);
     const dirs = directorsOf(d);
-    const directorHit = dirs.some((x) => seedDirectors.some((s) => lastName(s) === lastName(x) || norm(s) === norm(x)));
+    const directorHit = dirs.some((x) => seedDirectors.some((s) => lastName(s) === lastName(x) || squash(s) === squash(x)));
     const y = Number((d.release_date ?? "").slice(0, 4));
     const yearOk = y >= Number(film.edition) - 1 && y <= Number(film.edition) + 1;
     const titleHit = titles.some((t) => norm(t) === norm(d.title) || norm(t) === norm(d.original_title));

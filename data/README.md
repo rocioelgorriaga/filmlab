@@ -5,7 +5,7 @@ hasta que estén completos (metadata + métricas visuales del piloto).
 
 | Archivo | Qué es | Cómo se genera |
 | --- | --- | --- |
-| `seed/competitions-2025.csv` | Competencias oficiales 2025 (Cannes, Venecia, Berlín, San Sebastián, Locarno) y ganadoras | A mano, desde los sitios de cada festival |
+| `seed/competitions-2025.csv` | Competencias oficiales 2025 (Cannes, Venecia, Berlín, San Sebastián, Locarno) y ganadoras. Columna `imdb_id` opcional para forzar la coincidencia cuando el título es ambiguo | A mano, desde los sitios de cada festival |
 | `tmdb/competitions-2025.json` | Metadata de TMDB por película (id, duración, países, directores, géneros) | GitHub → Actions → "Fetch TMDB metadata" → Run workflow |
 | `tmdb/competitions-2025-review.md` | Coincidencias que hay que revisar a mano | Lo genera el mismo workflow |
 
