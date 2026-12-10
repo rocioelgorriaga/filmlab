@@ -1,0 +1,2846 @@
+{
+  "source": "TMDB",
+  "fetchedAt": "2026-12-10T16:33:58.099Z",
+  "films": [
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "The Phoenician Scheme",
+      "original_title": "",
+      "director": "Wes Anderson",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1137350,
+        "title": "The Phoenician Scheme",
+        "originalTitle": "The Phoenician Scheme",
+        "releaseDate": "2025-05-23",
+        "runtimeMin": 102,
+        "countries": [
+          "United States",
+          "Germany"
+        ],
+        "directors": [
+          "Wes Anderson"
+        ],
+        "genres": [
+          "Comedy",
+          "Adventure",
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt30840798"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Eddington",
+      "original_title": "",
+      "director": "Ari Aster",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 648878,
+        "title": "Eddington",
+        "originalTitle": "Eddington",
+        "releaseDate": "2025-07-16",
+        "runtimeMin": 148,
+        "countries": [
+          "United States",
+          "Finland"
+        ],
+        "directors": [
+          "Ari Aster"
+        ],
+        "genres": [
+          "Western",
+          "Comedy",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31176520"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Resurrection",
+      "original_title": "Kuang Ye Shi Dai",
+      "director": "Bi Gan",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 878608,
+        "title": "Resurrection",
+        "originalTitle": "狂野时代",
+        "releaseDate": "2025-11-22",
+        "runtimeMin": 159,
+        "countries": [
+          "China",
+          "France"
+        ],
+        "directors": [
+          "Bi Gan"
+        ],
+        "genres": [
+          "Science Fiction",
+          "Fantasy",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt29002950"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "The Young Mothers",
+      "original_title": "Jeunes Mères",
+      "director": "Jean-Pierre Dardenne; Luc Dardenne",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1242015,
+        "title": "Young Mothers",
+        "originalTitle": "Jeunes mères",
+        "releaseDate": "2025-05-23",
+        "runtimeMin": 106,
+        "countries": [
+          "Belgium",
+          "France"
+        ],
+        "directors": [
+          "Jean-Pierre Dardenne",
+          "Luc Dardenne"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32909489"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Alpha",
+      "original_title": "",
+      "director": "Julia Ducournau",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1284460,
+        "title": "Alpha",
+        "originalTitle": "Alpha",
+        "releaseDate": "2025-08-20",
+        "runtimeMin": 128,
+        "countries": [
+          "France",
+          "Belgium"
+        ],
+        "directors": [
+          "Julia Ducournau"
+        ],
+        "genres": [
+          "Horror",
+          "Drama",
+          "Science Fiction"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32275943"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Renoir",
+      "original_title": "",
+      "director": "Chie Hayakawa",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1392527,
+        "title": "Renoir",
+        "originalTitle": "ルノワール",
+        "releaseDate": "2025-06-20",
+        "runtimeMin": 120,
+        "countries": [
+          "Japan",
+          "France",
+          "Philippines",
+          "Singapore",
+          "Indonesia"
+        ],
+        "directors": [
+          "Chie Hayakawa"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt30220107"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "The History of Sound",
+      "original_title": "",
+      "director": "Oliver Hermanus",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 891584,
+        "title": "The History of Sound",
+        "originalTitle": "The History of Sound",
+        "releaseDate": "2025-09-12",
+        "runtimeMin": 128,
+        "countries": [
+          "United Kingdom",
+          "United States",
+          "Sweden"
+        ],
+        "directors": [
+          "Oliver Hermanus"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Music"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt15799524"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "The Little Sister",
+      "original_title": "La Petite Dernière",
+      "director": "Hafsia Herzi",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 961077,
+        "title": "The Little Sister",
+        "originalTitle": "La Petite Dernière",
+        "releaseDate": "2025-10-22",
+        "runtimeMin": 112,
+        "countries": [
+          "France",
+          "Germany"
+        ],
+        "directors": [
+          "Hafsia Herzi"
+        ],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt28326501"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Sirāt",
+      "original_title": "Sirat",
+      "director": "Oliver Laxe",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1151272,
+        "title": "Sirāt",
+        "originalTitle": "Sirāt",
+        "releaseDate": "2025-06-06",
+        "runtimeMin": 115,
+        "countries": [
+          "Spain",
+          "France"
+        ],
+        "directors": [
+          "Óliver Laxe"
+        ],
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32298285"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Nouvelle Vague",
+      "original_title": "",
+      "director": "Richard Linklater",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1254808,
+        "title": "Nouvelle Vague",
+        "originalTitle": "Nouvelle Vague",
+        "releaseDate": "2025-10-08",
+        "runtimeMin": 106,
+        "countries": [
+          "France",
+          "United States"
+        ],
+        "directors": [
+          "Richard Linklater"
+        ],
+        "genres": [
+          "Drama",
+          "History"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31688586"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Two Prosecutors",
+      "original_title": "",
+      "director": "Sergei Loznitsa",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1257406,
+        "title": "Two Prosecutors",
+        "originalTitle": "Deux procureurs",
+        "releaseDate": "2025-10-03",
+        "runtimeMin": 118,
+        "countries": [
+          "France",
+          "Germany",
+          "Netherlands",
+          "Latvia",
+          "Romania",
+          "Lithuania"
+        ],
+        "directors": [
+          "Sergei Loznitsa"
+        ],
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Thriller",
+          "History"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35521200"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Fuori",
+      "original_title": "",
+      "director": "Mario Martone",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1310830,
+        "title": "Fuori",
+        "originalTitle": "Fuori",
+        "releaseDate": "2025-05-22",
+        "runtimeMin": 117,
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "directors": [
+          "Mario Martone"
+        ],
+        "genres": [
+          "Drama",
+          "History"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34768402"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "The Secret Agent",
+      "original_title": "O Agente Secreto",
+      "director": "Kleber Mendonça Filho",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1220564,
+        "title": "The Secret Agent",
+        "originalTitle": "O Agente Secreto",
+        "releaseDate": "2025-07-23",
+        "runtimeMin": 161,
+        "countries": [
+          "Brazil",
+          "France",
+          "Germany",
+          "Netherlands",
+          "Argentina"
+        ],
+        "directors": [
+          "Kleber Mendonça Filho"
+        ],
+        "genres": [
+          "Thriller",
+          "Drama",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt27847051"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Case 137",
+      "original_title": "Dossier 137",
+      "director": "Dominik Moll",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1294698,
+        "title": "Case 137",
+        "originalTitle": "Dossier 137",
+        "releaseDate": "2025-11-19",
+        "runtimeMin": 115,
+        "countries": [
+          "France"
+        ],
+        "directors": [
+          "Dominik Moll"
+        ],
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34794183"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "It Was Just an Accident",
+      "original_title": "",
+      "director": "Jafar Panahi",
+      "winner": true,
+      "match": "high",
+      "tmdb": {
+        "id": 1456349,
+        "title": "It Was Just an Accident",
+        "originalTitle": "Un simple accident",
+        "releaseDate": "2025-10-01",
+        "runtimeMin": 103,
+        "countries": [
+          "Iran",
+          "France",
+          "Luxembourg"
+        ],
+        "directors": [
+          "Jafar Panahi"
+        ],
+        "genres": [
+          "Drama",
+          "Thriller",
+          "Crime",
+          "Mystery"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36491653"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Die My Love",
+      "original_title": "",
+      "director": "Lynne Ramsay",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1033148,
+        "title": "Die My Love",
+        "originalTitle": "Die My Love",
+        "releaseDate": "2025-11-04",
+        "runtimeMin": 119,
+        "countries": [
+          "United States"
+        ],
+        "directors": [
+          "Lynne Ramsay"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt9362736"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "The Mastermind",
+      "original_title": "",
+      "director": "Kelly Reichardt",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1352624,
+        "title": "The Mastermind",
+        "originalTitle": "The Mastermind",
+        "releaseDate": "2025-10-16",
+        "runtimeMin": 110,
+        "countries": [
+          "United Kingdom",
+          "United States"
+        ],
+        "directors": [
+          "Kelly Reichardt"
+        ],
+        "genres": [
+          "Drama",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt33455099"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Woman and Child",
+      "original_title": "Zan o Bacheh",
+      "director": "Saeed Roustaee",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1430386,
+        "title": "Woman and Child",
+        "originalTitle": "زن و بچه",
+        "releaseDate": "2025-07-23",
+        "runtimeMin": 131,
+        "countries": [
+          "Iran",
+          "France"
+        ],
+        "directors": [
+          "Saeed Roustaee"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36631507"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Eagles of the Republic",
+      "original_title": "",
+      "director": "Tarik Saleh",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1220566,
+        "title": "Eagles of the Republic",
+        "originalTitle": "نسور الجمهورية",
+        "releaseDate": "2025-09-19",
+        "runtimeMin": 128,
+        "countries": [
+          "Sweden",
+          "France",
+          "Denmark",
+          "Finland",
+          "Germany",
+          "Turkey"
+        ],
+        "directors": [
+          "Tarik Saleh"
+        ],
+        "genres": [
+          "Thriller",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt30781967"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Sound of Falling",
+      "original_title": "In die Sonne schauen",
+      "director": "Mascha Schilinski",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1221061,
+        "title": "Sound of Falling",
+        "originalTitle": "In die Sonne schauen",
+        "releaseDate": "2025-08-28",
+        "runtimeMin": 148,
+        "countries": [
+          "Germany"
+        ],
+        "directors": [
+          "Mascha Schilinski"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt28690468"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Romería",
+      "original_title": "",
+      "director": "Carla Simón",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1182861,
+        "title": "Romería",
+        "originalTitle": "Romería",
+        "releaseDate": "2025-09-05",
+        "runtimeMin": 112,
+        "countries": [
+          "Spain",
+          "Germany"
+        ],
+        "directors": [
+          "Carla Simón"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32538648"
+      }
+    },
+    {
+      "festival": "Cannes",
+      "edition": "2025",
+      "title": "Sentimental Value",
+      "original_title": "Affeksjonsverdi",
+      "director": "Joachim Trier",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1124566,
+        "title": "Sentimental Value",
+        "originalTitle": "Affeksjonsverdi",
+        "releaseDate": "2025-08-20",
+        "runtimeMin": 133,
+        "countries": [
+          "Turkey",
+          "Norway",
+          "France",
+          "Denmark",
+          "Sweden",
+          "Germany",
+          "United Kingdom"
+        ],
+        "directors": [
+          "Joachim Trier"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt27714581"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "La Grazia",
+      "original_title": "",
+      "director": "Paolo Sorrentino",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1397364,
+        "title": "La Grazia",
+        "originalTitle": "La grazia",
+        "releaseDate": "2025-12-05",
+        "runtimeMin": 133,
+        "countries": [
+          "Italy"
+        ],
+        "directors": [
+          "Paolo Sorrentino"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34886821"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "The Wizard of the Kremlin",
+      "original_title": "Le Mage du Kremlin",
+      "director": "Olivier Assayas",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1291659,
+        "title": "The Wizard of the Kremlin",
+        "originalTitle": "Le Mage du Kremlin",
+        "releaseDate": "2026-01-21",
+        "runtimeMin": 136,
+        "countries": [
+          "France",
+          "United Kingdom",
+          "United States"
+        ],
+        "directors": [
+          "Olivier Assayas"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32386654"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Jay Kelly",
+      "original_title": "",
+      "director": "Noah Baumbach",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1069905,
+        "title": "Jay Kelly",
+        "originalTitle": "Jay Kelly",
+        "releaseDate": "2025-11-14",
+        "runtimeMin": 132,
+        "countries": [
+          "United States",
+          "United Kingdom"
+        ],
+        "directors": [
+          "Noah Baumbach"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt30446847"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "The Voice of Hind Rajab",
+      "original_title": "",
+      "director": "Kaouther Ben Hania",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1480382,
+        "title": "The Voice of Hind Rajab",
+        "originalTitle": "صوت هند رجب",
+        "releaseDate": "2025-09-10",
+        "runtimeMin": 89,
+        "countries": [
+          "France",
+          "Tunisia",
+          "United States",
+          "United Kingdom",
+          "Cyprus",
+          "Saudi Arabia",
+          "Italy",
+          "Netherlands",
+          "Palestinian Territories"
+        ],
+        "directors": [
+          "Kaouther Ben Hania"
+        ],
+        "genres": [
+          "Drama",
+          "History"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36943034"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "A House of Dynamite",
+      "original_title": "",
+      "director": "Kathryn Bigelow",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1290159,
+        "title": "A House of Dynamite",
+        "originalTitle": "A House of Dynamite",
+        "releaseDate": "2025-10-02",
+        "runtimeMin": 112,
+        "countries": [
+          "United States"
+        ],
+        "directors": [
+          "Kathryn Bigelow"
+        ],
+        "genres": [
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32376165"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "The Sun Rises on Us All",
+      "original_title": "Ri gua zhong tian",
+      "director": "Cai Shangjun",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1329673,
+        "title": "The Sun Rises on Us All",
+        "originalTitle": "日掛中天",
+        "releaseDate": "2025-11-07",
+        "runtimeMin": 131,
+        "countries": [
+          "China"
+        ],
+        "directors": [
+          "Cai Shangjun"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32907482"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Frankenstein",
+      "original_title": "",
+      "director": "Guillermo del Toro",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1062722,
+        "title": "Frankenstein",
+        "originalTitle": "Frankenstein",
+        "releaseDate": "2025-10-17",
+        "runtimeMin": 150,
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "directors": [
+          "Guillermo del Toro"
+        ],
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Horror"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt1312221"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Elisa",
+      "original_title": "",
+      "director": "Leonardo Di Costanzo",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1438959,
+        "title": "Elisa",
+        "originalTitle": "Elisa",
+        "releaseDate": "2025-09-05",
+        "runtimeMin": 105,
+        "countries": [
+          "Italy",
+          "Switzerland"
+        ],
+        "directors": [
+          "Leonardo Di Costanzo"
+        ],
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37660578"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "At Work",
+      "original_title": "À pied d'œuvre",
+      "director": "Valérie Donzelli",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1430820,
+        "title": "At Work",
+        "originalTitle": "À pied d’œuvre",
+        "releaseDate": "2026-02-04",
+        "runtimeMin": 92,
+        "countries": [
+          "France"
+        ],
+        "directors": [
+          "Valérie Donzelli"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37660587"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Silent Friend",
+      "original_title": "",
+      "director": "Ildikó Enyedi",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1168719,
+        "title": "Silent Friend",
+        "originalTitle": "Silent Friend",
+        "releaseDate": "2026-01-15",
+        "runtimeMin": 147,
+        "countries": [
+          "France",
+          "Germany",
+          "Hungary",
+          "China",
+          "Belgium"
+        ],
+        "directors": [
+          "Ildikó Enyedi"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt27811632"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "The Testament of Ann Lee",
+      "original_title": "",
+      "director": "Mona Fastvold",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1401281,
+        "title": "The Testament of Ann Lee",
+        "originalTitle": "The Testament of Ann Lee",
+        "releaseDate": "2025-12-25",
+        "runtimeMin": 137,
+        "countries": [
+          "United States",
+          "United Kingdom",
+          "Sweden",
+          "Cyprus",
+          "Hungary"
+        ],
+        "directors": [
+          "Mona Fastvold"
+        ],
+        "genres": [
+          "History",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34819091"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Father Mother Sister Brother",
+      "original_title": "",
+      "director": "Jim Jarmusch",
+      "winner": true,
+      "match": "high",
+      "tmdb": {
+        "id": 1159206,
+        "title": "Father Mother Sister Brother",
+        "originalTitle": "Father Mother Sister Brother",
+        "releaseDate": "2025-12-01",
+        "runtimeMin": 111,
+        "countries": [
+          "United States",
+          "France",
+          "Ireland",
+          "Italy",
+          "Germany",
+          "United Kingdom"
+        ],
+        "directors": [
+          "Jim Jarmusch"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31189315"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Bugonia",
+      "original_title": "",
+      "director": "Yorgos Lanthimos",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 701387,
+        "title": "Bugonia",
+        "originalTitle": "Bugonia",
+        "releaseDate": "2025-10-23",
+        "runtimeMin": 119,
+        "countries": [
+          "Ireland",
+          "South Korea",
+          "United States",
+          "Canada"
+        ],
+        "directors": [
+          "Yorgos Lanthimos"
+        ],
+        "genres": [
+          "Science Fiction",
+          "Thriller",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt12300742"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Duse",
+      "original_title": "",
+      "director": "Pietro Marcello",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1291202,
+        "title": "Duse",
+        "originalTitle": "Duse",
+        "releaseDate": "2025-09-11",
+        "runtimeMin": 122,
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "directors": [
+          "Pietro Marcello"
+        ],
+        "genres": [
+          "Drama",
+          "History"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31415482"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Un film fatto per bene",
+      "original_title": "",
+      "director": "Franco Maresco",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1276271,
+        "title": "Bravo Bene!",
+        "originalTitle": "Un film fatto per Bene",
+        "releaseDate": "2025-09-05",
+        "runtimeMin": 100,
+        "countries": [
+          "Italy"
+        ],
+        "directors": [
+          "Franco Maresco"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt30874362"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Orphan",
+      "original_title": "Árva",
+      "director": "László Nemes",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 803208,
+        "title": "Orphan",
+        "originalTitle": "Árva",
+        "releaseDate": "2025-10-23",
+        "runtimeMin": 132,
+        "countries": [
+          "France",
+          "Germany",
+          "Hungary",
+          "United Kingdom",
+          "Cyprus"
+        ],
+        "directors": [
+          "László Nemes"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31065630"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "The Stranger",
+      "original_title": "L'Étranger",
+      "director": "François Ozon",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1429348,
+        "title": "The Stranger",
+        "originalTitle": "L'Étranger",
+        "releaseDate": "2025-10-29",
+        "runtimeMin": 122,
+        "countries": [
+          "France",
+          "Belgium",
+          "Morocco"
+        ],
+        "directors": [
+          "François Ozon"
+        ],
+        "genres": [
+          "Drama",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36243564"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "No Other Choice",
+      "original_title": "Eojjeol suga eopda",
+      "director": "Park Chan-wook",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 639988,
+        "title": "No Other Choice",
+        "originalTitle": "어쩔수가없다",
+        "releaseDate": "2025-09-24",
+        "runtimeMin": 139,
+        "countries": [
+          "South Korea",
+          "France"
+        ],
+        "directors": [
+          "Park Chan-wook"
+        ],
+        "genres": [
+          "Comedy",
+          "Crime",
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt1527793"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Below the Clouds",
+      "original_title": "Sotto le nuvole",
+      "director": "Gianfranco Rosi",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1457188,
+        "title": "Pompei: Below the Clouds",
+        "originalTitle": "Sotto le nuvole",
+        "releaseDate": "2025-09-18",
+        "runtimeMin": 114,
+        "countries": [
+          "Italy",
+          "France"
+        ],
+        "directors": [
+          "Gianfranco Rosi"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt36874833"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "The Smashing Machine",
+      "original_title": "",
+      "director": "Benny Safdie",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 760329,
+        "title": "The Smashing Machine",
+        "originalTitle": "The Smashing Machine",
+        "releaseDate": "2025-10-01",
+        "runtimeMin": 123,
+        "countries": [
+          "United States"
+        ],
+        "directors": [
+          "Benny Safdie"
+        ],
+        "genres": [
+          "Drama",
+          "History",
+          "Action"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt11214558"
+      }
+    },
+    {
+      "festival": "Venice",
+      "edition": "2025",
+      "title": "Girl",
+      "original_title": "Nühai",
+      "director": "Shu Qi",
+      "winner": false,
+      "match": "low",
+      "tmdb": {
+        "id": 1280450,
+        "title": "Stolen Girl",
+        "originalTitle": "Stolen Girl",
+        "releaseDate": "2025-09-04",
+        "runtimeMin": 110,
+        "countries": [
+          "United Kingdom",
+          "United States"
+        ],
+        "directors": [
+          "James Kent"
+        ],
+        "genres": [
+          "Thriller",
+          "Action",
+          "Adventure"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt4682810"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Ari",
+      "original_title": "",
+      "director": "Léonor Serraille",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1256192,
+        "title": "Ari",
+        "originalTitle": "27 ans et demi",
+        "releaseDate": "2026-12-02",
+        "runtimeMin": 88,
+        "countries": [
+          "France",
+          "Belgium"
+        ],
+        "directors": [
+          "Léonor Serraille"
+        ],
+        "genres": [
+          "Drama",
+          "TV Movie"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31869782"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Blue Moon",
+      "original_title": "",
+      "director": "Richard Linklater",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1299655,
+        "title": "Blue Moon",
+        "originalTitle": "Blue Moon",
+        "releaseDate": "2025-10-17",
+        "runtimeMin": 101,
+        "countries": [
+          "Ireland",
+          "United States"
+        ],
+        "directors": [
+          "Richard Linklater"
+        ],
+        "genres": [
+          "History",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32536315"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "The Safe House",
+      "original_title": "La cache",
+      "director": "Lionel Baier",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1266809,
+        "title": "The Safe House",
+        "originalTitle": "La Cache",
+        "releaseDate": "2025-03-19",
+        "runtimeMin": 90,
+        "countries": [
+          "France",
+          "Luxembourg",
+          "Switzerland"
+        ],
+        "directors": [
+          "Lionel Baier"
+        ],
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31566788"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Dreams",
+      "original_title": "",
+      "director": "Michel Franco",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1134463,
+        "title": "Dreams",
+        "originalTitle": "Dreams: Sueños",
+        "releaseDate": "2025-07-10",
+        "runtimeMin": 98,
+        "countries": [
+          "Mexico",
+          "United States",
+          "United Kingdom"
+        ],
+        "directors": [
+          "Michel Franco"
+        ],
+        "genres": [
+          "Romance",
+          "Thriller",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31710990"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Dreams (Sex Love)",
+      "original_title": "Drømmer",
+      "director": "Dag Johan Haugerud",
+      "winner": true,
+      "match": "high",
+      "tmdb": {
+        "id": 1228682,
+        "title": "Dreams",
+        "originalTitle": "Drømmer",
+        "releaseDate": "2024-10-04",
+        "runtimeMin": 111,
+        "countries": [
+          "Norway"
+        ],
+        "directors": [
+          "Dag Johan Haugerud"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt30810787"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "What Does That Nature Say to You",
+      "original_title": "Geu jayeoni nege mworago hani",
+      "director": "Hong Sangsoo",
+      "winner": false,
+      "match": "low",
+      "tmdb": {
+        "id": 1418849,
+        "title": "What Does That Nature Say to You",
+        "originalTitle": "그 자연이 네게 뭐라고 하니",
+        "releaseDate": "2025-05-14",
+        "runtimeMin": 109,
+        "countries": [
+          "South Korea"
+        ],
+        "directors": [
+          "Hong Sang-soo"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35499025"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Hot Milk",
+      "original_title": "",
+      "director": "Rebecca Lenkiewicz",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 933490,
+        "title": "Hot Milk",
+        "originalTitle": "Hot Milk",
+        "releaseDate": "2025-05-28",
+        "runtimeMin": 93,
+        "countries": [
+          "United Kingdom",
+          "Greece",
+          "Australia"
+        ],
+        "directors": [
+          "Rebecca Lenkiewicz"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt17538632"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "If I Had Legs I'd Kick You",
+      "original_title": "",
+      "director": "Mary Bronstein",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1160360,
+        "title": "If I Had Legs I'd Kick You",
+        "originalTitle": "If I Had Legs I'd Kick You",
+        "releaseDate": "2025-10-10",
+        "runtimeMin": 113,
+        "countries": [
+          "United States"
+        ],
+        "directors": [
+          "Mary Bronstein"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt18382850"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Kontinental '25",
+      "original_title": "",
+      "director": "Radu Jude",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1410189,
+        "title": "Kontinental '25",
+        "originalTitle": "Kontinental '25",
+        "releaseDate": "2025-06-20",
+        "runtimeMin": 109,
+        "countries": [
+          "Romania",
+          "Brazil",
+          "Switzerland",
+          "United Kingdom",
+          "Luxembourg"
+        ],
+        "directors": [
+          "Radu Jude"
+        ],
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35492581"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "The Message",
+      "original_title": "El mensaje",
+      "director": "Iván Fund",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1339361,
+        "title": "The Message",
+        "originalTitle": "El mensaje",
+        "releaseDate": "2025-07-03",
+        "runtimeMin": 91,
+        "countries": [
+          "Argentina",
+          "Spain",
+          "Uruguay"
+        ],
+        "directors": [
+          "Iván Fund"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35499146"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Mother's Baby",
+      "original_title": "",
+      "director": "Johanna Moder",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1421148,
+        "title": "Mother's Baby",
+        "originalTitle": "Mother's Baby",
+        "releaseDate": "2025-09-18",
+        "runtimeMin": 108,
+        "countries": [
+          "Austria",
+          "Switzerland",
+          "Germany"
+        ],
+        "directors": [
+          "Johanna Moder"
+        ],
+        "genres": [
+          "Thriller",
+          "Horror"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt26757241"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Reflection in a Dead Diamond",
+      "original_title": "Reflet dans un diamant mort",
+      "director": "Hélène Cattet; Bruno Forzani",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1013446,
+        "title": "Reflection in a Dead Diamond",
+        "originalTitle": "Reflet dans un diamant mort",
+        "releaseDate": "2025-06-25",
+        "runtimeMin": 87,
+        "countries": [
+          "Belgium",
+          "France",
+          "Italy",
+          "Luxembourg"
+        ],
+        "directors": [
+          "Hélène Cattet",
+          "Bruno Forzani"
+        ],
+        "genres": [
+          "Action",
+          "Thriller",
+          "Mystery"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32263401"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Living the Land",
+      "original_title": "Sheng xi zhi di",
+      "director": "Huo Meng",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1421153,
+        "title": "Living the Land",
+        "originalTitle": "生息之地",
+        "releaseDate": "2025-12-24",
+        "runtimeMin": 132,
+        "countries": [
+          "China"
+        ],
+        "directors": [
+          "Huo Meng"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31079597"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Timestamp",
+      "original_title": "Strichka chasu",
+      "director": "Kateryna Gornostai",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1421157,
+        "title": "Timestamp",
+        "originalTitle": "Стрічка часу",
+        "releaseDate": "2025-09-10",
+        "runtimeMin": 125,
+        "countries": [
+          "Ukraine",
+          "Luxembourg",
+          "Netherlands",
+          "France"
+        ],
+        "directors": [
+          "Kateryna Gornostai"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt35499036"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "The Ice Tower",
+      "original_title": "La Tour de Glace",
+      "director": "Lucile Hadžihalilović",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1143440,
+        "title": "The Ice Tower",
+        "originalTitle": "La Tour de glace",
+        "releaseDate": "2025-09-17",
+        "runtimeMin": 118,
+        "countries": [
+          "France",
+          "Germany"
+        ],
+        "directors": [
+          "Lucile Hadžihalilović"
+        ],
+        "genres": [
+          "Fantasy",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt28171985"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "The Blue Trail",
+      "original_title": "O último azul",
+      "director": "Gabriel Mascaro",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1172265,
+        "title": "The Blue Trail",
+        "originalTitle": "O Último Azul",
+        "releaseDate": "2025-08-28",
+        "runtimeMin": 86,
+        "countries": [
+          "Brazil",
+          "Mexico",
+          "Chile",
+          "Netherlands"
+        ],
+        "directors": [
+          "Gabriel Mascaro"
+        ],
+        "genres": [
+          "Drama",
+          "Adventure",
+          "Science Fiction"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35340614"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "What Marielle Knows",
+      "original_title": "Was Marielle weiß",
+      "director": "Frédéric Hambalek",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1416893,
+        "title": "What Marielle Knows",
+        "originalTitle": "Was Marielle weiß",
+        "releaseDate": "2025-04-17",
+        "runtimeMin": 86,
+        "countries": [
+          "Germany"
+        ],
+        "directors": [
+          "Frédéric Hambalek"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy",
+          "Fantasy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35500283"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Girls on Wire",
+      "original_title": "Xiang fei de nv hai",
+      "director": "Vivian Qu",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1275332,
+        "title": "Girls on Wire",
+        "originalTitle": "想飞的女孩",
+        "releaseDate": "2025-03-08",
+        "runtimeMin": 115,
+        "countries": [
+          "China"
+        ],
+        "directors": [
+          "Vivian Qu"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32120173"
+      }
+    },
+    {
+      "festival": "Berlin",
+      "edition": "2025",
+      "title": "Yunan",
+      "original_title": "",
+      "director": "Ameer Fakher Eldin",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1189738,
+        "title": "Yunan",
+        "originalTitle": "Yunan",
+        "releaseDate": "2025-11-13",
+        "runtimeMin": 125,
+        "countries": [
+          "Canada",
+          "France",
+          "Germany",
+          "Italy",
+          "Jordan",
+          "Palestinian Territories",
+          "Qatar"
+        ],
+        "directors": [
+          "Ameer Fakher Eldin"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt24022322"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "27 Nights",
+      "original_title": "27 noches",
+      "director": "Daniel Hendler",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1327769,
+        "title": "27 Nights",
+        "originalTitle": "27 noches",
+        "releaseDate": "2025-09-19",
+        "runtimeMin": 108,
+        "countries": [
+          "Argentina"
+        ],
+        "directors": [
+          "Daniel Hendler"
+        ],
+        "genres": [
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt38095263"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Ballad of a Small Player",
+      "original_title": "",
+      "director": "Edward Berger",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1272166,
+        "title": "Ballad of a Small Player",
+        "originalTitle": "Ballad of a Small Player",
+        "releaseDate": "2025-10-15",
+        "runtimeMin": 101,
+        "countries": [
+          "Germany",
+          "United Kingdom"
+        ],
+        "directors": [
+          "Edward Berger"
+        ],
+        "genres": [
+          "Crime",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32063098"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Belén",
+      "original_title": "",
+      "director": "Dolores Fonzi",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1301844,
+        "title": "Belén",
+        "originalTitle": "Belén",
+        "releaseDate": "2025-09-18",
+        "runtimeMin": 108,
+        "countries": [
+          "Argentina",
+          "United States"
+        ],
+        "directors": [
+          "Dolores Fonzi"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37531036"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "The Currents",
+      "original_title": "Las corrientes",
+      "director": "Milagros Mumenthaler",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1031084,
+        "title": "The Currents",
+        "originalTitle": "Las corrientes",
+        "releaseDate": "2025-11-13",
+        "runtimeMin": 104,
+        "countries": [
+          "Argentina",
+          "Switzerland"
+        ],
+        "directors": [
+          "Milagros Mumenthaler"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35746682"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Couture",
+      "original_title": "",
+      "director": "Alice Winocour",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1390382,
+        "title": "Couture",
+        "originalTitle": "Coutures",
+        "releaseDate": "2026-02-18",
+        "runtimeMin": 104,
+        "countries": [
+          "France",
+          "United States"
+        ],
+        "directors": [
+          "Alice Winocour"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34688195"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "The Fence",
+      "original_title": "Le Cri des gardes",
+      "director": "Claire Denis",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1254800,
+        "title": "The Fence",
+        "originalTitle": "Le Cri des gardes",
+        "releaseDate": "2026-04-08",
+        "runtimeMin": 107,
+        "countries": [
+          "France",
+          "United States"
+        ],
+        "directors": [
+          "Claire Denis"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt33837526"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Two Pianos",
+      "original_title": "Deux pianos",
+      "director": "Arnaud Desplechin",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1331349,
+        "title": "Two Pianos",
+        "originalTitle": "Deux Pianos",
+        "releaseDate": "2025-10-15",
+        "runtimeMin": 115,
+        "countries": [
+          "France",
+          "Turkey"
+        ],
+        "directors": [
+          "Arnaud Desplechin"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Music"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt33518607"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Sundays",
+      "original_title": "Los domingos",
+      "director": "Alauda Ruiz de Azúa",
+      "winner": true,
+      "match": "high",
+      "tmdb": {
+        "id": 1443576,
+        "title": "Sundays",
+        "originalTitle": "Los domingos",
+        "releaseDate": "2025-10-17",
+        "runtimeMin": 112,
+        "countries": [
+          "Spain",
+          "France"
+        ],
+        "directors": [
+          "Alauda Ruiz de Azúa"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35513027"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Franz",
+      "original_title": "",
+      "director": "Agnieszka Holland",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1157322,
+        "title": "Franz",
+        "originalTitle": "Franz",
+        "releaseDate": "2025-09-25",
+        "runtimeMin": 127,
+        "countries": [
+          "Czech Republic",
+          "Poland",
+          "Germany",
+          "France"
+        ],
+        "directors": [
+          "Agnieszka Holland"
+        ],
+        "genres": [
+          "Drama",
+          "History"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt17070412"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Good Valley Stories",
+      "original_title": "Historias del buen valle",
+      "director": "José Luis Guerin",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1457842,
+        "title": "Good Valley Stories",
+        "originalTitle": "Historias del buen valle",
+        "releaseDate": "2025-12-17",
+        "runtimeMin": 125,
+        "countries": [
+          "France",
+          "Spain"
+        ],
+        "directors": [
+          "José Luis Guerín"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt37676219"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Her Heart Beats in Its Cage",
+      "original_title": "Jianyu laide mama",
+      "director": "Qin Xiaoyu",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1532474,
+        "title": "Her Heart Beats in its Cage",
+        "originalTitle": "监狱来的妈妈",
+        "releaseDate": "2025-09-24",
+        "runtimeMin": 86,
+        "countries": [
+          "China"
+        ],
+        "directors": [
+          "Qin Xiaoyu"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37982638"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Maspalomas",
+      "original_title": "",
+      "director": "Jose Mari Goenaga; Aitor Arregi",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1400214,
+        "title": "Maspalomas",
+        "originalTitle": "Maspalomas",
+        "releaseDate": "2025-09-26",
+        "runtimeMin": 115,
+        "countries": [
+          "Spain"
+        ],
+        "directors": [
+          "Aitor Arregi",
+          "Jose Mari Goenaga"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34945265"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Nuremberg",
+      "original_title": "",
+      "director": "James Vanderbilt",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1214931,
+        "title": "Nuremberg",
+        "originalTitle": "Nuremberg",
+        "releaseDate": "2025-11-06",
+        "runtimeMin": 149,
+        "countries": [
+          "United States",
+          "Hungary"
+        ],
+        "directors": [
+          "James Vanderbilt"
+        ],
+        "genres": [
+          "History",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt29567915"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "SAI: Disaster",
+      "original_title": "SAI",
+      "director": "Yutaro Seki; Kentaro Hirase",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1521352,
+        "title": "Sai: Disaster",
+        "originalTitle": "災 劇場版",
+        "releaseDate": "2026-02-20",
+        "runtimeMin": 128,
+        "countries": [
+          "Japan"
+        ],
+        "directors": [
+          "Yutaro Seki",
+          "Kentaro Hirase"
+        ],
+        "genres": [
+          "Drama",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt38681496"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Six Days in Spring",
+      "original_title": "Six jours ce printemps-là",
+      "director": "Joachim Lafosse",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1154728,
+        "title": "Six Days in Spring",
+        "originalTitle": "Six jours, ce printemps-là",
+        "releaseDate": "2025-11-12",
+        "runtimeMin": 94,
+        "countries": [
+          "Belgium",
+          "France",
+          "Luxembourg"
+        ],
+        "directors": [
+          "Joachim Lafosse"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37964037"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Los Tigres",
+      "original_title": "",
+      "director": "Alberto Rodríguez",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1464374,
+        "title": "The Tigers",
+        "originalTitle": "Los Tigres",
+        "releaseDate": "2025-10-31",
+        "runtimeMin": 109,
+        "countries": [
+          "Spain",
+          "France"
+        ],
+        "directors": [
+          "Alberto Rodríguez"
+        ],
+        "genres": [
+          "Thriller",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31450976"
+      }
+    },
+    {
+      "festival": "San Sebastián",
+      "edition": "2025",
+      "title": "Ungrateful Beings",
+      "original_title": "",
+      "director": "Olmo Omerzu",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1532470,
+        "title": "Ungrateful Beings",
+        "originalTitle": "Nevděčné bytosti",
+        "releaseDate": "2026-03-26",
+        "runtimeMin": 110,
+        "countries": [
+          "Czech Republic",
+          "Poland",
+          "Slovenia",
+          "Croatia"
+        ],
+        "directors": [
+          "Olmo Omerzu"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37964046"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Desire Lines",
+      "original_title": "Linije želje",
+      "director": "Dane Komljen",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1268429,
+        "title": "Desire Lines",
+        "originalTitle": "Linije želje",
+        "releaseDate": "2025-08-12",
+        "runtimeMin": 107,
+        "countries": [
+          "Bosnia & Herzegovina",
+          "Croatia",
+          "Netherlands",
+          "Serbia",
+          "Germany"
+        ],
+        "directors": [
+          "Dane Komljen"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt33303433"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Donkey Days",
+      "original_title": "",
+      "director": "Rosanne Pel",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1510304,
+        "title": "Donkey Days",
+        "originalTitle": "Donkey Days",
+        "releaseDate": "2026-05-07",
+        "runtimeMin": 108,
+        "countries": [
+          "Netherlands",
+          "Germany"
+        ],
+        "directors": [
+          "Rosanne Pel"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35582469"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Dracula",
+      "original_title": "",
+      "director": "Radu Jude",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1323409,
+        "title": "Dracula",
+        "originalTitle": "Dracula",
+        "releaseDate": "2025-10-15",
+        "runtimeMin": 170,
+        "countries": [
+          "Romania",
+          "Austria",
+          "Switzerland",
+          "Luxembourg",
+          "Brazil",
+          "United Kingdom"
+        ],
+        "directors": [
+          "Radu Jude"
+        ],
+        "genres": [
+          "Science Fiction",
+          "Comedy",
+          "Horror"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32448239"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Dry Leaf",
+      "original_title": "",
+      "director": "Alexandre Koberidze",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1057888,
+        "title": "Dry Leaf",
+        "originalTitle": "ხმელი ფოთოლი",
+        "releaseDate": "2026-02-26",
+        "runtimeMin": 186,
+        "countries": [
+          "Germany",
+          "Georgia"
+        ],
+        "directors": [
+          "Alexandre Koberidze"
+        ],
+        "genres": [
+          "Drama",
+          "Fantasy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37537636"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "God Will Not Help",
+      "original_title": "Bog neće pomoći",
+      "director": "Hana Jušić",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1457734,
+        "title": "God Will Not Help",
+        "originalTitle": "Bog neće pomoći",
+        "releaseDate": "2025-11-27",
+        "runtimeMin": 137,
+        "countries": [
+          "Croatia",
+          "Italy",
+          "France",
+          "Greece",
+          "Slovenia",
+          "Romania"
+        ],
+        "directors": [
+          "Hana Jušić"
+        ],
+        "genres": [
+          "Drama",
+          "Thriller",
+          "Romance",
+          "Mystery"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37537475"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "The Lake",
+      "original_title": "Le Lac",
+      "director": "Fabrice Aragno",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 846580,
+        "title": "Le Lac",
+        "originalTitle": "Le Lac",
+        "releaseDate": "2026-03-25",
+        "runtimeMin": 75,
+        "countries": [
+          "Switzerland"
+        ],
+        "directors": [
+          "Fabrice Aragno"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt28696867"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Mare's Nest",
+      "original_title": "",
+      "director": "Ben Rivers",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1510310,
+        "title": "Mare's Nest",
+        "originalTitle": "Mare's Nest",
+        "releaseDate": "2026-06-04",
+        "runtimeMin": 98,
+        "countries": [
+          "United Kingdom",
+          "France",
+          "Canada",
+          "Italy"
+        ],
+        "directors": [
+          "Ben Rivers"
+        ],
+        "genres": [
+          "Science Fiction",
+          "Drama",
+          "Fantasy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37537649"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Mektoub My Love: Canto Due",
+      "original_title": "",
+      "director": "Abdellatif Kechiche",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 661568,
+        "title": "Mektoub, My Love: Canto Due",
+        "originalTitle": "Mektoub, My Love: Canto Due",
+        "releaseDate": "2025-12-03",
+        "runtimeMin": 139,
+        "countries": [
+          "France"
+        ],
+        "directors": [
+          "Abdellatif Kechiche"
+        ],
+        "genres": [
+          "Romance",
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt21811188"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Mosquitoes",
+      "original_title": "Le Bambini",
+      "director": "Valentina Bertani; Nicole Bertani",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1510300,
+        "title": "Mosquitoes",
+        "originalTitle": "Le bambine",
+        "releaseDate": "2026-06-11",
+        "runtimeMin": 105,
+        "countries": [
+          "Italy",
+          "Switzerland",
+          "France",
+          "Belgium"
+        ],
+        "directors": [
+          "Nicole Bertani",
+          "Valentina Bertani"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34425024"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Phantoms of July",
+      "original_title": "Sehnsucht in Sangerhausen",
+      "director": "Julian Radlmaier",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1426965,
+        "title": "Phantoms of July",
+        "originalTitle": "Sehnsucht in Sangerhausen",
+        "releaseDate": "2025-11-27",
+        "runtimeMin": 90,
+        "countries": [
+          "Germany"
+        ],
+        "directors": [
+          "Julian Radlmaier"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34728348"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "The Seasons",
+      "original_title": "As Estações",
+      "director": "Maureen Fazendeiro",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1042910,
+        "title": "The Seasons",
+        "originalTitle": "As Estações",
+        "releaseDate": "2025-11-27",
+        "runtimeMin": 82,
+        "countries": [
+          "Portugal",
+          "France",
+          "Spain",
+          "Austria"
+        ],
+        "directors": [
+          "Maureen Fazendeiro"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt21257788"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Solomamma",
+      "original_title": "",
+      "director": "Janicke Askevold",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1471537,
+        "title": "Solomamma",
+        "originalTitle": "Solomamma",
+        "releaseDate": "2025-11-07",
+        "runtimeMin": 99,
+        "countries": [
+          "Norway",
+          "Finland",
+          "Latvia",
+          "Lithuania",
+          "Denmark"
+        ],
+        "directors": [
+          "Janicke Askevold"
+        ],
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35485652"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Sorella di clausura",
+      "original_title": "",
+      "director": "Ivana Mladenović",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1510305,
+        "title": "Cloistered Sister",
+        "originalTitle": "Sorella di Clausura",
+        "releaseDate": "2025-08-13",
+        "runtimeMin": 107,
+        "countries": [
+          "Romania",
+          "Serbia",
+          "Spain",
+          "Italy"
+        ],
+        "directors": [
+          "Ivana Mladenović"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt29315945"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Tales of the Wounded Land",
+      "original_title": "",
+      "director": "Abbas Fahdel",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1510307,
+        "title": "Tales of the Wounded Land",
+        "originalTitle": "Tales of the Wounded Land",
+        "releaseDate": "2025-08-14",
+        "runtimeMin": 120,
+        "countries": [
+          "Lebanon"
+        ],
+        "directors": [
+          "Abbas Fahdel"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt37540821"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "Two Seasons Two Strangers",
+      "original_title": "Tabi to hibi",
+      "director": "Sho Miyake",
+      "winner": true,
+      "match": "high",
+      "tmdb": {
+        "id": 1462735,
+        "title": "Two Seasons, Two Strangers",
+        "originalTitle": "旅と日々",
+        "releaseDate": "2025-11-07",
+        "runtimeMin": 89,
+        "countries": [
+          "Japan"
+        ],
+        "directors": [
+          "Sho Miyake"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37538491"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "White Snail",
+      "original_title": "",
+      "director": "Elsa Kremser; Levin Peter",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1318811,
+        "title": "White Snail",
+        "originalTitle": "White Snail",
+        "releaseDate": "2026-01-23",
+        "runtimeMin": 115,
+        "countries": [
+          "Austria",
+          "Germany"
+        ],
+        "directors": [
+          "Elsa Kremser",
+          "Levin Peter"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36558094"
+      }
+    },
+    {
+      "festival": "Locarno",
+      "edition": "2025",
+      "title": "With Hasan in Gaza",
+      "original_title": "",
+      "director": "Kamal Aljafari",
+      "winner": false,
+      "match": "high",
+      "tmdb": {
+        "id": 1510306,
+        "title": "With Hasan in Gaza",
+        "originalTitle": "Mit Hasan in Gaza",
+        "releaseDate": "2026-03-26",
+        "runtimeMin": 106,
+        "countries": [
+          "Germany"
+        ],
+        "directors": [
+          "Kamal Aljafari"
+        ],
+        "genres": [
+          "Documentary",
+          "War"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt37538502"
+      }
+    }
+  ]
+}
