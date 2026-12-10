@@ -1,13 +1,12 @@
 import { Suspense } from "react";
 import { Explorer } from "@/components/Explorer";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 
 export default function Home() {
   return (
     <>
-      <header className="mx-auto flex w-full max-w-5xl items-center justify-between px-6 py-6">
-        <span className="font-display text-lg font-semibold tracking-tight">filmlab</span>
-        <span className="text-sm text-ink-soft">Prototype in progress</span>
-      </header>
+      <SiteHeader />
 
       <div className="mx-auto w-full max-w-5xl px-6 pt-6 pb-10 sm:pt-10">
         <h1 className="font-display max-w-2xl text-4xl font-medium leading-[1.1] tracking-tight sm:text-5xl">
@@ -25,9 +24,7 @@ export default function Home() {
         </Suspense>
       </main>
 
-      <footer className="mx-auto w-full max-w-5xl border-t border-rule px-6 py-5 text-sm text-ink-soft">
-        An interactive lab for comparing films by what you can see.
-      </footer>
+      <SiteFooter />
     </>
   );
 }

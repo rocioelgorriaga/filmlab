@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useMemo } from "react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import {
   CartesianGrid,
@@ -16,6 +17,7 @@ import { films } from "@/lib/data";
 import { DEFAULT_X, DEFAULT_Y, METRICS, getMetric, type Metric } from "@/lib/metrics";
 import type { Film, Festival } from "@/types/film";
 import { FilmStrip } from "./FilmStrip";
+import { rememberExplorerView } from "@/lib/explorer-view";
 
 // Categorical slots validated for scatter (all-pairs, colorblind-safe): max 3 hues.
 // Festivals (5) exceed that cap, so festival is a highlight filter, not a color.
@@ -100,6 +102,7 @@ export function Explorer() {
   const colorMode = COLOR_MODES.find((c) => c.key === params.get("color")) ?? COLOR_MODES[0];
   const festivalParam = params.get("festival");
   const festival = FESTIVALS.find((f) => f === festivalParam) ?? null;
+  const selected = films.find((f) => f.id === params.get("film")) ?? null;
 
   // View state lives in the URL so any view can be shared (PRD 4.3).
   const setParam = useCallback(
@@ -109,6 +112,7 @@ export function Explorer() {
       else next.set(key, value);
       const qs = next.toString();
       window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
+      rememberExplorerView(qs);
     },
     [params],
   );
@@ -142,7 +146,7 @@ export function Explorer() {
       </h2>
       <p className="mt-1 text-sm text-ink-soft">
         {shown} films{festival ? ` from ${festival}` : ""}
-        {missing > 0 ? `, ${missing} without data for these metrics` : ""}. Hover or tap a dot to see the film.
+        {missing > 0 ? `, ${missing} without data for these metrics` : ""}. Hover a dot to see the film; click or tap it to select it.
       </p>
 
       <div className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 text-sm sm:flex sm:flex-wrap sm:gap-x-5">
@@ -208,21 +212,33 @@ export function Explorer() {
             />
             {context.length > 0 && (
               <Scatter data={context} fill={CONTEXT_GRAY} isAnimationActive={false}
-                shape={(p: { cx?: number; cy?: number }) => (
-                  <Dot cx={p.cx} cy={p.cy} fill={CONTEXT_GRAY} fillOpacity={0.6} r={4} />
+                shape={(p: ShapeProps) => (
+                  <Dot cx={p.cx} cy={p.cy} fill={CONTEXT_GRAY} fillOpacity={0.6} r={4}
+                    selected={p.payload?.film.id === selected?.id}
+                    onSelect={() => p.payload && setParam("film", p.payload.film.id)} />
                 )} />
             )}
             {groups.map((g) => (
               <Scatter key={g.key} name={g.label} data={g.points} fill={g.color} isAnimationActive={false}
-                shape={(p: { cx?: number; cy?: number }) => (
-                  <Dot cx={p.cx} cy={p.cy} fill={g.color} r={5.5} />
+                shape={(p: ShapeProps) => (
+                  <Dot cx={p.cx} cy={p.cy} fill={g.color} r={5.5}
+                    selected={p.payload?.film.id === selected?.id}
+                    onSelect={() => p.payload && setParam("film", p.payload.film.id)} />
                 )} />
             ))}
           </ScatterChart>
         </ResponsiveContainer>
       </div>
+
+      {selected && <SelectedFilm film={selected} onClear={() => setParam("film", null)} />}
     </section>
   );
+}
+
+interface ShapeProps {
+  cx?: number;
+  cy?: number;
+  payload?: Point;
 }
 
 interface DotProps {
@@ -231,12 +247,44 @@ interface DotProps {
   fill: string;
   fillOpacity?: number;
   r?: number;
+  selected?: boolean;
+  onSelect: () => void;
 }
 
 // Dot with a thin white ring so overlapping films stay distinguishable.
-function Dot({ cx, cy, fill, fillOpacity = 1, r = 5 }: DotProps) {
+// The selected film gets a dark outer ring. Hit area is larger than the mark.
+function Dot({ cx, cy, fill, fillOpacity = 1, r = 5, selected = false, onSelect }: DotProps) {
   if (cx === undefined || cy === undefined) return null;
-  return <circle cx={cx} cy={cy} r={r} fill={fill} fillOpacity={fillOpacity} stroke="#ffffff" strokeWidth={1.5} />;
+  return (
+    <g onClick={onSelect} style={{ cursor: "pointer" }}>
+      <circle cx={cx} cy={cy} r={12} fill="transparent" />
+      {selected && <circle cx={cx} cy={cy} r={r + 4} fill="none" stroke="#14213d" strokeWidth={2} />}
+      <circle cx={cx} cy={cy} r={r} fill={fill} fillOpacity={selected ? 1 : fillOpacity} stroke="#ffffff" strokeWidth={1.5} />
+    </g>
+  );
+}
+
+function SelectedFilm({ film, onClear }: { film: Film; onClear: () => void }) {
+  return (
+    <div className="mt-4 flex flex-col gap-4 rounded-md border border-rule bg-white p-4 sm:flex-row sm:items-center">
+      <div className="min-w-0 flex-1">
+        <p className="font-medium text-ink">{film.title}</p>
+        <p className="text-sm text-ink-soft">
+          {film.director}, {film.country}. {film.festival} {film.edition}
+          {film.winner ? ", main prize winner" : ""}.
+        </p>
+        <FilmStrip segments={film.segments} className="mt-3 h-5" />
+      </div>
+      <div className="flex items-center gap-4 text-sm">
+        <Link href={`/film/${film.id}`} className="rounded-md bg-ink px-4 py-2 text-paper hover:opacity-90">
+          Open fingerprint
+        </Link>
+        <button type="button" onClick={onClear} className="text-ink-soft underline underline-offset-4 hover:text-ink">
+          Clear
+        </button>
+      </div>
+    </div>
+  );
 }
 
 function FilmTooltip({ active, payload, x, y }: TooltipContentProps & { x: Metric; y: Metric }) {

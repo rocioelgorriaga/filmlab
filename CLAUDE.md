@@ -1,7 +1,7 @@
 # filmlab
 
 Antes llamado Cine Data Lab. Proyecto de Vercel: `filmlab` (URL: filmlab-app.vercel.app).
-El repo de GitHub todavía se llama `cine-data-lab`.
+Repo de GitHub: `rocioelgorriaga/filmlab`.
 
 Laboratorio web de visualización de datos de cine (MVP). Plataforma en inglés.
 PRD completo: `docs/PRD-v1.1.md`.
@@ -31,6 +31,7 @@ Tareas chicas, una por vez. No agregar dependencias sin avisar.
 
 ## Visualización
 - Scatter: `src/components/Explorer.tsx`; métricas de ejes en `src/lib/metrics.ts` (clave corta = valor en la URL).
-- Estado en la URL: `x`, `y`, `color`, `festival`.
+- Estado en la URL: `x`, `y`, `color`, `festival`, `film` (película seleccionada).
+- Huella: `src/components/Fingerprint.tsx` (SVG propio), página `/film/[id]` generada estática para cada película.
 - Colores categóricos: máximo 3 en el scatter (validados para daltonismo): `#257de0`, `#f47230`, `#00b894`.
   Por eso Festival (5 valores) es un filtro que resalta, no un color. No agregar un 4.º color.
