@@ -57,7 +57,8 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
   const { id } = await props.params;
   const film = getFilm(id);
   if (!film) notFound();
-  const plotted = films.filter((f) => f.dataLevel !== "insufficient");
+  // Comparisons are against the same festival year.
+  const plotted = films.filter((f) => f.dataLevel !== "insufficient" && f.edition === film.edition);
 
   return (
     <>
@@ -83,7 +84,7 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
           <ul className="mt-4 flex flex-wrap gap-2">
             {film.awards.map((a) => (
               <li
-                key={a.prize}
+                key={`${a.prize}-${a.recipient ?? ""}`}
                 className={`rounded-full px-3 py-1 text-sm ${a.main ? "bg-ink text-paper" : "border border-rule bg-white text-ink"}`}
               >
                 {a.prize}
@@ -101,14 +102,14 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
             {film.dataLevel !== "insufficient" && <DownloadPaletteButton film={film} />}
           </div>
           {film.dataLevel === "insufficient" ? (
-            <p className="mt-2 max-w-2xl text-ink-soft">
+            <p className="mt-2 text-ink-soft">
               Not enough images of this film yet to compute a reliable palette
               {film.paletteSource ? ` (${film.paletteSource.images} found, 8 needed)` : ""}. It will be added
               to the chart once more stills are available.
             </p>
           ) : (
             <>
-              <p className="mt-1 max-w-2xl text-sm text-ink-soft">
+              <p className="mt-1 text-sm text-ink-soft">
                 The film&rsquo;s characteristic colors, weighted by how much of the image they cover and how vivid
                 they are. {sourceNote(film)}
               </p>
@@ -133,7 +134,7 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
           </h2>
           {film.segments ? (
             <>
-              <p className="mt-1 max-w-2xl text-sm text-ink-soft">
+              <p className="mt-1 text-sm text-ink-soft">
                 The film split into 48 equal parts: the characteristic color of each part, and how bright it is.
               </p>
               <div className="mt-4 rounded-md bg-white p-4 sm:p-6">
@@ -141,7 +142,7 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
               </div>
             </>
           ) : (
-            <p className="mt-2 max-w-2xl text-ink-soft">
+            <p className="mt-2 text-ink-soft">
               Coming later. The fingerprint and shot rhythm need the full film, analysed frame by frame.{" "}
               <Link href="/about" className="underline underline-offset-4 hover:text-ink">
                 How the data works
@@ -166,7 +167,7 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
                     <dd className="mt-1 text-2xl text-ink">{`${v}${unit}`}</dd>
                     {peers.length >= 5 && (
                       <dd className="mt-1 text-sm text-ink-soft">
-                        {compareLine(percentile(film, m.value), m.key)} Median of {peers.length} films:{" "}
+                        {compareLine(percentile(film, m.value), m.key)} Median of {peers.length} films ({film.edition}):{" "}
                         {competitionMedian(m.value, peers)}
                         {unit}.
                       </dd>

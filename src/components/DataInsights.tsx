@@ -7,7 +7,7 @@ import { Section } from "./Section";
 interface FamilyPart { key: string; label: string; pct: number; hex: string }
 
 // Findings computed from the data. Those with params configure the explorer (its state lives in the URL).
-export function DataInsights({ items, families }: { items: Insight[]; families: FamilyPart[] }) {
+export function DataInsights({ items, families, scope }: { items: Insight[]; families: FamilyPart[]; scope: string }) {
   function open(params: Record<string, string>) {
     const qs = new URLSearchParams(params).toString();
     window.history.replaceState(null, "", `?${qs}`);
@@ -18,7 +18,7 @@ export function DataInsights({ items, families }: { items: Insight[]; families: 
     <Section
       id="insights"
       title="What the data says"
-      intro="Patterns across the 2025 competitions. Read from still images: a tendency, not a verdict."
+      intro={`Patterns across the ${scope} competitions. Read from still images: a tendency, not a verdict.`}
     >
       <div className="rounded-md bg-white p-5">
         <p className="text-sm text-ink-soft">Share of all palettes by color family</p>

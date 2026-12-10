@@ -119,6 +119,8 @@ async function match(film) {
       countryCodes: (best.d.production_countries ?? []).map((c) => c.iso_3166_1),
       // Main country of origin (TMDB origin_country), shown first; production_countries has no meaningful order
       originCountryCodes: best.d.origin_country ?? [],
+      originalLanguage: best.d.original_language ?? null,
+      spokenLanguages: (best.d.spoken_languages ?? []).map((l) => l.english_name || l.name).filter(Boolean),
       directors: best.dirs,
       genres,
       format,

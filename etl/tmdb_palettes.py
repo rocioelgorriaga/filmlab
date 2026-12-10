@@ -67,7 +67,7 @@ def pick_backdrops(images: dict) -> list[dict]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--list", default="data/tmdb/competitions-2025.json")
+    ap.add_argument("--list", action="append", help="TMDB list(s); default: every data/tmdb/competitions-*.json")
     ap.add_argument("--only")
     ap.add_argument("--force", action="store_true", help="recompute even if a palette exists")
     a = ap.parse_args()
@@ -76,7 +76,8 @@ def main() -> int:
         print("Missing TMDB_API_KEY.")
         return 1
 
-    films = json.loads(Path(a.list).read_text(encoding="utf-8"))["films"]
+    lists = a.list or sorted(str(p) for p in Path("data/tmdb").glob("competitions-*.json"))
+    films = [f for lst in lists for f in json.loads(Path(lst).read_text(encoding="utf-8"))["films"]]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     summary = []
     for f in films:

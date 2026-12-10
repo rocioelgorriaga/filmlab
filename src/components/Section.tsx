@@ -7,7 +7,7 @@ export function Section({ id, title, intro, children }: { id: string; title: str
       <h2 id={`${id}-title`} className="font-display text-3xl font-medium tracking-tight">
         {title}
       </h2>
-      {intro && <p className="mt-2 max-w-2xl text-ink-soft">{intro}</p>}
+      {intro && <p className="mt-2 text-ink-soft">{intro}</p>}
       <div className="mt-6">{children}</div>
     </section>
   );

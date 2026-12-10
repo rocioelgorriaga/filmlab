@@ -1,10 +1,10 @@
-import { festivalStats } from "@/lib/insights";
+import { festivalStats, type Edition } from "@/lib/insights";
 import { Section } from "./Section";
 
 // Small multiples: median brightness and median saturation per festival (one measure per chart,
 // same order in both), plus each festival's films as a strip of their characteristic colors.
-export function FestivalCompare() {
-  const stats = festivalStats();
+export function FestivalCompare({ edition }: { edition: Edition }) {
+  const stats = festivalStats(edition);
   const maxB = Math.max(...stats.map((s) => s.brightness), 1);
   const maxS = Math.max(...stats.map((s) => s.saturation), 1);
   return (

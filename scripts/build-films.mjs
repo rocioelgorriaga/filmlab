@@ -3,7 +3,7 @@
 //   data/palettes/<id>.json           palette level (press stills or TMDB images)
 //   data/pilot/metrics/<id>.json      fingerprint level (full film), when it exists
 // Usage: node scripts/build-films.mjs
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const MIN_IMAGES = 8;
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
@@ -29,7 +29,13 @@ function csv(text) {
   const [head, ...body] = rows.filter((r) => r.some((x) => x.trim()));
   return body.map((r) => Object.fromEntries(head.map((h, i) => [h.trim(), (r[i] ?? "").trim()])));
 }
-const awardRows = existsSync("data/seed/awards-2025.csv") ? csv(readFileSync("data/seed/awards-2025.csv", "utf8")) : [];
+const seedFiles = (prefix) => readdirSync("data/seed").filter((f) => f.startsWith(prefix) && f.endsWith(".csv")).sort();
+// awards-<year>.csv → rows tagged with their edition
+const awardRows = seedFiles("awards-").flatMap((f) => {
+  const edition = f.match(/(\d{4})/)[1];
+  return csv(readFileSync(`data/seed/${f}`, "utf8")).map((r) => ({ ...r, edition }));
+});
+const languageName = new Intl.DisplayNames(["en"], { type: "language" });
 
 /** Production countries with the origin country first (TMDB lists them in no meaningful order). */
 function orderedCountries(t) {
@@ -42,7 +48,10 @@ function orderedCountries(t) {
   return [...new Set([...origin, ...names])];
 }
 
-const competition = read("data/tmdb/competitions-2025.json").films;
+const competition = readdirSync("data/tmdb")
+  .filter((f) => /^competitions-\d{4}\.json$/.test(f))
+  .sort()
+  .flatMap((f) => read(`data/tmdb/${f}`).films);
 const films = competition.map((s) => {
   const id = `${slug(s.festival)}-${s.edition}-${slug(s.title)}`;
   const t = s.tmdb ?? {};
@@ -53,12 +62,12 @@ const films = competition.map((s) => {
   const useful = dataLevel !== "insufficient";
   const countries = orderedCountries(t);
   const awards = awardRows
-    .filter((a) => a.festival === s.festival && a.title === s.title)
+    .filter((a) => a.edition === String(s.edition) && a.festival === s.festival && a.title === s.title)
     .map((a) => ({
       prize: a.prize,
       recipient: a.recipient || null,
       main: a.main === "true",
-      rank: awardRows.filter((r) => r.festival === a.festival).indexOf(a),
+      rank: awardRows.filter((r) => r.edition === a.edition && r.festival === a.festival).indexOf(a),
     }));
   return {
     id,
@@ -74,6 +83,8 @@ const films = competition.map((s) => {
     edition: Number(s.edition),
     winner: s.winner === true || s.winner === "true",
     awards,
+    language: t.originalLanguage ? languageName.of(t.originalLanguage) ?? null : null,
+    languages: t.spokenLanguages ?? [],
     format: t.format ?? "Fiction",
     dataLevel,
     palette: (pal?.palette ?? []).map(({ hex, share }) => ({ hex, share })),
@@ -89,6 +100,7 @@ const films = competition.map((s) => {
 const dataset = { isMock: false, generatedAt: new Date().toISOString(), films };
 writeFileSync("src/data/films.json", JSON.stringify(dataset) + "\n");
 const count = (lvl) => films.filter((f) => f.dataLevel === lvl).length;
-const unmatched = awardRows.filter((a) => !films.some((f) => f.festival === a.festival && f.title === a.title));
+const unmatched = awardRows.filter((a) => !films.some((f) => String(f.edition) === a.edition && f.festival === a.festival && f.title === a.title));
 if (unmatched.length) console.warn("Awards with no matching film:", unmatched.map((a) => `${a.festival}: ${a.title}`).join("; "));
-console.log(`films.json: ${films.length} films · fingerprint ${count("fingerprint")} · palette ${count("palette")} · insufficient ${count("insufficient")}`);
+const years = [...new Set(films.map((f) => f.edition))].join(", ");
+console.log(`films.json (${years}): ${films.length} films · fingerprint ${count("fingerprint")} · palette ${count("palette")} · insufficient ${count("insufficient")}`);

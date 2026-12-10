@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { scaleExamples } from "@/lib/insights";
+import { scaleExamples, type Edition } from "@/lib/insights";
 import type { Film } from "@/types/film";
 import { PaletteBar } from "./PaletteBar";
 import { Section } from "./Section";
 
 // Didactic primer: the three measures, each shown on a scale with real films as anchors.
-export function HowToRead({ example }: { example?: Film }) {
-  const s = scaleExamples();
+export function HowToRead({ example, edition }: { example?: Film; edition: Edition }) {
+  const s = scaleExamples(edition);
   return (
     <Section
       id="how-to-read"

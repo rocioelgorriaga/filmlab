@@ -13,7 +13,7 @@ import {
   YAxis,
   type TooltipContentProps,
 } from "recharts";
-import { films } from "@/lib/data";
+import { filmsIn, scopeLabel } from "@/lib/data";
 import { DEFAULT_X, DEFAULT_Y, availableMetrics, getMetric, type Metric } from "@/lib/metrics";
 import type { Film, Festival } from "@/types/film";
 import { PaletteBar } from "./PaletteBar";
@@ -27,7 +27,7 @@ import { rememberExplorerView } from "@/lib/explorer-view";
 const SLOT = ["#257de0", "#f47230", "#00b894"] as const;
 const CONTEXT_GRAY = "#b7bec8";
 
-type ColorMode = "format" | "winner" | "none";
+type ColorMode = "format" | "winner" | "year" | "none";
 
 interface Group {
   key: string;
@@ -56,6 +56,11 @@ const COLOR_MODES: { key: ColorMode; label: string; groups: Group[] }[] = [
     ],
   },
   {
+    key: "year",
+    label: "Year",
+    groups: [], // filled per scope: one group per edition (at most 3 colors)
+  },
+  {
     key: "none",
     label: "No grouping",
     groups: [{ key: "all", label: "All films", color: SLOT[0], match: () => true }],
@@ -64,13 +69,37 @@ const COLOR_MODES: { key: ColorMode; label: string; groups: Group[] }[] = [
 
 const FESTIVALS: Festival[] = ["Cannes", "Venice", "Berlin", "San Sebastián", "Locarno"];
 
-// Films with too few images stay searchable but are not plotted (PRD v1.2, option A).
-const plottable = films.filter((f) => f.dataLevel !== "insufficient");
-const METRIC_OPTIONS = availableMetrics(plottable);
-const COLOR_OPTIONS = COLOR_MODES.map((c) => ({
-  ...c,
-  groups: c.groups.filter((g) => plottable.some(g.match)),
-}));
+/** Everything that depends on which edition (year) is on screen. */
+function useScope(edition: number | null) {
+  return useMemo(() => {
+    const films = filmsIn(edition);
+    // Films with too few images stay searchable but are not plotted (PRD v1.2, option A).
+    const plottable = films.filter((f) => f.dataLevel !== "insufficient");
+    const editions = [...new Set(plottable.map((f) => f.edition))].sort();
+    const colorOptions = COLOR_MODES.map((c) => ({
+      ...c,
+      groups:
+        c.key === "year"
+          ? editions.slice(-3).map((y, i) => ({
+              key: String(y), label: String(y), color: SLOT[i], match: (f: Film) => f.edition === y,
+            }))
+          : c.groups.filter((g) => plottable.some(g.match)),
+    })).filter((c) => c.key !== "year" || c.groups.length > 1);
+    const byCount = (values: string[]) => {
+      const n = new Map<string, number>();
+      values.forEach((v) => n.set(v, (n.get(v) ?? 0) + 1));
+      return [...n.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([v, c]) => ({ value: v, count: c }));
+    };
+    return {
+      films,
+      plottable,
+      metricOptions: availableMetrics(plottable),
+      colorOptions,
+      countries: byCount(plottable.flatMap((f) => f.countries)),
+      languages: byCount(plottable.map((f) => f.language).filter((l): l is string => Boolean(l))),
+    };
+  }, [edition]);
+}
 
 interface Point {
   x: number;
@@ -104,17 +133,21 @@ function niceScale(values: number[], target = 5) {
 }
 
 function axisLabel(m: Metric) {
-  return `${m.label} (${m.unit})`;
+  return m.unit ? `${m.label} (${m.unit})` : m.label;
 }
 
-export function Explorer() {
+export function Explorer({ edition = null }: { edition?: number | null }) {
   const params = useSearchParams();
-  const x = getMetric(params.get("x"), DEFAULT_X, METRIC_OPTIONS);
-  const y = getMetric(params.get("y"), DEFAULT_Y, METRIC_OPTIONS);
-  const colorMode = COLOR_OPTIONS.find((c) => c.key === params.get("color")) ?? COLOR_OPTIONS[0];
+  const { films, plottable, metricOptions, colorOptions, countries, languages } = useScope(edition);
+  const x = getMetric(params.get("x"), DEFAULT_X, metricOptions);
+  const y = getMetric(params.get("y"), DEFAULT_Y, metricOptions);
+  const colorMode = colorOptions.find((c) => c.key === params.get("color")) ?? colorOptions[0];
   const festivalParam = params.get("festival");
   const festival = FESTIVALS.find((f) => f === festivalParam) ?? null;
+  const country = countries.find((c) => c.value === params.get("country"))?.value ?? null;
+  const language = languages.find((l) => l.value === params.get("lang"))?.value ?? null;
   const selected = films.find((f) => f.id === params.get("film")) ?? null;
+  const filtered = Boolean(festival || country || language);
 
   // View state lives in the URL so any view can be shared (PRD 4.3).
   const setParam = useCallback(
@@ -130,8 +163,13 @@ export function Explorer() {
   );
 
   const { groups, context, missing } = useMemo(() => {
-    const inFocus = festival ? plottable.filter((f) => f.festival === festival) : plottable;
-    const outOfFocus = festival ? plottable.filter((f) => f.festival !== festival) : [];
+    // Festival, country and language highlight the matching films; the rest stay as gray context.
+    const match = (f: Film) =>
+      (!festival || f.festival === festival) &&
+      (!country || f.countries.includes(country)) &&
+      (!language || f.language === language);
+    const inFocus = plottable.filter(match);
+    const outOfFocus = plottable.filter((f) => !match(f));
     const plotted = toPoints(inFocus, x, y);
     return {
       groups: colorMode.groups.map((g) => ({
@@ -139,11 +177,12 @@ export function Explorer() {
         points: plotted.filter((p) => g.match(p.film)),
       })),
       context: toPoints(outOfFocus, x, y),
-      missing: (festival ? films.filter((f) => f.festival === festival) : films).length - plotted.length,
+      missing: films.filter(match).length - plotted.length,
     };
-  }, [festival, x, y, colorMode]);
+  }, [festival, country, language, x, y, colorMode, films, plottable]);
 
   const shown = groups.reduce((n, g) => n + g.points.length, 0);
+  const focusLabel = [festival, country && `co-produced by ${country}`, language && `in ${language}`].filter(Boolean).join(", ");
   const chartBox = useRef<HTMLDivElement>(null);
 
   function downloadChart() {
@@ -151,9 +190,9 @@ export function Explorer() {
     if (!svg) return;
     const legend = [
       ...(colorMode.groups.length > 1 ? colorMode.groups.map((g) => ({ label: g.label, color: g.color })) : []),
-      ...(festival ? [{ label: "Other festivals", color: CONTEXT_GRAY }] : []),
+      ...(filtered ? [{ label: "Other films", color: CONTEXT_GRAY }] : []),
     ];
-    const sub = `${shown} films from the 2025 official competitions${festival ? `, ${festival} highlighted` : ""}`;
+    const sub = `${shown} films from the ${scopeLabel(edition)} official competitions${focusLabel ? `, ${focusLabel}` : ""}`;
     void exportChart(svg, `${y.label} by ${x.label.toLowerCase()}`, sub, legend);
   }
 
@@ -170,8 +209,10 @@ export function Explorer() {
         {y.label} by {x.label.toLowerCase()}
       </h2>
       <p className="mt-1 text-sm text-ink-soft">
-        {shown} films{festival ? ` from ${festival}` : ""}
-        {missing > 0 ? ` (${missing} more without enough images yet; find them with search)` : ""}. Hover a dot to see the film; click or tap it to select it.
+        {shown} films from {scopeLabel(edition)}
+        {focusLabel ? ` (${focusLabel})` : ""}
+        {missing > 0 ? `, plus ${missing} without enough images yet (find them with search)` : ""}. Hover a dot to see
+        the film; click or tap it to select it.
       </p>
 
       <div className="mt-5">
@@ -180,14 +221,22 @@ export function Explorer() {
 
       <div className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-sm sm:flex sm:flex-wrap sm:gap-x-5">
         <Select label="Horizontal axis" value={x.key} onChange={(v) => setParam("x", v)}
-          options={METRIC_OPTIONS.map((m) => ({ value: m.key, label: m.label }))} />
+          options={metricOptions.map((m) => ({ value: m.key, label: m.label }))} />
         <Select label="Vertical axis" value={y.key} onChange={(v) => setParam("y", v)}
-          options={METRIC_OPTIONS.map((m) => ({ value: m.key, label: m.label }))} />
+          options={metricOptions.map((m) => ({ value: m.key, label: m.label }))} />
         <Select label="Color by" value={colorMode.key} onChange={(v) => setParam("color", v)}
-          options={COLOR_OPTIONS.map((c) => ({ value: c.key, label: c.label }))} />
+          options={colorOptions.map((c) => ({ value: c.key, label: c.label }))} />
         <Select label="Festival" value={festival ?? "all"}
           onChange={(v) => setParam("festival", v === "all" ? null : v)}
           options={[{ value: "all", label: "All festivals" }, ...FESTIVALS.map((f) => ({ value: f, label: f }))]} />
+        <Select label="Country" value={country ?? "all"}
+          onChange={(v) => setParam("country", v === "all" ? null : v)}
+          options={[{ value: "all", label: "All countries" }, ...countries.map((c) => ({ value: c.value, label: `${c.value} (${c.count})` }))]} />
+        {languages.length > 0 && (
+          <Select label="Language" value={language ?? "all"}
+            onChange={(v) => setParam("lang", v === "all" ? null : v)}
+            options={[{ value: "all", label: "All languages" }, ...languages.map((l) => ({ value: l.value, label: `${l.value} (${l.count})` }))]} />
+        )}
       </div>
 
       {colorMode.groups.length > 1 && (
@@ -198,10 +247,10 @@ export function Explorer() {
               {g.label}
             </li>
           ))}
-          {festival && (
+          {filtered && (
             <li className="flex items-center gap-2">
               <span aria-hidden="true" className="inline-block size-2.5 rounded-full" style={{ backgroundColor: CONTEXT_GRAY }} />
-              Other festivals
+              Other films
             </li>
           )}
         </ul>

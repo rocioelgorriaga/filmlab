@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
     inputs:
       seed:
-        description: "Seed CSV with the competition list"
-        default: "data/seed/competitions-2025.csv"
-        required: true
+        description: "Seed CSV with the competition list (empty = every year in data/seed)"
+        default: ""
+        required: false
 
 permissions:
   contents: write
@@ -23,7 +23,12 @@ jobs:
       - name: Fetch metadata from TMDB
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-        run: node scripts/fetch-tmdb.mjs "${{ inputs.seed }}"
+        run: |
+          if [ -n "${{ inputs.seed }}" ]; then
+            node scripts/fetch-tmdb.mjs "${{ inputs.seed }}"
+          else
+            for f in data/seed/competitions-*.csv; do node scripts/fetch-tmdb.mjs "$f"; done
+          fi
       - name: Rebuild site data
         run: node scripts/build-films.mjs
       - name: Commit results

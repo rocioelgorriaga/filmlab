@@ -68,6 +68,10 @@ export interface Film {
   winner: boolean;
   /** Every competition award this film received (main prize included) */
   awards: Award[];
+  /** Original language (English name), e.g. "Norwegian"; null until TMDB data includes it */
+  language: string | null;
+  /** Spoken languages listed on TMDB */
+  languages: string[];
   format: FilmFormat;
   dataLevel: DataLevel;
   /** Up to 5 characteristic colors, most characteristic first */

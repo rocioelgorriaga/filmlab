@@ -30,7 +30,7 @@ function shuffle<T>(a: T[]): T[] {
 }
 
 // "Can you guess the film from its palette?" — a quick, replayable way into the data.
-export function GuessTheFilm({ films }: { films: GuessFilm[] }) {
+export function GuessTheFilm({ films, scope }: { films: GuessFilm[]; scope: string }) {
   const [round, setRound] = useState<Round | null>(null);
   const [score, setScore] = useState({ right: 0, played: 0 });
 
@@ -46,7 +46,7 @@ export function GuessTheFilm({ films }: { films: GuessFilm[] }) {
   }
 
   return (
-    <Section id="guess" title="Guess the film" intro="One palette, four titles. How well do you know the 2025 competitions?">
+    <Section id="guess" title="Guess the film" intro={`One palette, four titles. How well do you know the ${scope} competitions?`}>
       <div className="rounded-md bg-white p-5 sm:p-6">
         {!round ? (
           <button type="button" onClick={next} className="rounded-md bg-ink px-5 py-2.5 text-sm text-paper hover:opacity-90">

@@ -139,11 +139,14 @@ def init_folders(tmdb_json: Path) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only", help="process just this film_id (folder name in data/stills/)")
-    ap.add_argument("--init", nargs="?", const="data/tmdb/competitions-2025.json",
-                    help="create empty folders for every film in a TMDB list (default: competitions 2025)")
+    ap.add_argument("--init", nargs="?", const="all",
+                    help="create empty folders for every film in a TMDB list (default: every year)")
     a = ap.parse_args()
     if a.init:
-        return init_folders(Path(a.init))
+        lists = sorted(Path("data/tmdb").glob("competitions-*.json")) if a.init == "all" else [Path(a.init)]
+        for lst in lists:
+            init_folders(lst)
+        return 0
     if not STILLS_DIR.exists():
         print(f"Missing {STILLS_DIR}/. Create one folder per film inside it.")
         return 1

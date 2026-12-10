@@ -1,17 +1,21 @@
 import Link from "next/link";
-import { FESTIVALS, FESTIVAL_LABEL, analysed } from "@/lib/insights";
+import { scopeLabel } from "@/lib/data";
+import { FESTIVALS, FESTIVAL_LABEL, analysedIn, type Edition } from "@/lib/insights";
 import { PaletteBar } from "./PaletteBar";
 import { Section } from "./Section";
 
-export function PaletteWall() {
+export function PaletteWall({ edition }: { edition: Edition }) {
+  const analysed = analysedIn(edition);
   return (
     <Section
       id="palettes"
       title="All palettes"
-      intro={`${analysed.length} films from the 2025 official competitions, by festival. Select one to open it.`}
+      intro={`${analysed.length} films from the ${scopeLabel(edition)} official competitions, by festival. Select one to open it.`}
     >
       {FESTIVALS.map((fe) => {
-        const list = analysed.filter((f) => f.festival === fe).sort((a, b) => a.title.localeCompare(b.title));
+        const list = analysed
+          .filter((f) => f.festival === fe)
+          .sort((a, b) => b.edition - a.edition || a.title.localeCompare(b.title));
         if (list.length === 0) return null;
         return (
           <div key={fe} className="mt-8 first:mt-0">
@@ -25,7 +29,10 @@ export function PaletteWall() {
                       {f.title}
                       {f.awards.length > 0 && <span className="text-ink-soft"> · {f.awards.length === 1 ? "award" : `${f.awards.length} awards`}</span>}
                     </span>
-                    <span className="block truncate text-xs text-ink-soft">{f.director}</span>
+                    <span className="block truncate text-xs text-ink-soft">
+                      {edition === null ? `${f.edition} · ` : ""}
+                      {f.director}
+                    </span>
                   </Link>
                 </li>
               ))}

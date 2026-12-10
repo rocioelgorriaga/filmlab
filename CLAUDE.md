@@ -25,7 +25,11 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
   `data/palettes` y `data/pilot/metrics`. No editarlo a mano. Los workflows de GitHub lo regeneran solos.
 - `dataLevel`: `fingerprint` (película completa), `palette` (8+ imágenes) o `insufficient` (no va al scatter,
   sí al buscador; PRD v1.2 opción A). Métricas sin datos = `null`; el scatter solo ofrece métricas con 5+ películas.
-- Premios oficiales de las competencias en `data/seed/awards-2025.csv` (orden oficial = orden del archivo).
+- Varios años: una lista por edición (`data/seed/competitions-<año>.csv`, `awards-<año>.csv`). Los scripts y workflows
+  procesan todos los años. Hoy: 2025 y 2026.
+- Premios oficiales en `data/seed/awards-<año>.csv` (orden oficial = orden del archivo). En la home solo se listan
+  premios de películas con paleta.
+- Idioma original (`language`) y hablados (`languages`) vienen de TMDB.
 - Países: todos los coproductores, el de origen primero (`originCountryCodes` de TMDB; requiere correr "Fetch TMDB metadata").
 - Atribución de TMDB obligatoria en el pie de página. "About the data" en `/about`.
 - `/data-check`: página interna para validar que los datos cargan.
@@ -45,12 +49,15 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 Tareas chicas, una por vez. No agregar dependencias sin avisar.
 
 ## Visualización
+- Rutas: `/` = todos los años, `/2025`, `/2026` = un año (`src/app/[year]`). Las dos usan `HomeView.tsx`;
+  `YearSelect.tsx` cambia de ruta. Los insights se calculan por año (`Edition = number | null` en `insights.ts`).
 - Home (scroll narrativo): portada + cifras clave, navegación por secciones, How to read (`HowToRead.tsx`),
   What the data says (`DataInsights.tsx`, algunas tarjetas configuran el scatter vía URL), explorador, festivales
   (`FestivalCompare.tsx`), premios (`Awards.tsx`), juego Guess the film (`GuessTheFilm.tsx`) y todas las paletas.
   Textos y cifras se calculan en `src/lib/insights.ts`: no escribir números a mano en los componentes.
 - Scatter: `src/components/Explorer.tsx`; métricas de ejes en `src/lib/metrics.ts` (clave corta = valor en la URL).
-- Estado en la URL: `x`, `y`, `color`, `festival`, `film` (película seleccionada).
+- Estado en la URL: `x`, `y`, `color`, `festival`, `country`, `lang`, `film`. Festival, país e idioma resaltan (el resto
+  queda gris). Modo de color "Year" solo cuando hay más de un año.
 - Buscador: `src/components/FilmSearch.tsx` (título o director; elegir = seleccionar la película en el scatter).
 - Descarga PNG: `src/lib/export-png.ts` (canvas en el navegador, sin dependencias): gráfico del explorador y tarjeta
   1200x630 con la paleta de cada película. Solo dibuja datos derivados, nunca imágenes.

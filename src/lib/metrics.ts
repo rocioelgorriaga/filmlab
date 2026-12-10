@@ -49,6 +49,15 @@ export const METRICS: Metric[] = [
   },
 ];
 
+// Number of producing countries: a numeric view of co-production.
+METRICS.push({
+  key: "countries",
+  label: "Co-producing countries",
+  unit: "",
+  hint: "How many countries produced the film.",
+  value: (f) => (f.countries.length ? f.countries.length : null),
+});
+
 export const DEFAULT_X = "saturation";
 export const DEFAULT_Y = "brightness";
 

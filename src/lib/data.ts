@@ -22,3 +22,17 @@ export function competitionMedian(value: (f: Film) => number | null, among: Film
   const vals = among.map(value).filter((v): v is number => v !== null);
   return Math.round(median(vals) * 10) / 10;
 }
+
+/** Festival editions present in the data, oldest first (e.g. [2025, 2026]). */
+export const EDITIONS: number[] = [...new Set(films.map((f) => f.edition))].sort((a, b) => a - b);
+
+/** Films of one edition, or every film when edition is null. */
+export function filmsIn(edition: number | null): Film[] {
+  return edition === null ? films : films.filter((f) => f.edition === edition);
+}
+
+/** "2025" or "2025 and 2026" — for sentences about the current scope. */
+export function scopeLabel(edition: number | null): string {
+  if (edition !== null) return String(edition);
+  return EDITIONS.length <= 1 ? String(EDITIONS[0] ?? "") : `${EDITIONS.slice(0, -1).join(", ")} and ${EDITIONS.at(-1)}`;
+}
