@@ -1,4 +1,4 @@
-# Cine Data Lab
+# filmlab
 
 Interactive web lab to explore and compare films by their visual structure
 (color, luminosity, saturation and shot rhythm). MVP in progress.

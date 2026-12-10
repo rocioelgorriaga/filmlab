@@ -1,4 +1,4 @@
-# Cine Data Lab — PRD del MVP (v1.1)
+# filmlab — PRD del MVP (v1.1)
 
 **Estado:** Borrador · **Idioma de la plataforma:** Inglés (alcance global) · **Alcance:** MVP con películas de la competencia oficial de festivales Clase A
 

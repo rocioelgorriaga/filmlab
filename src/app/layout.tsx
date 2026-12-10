@@ -3,7 +3,7 @@ import "./globals.css";
 import { MockDataNotice } from "@/components/MockDataNotice";
 
 export const metadata: Metadata = {
-  title: "Cine Data Lab",
+  title: "filmlab",
   description:
     "Explore cinema by its visual structure: compare films by color, light and shot rhythm.",
 };

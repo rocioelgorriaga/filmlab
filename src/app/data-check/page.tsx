@@ -4,7 +4,7 @@ import { films } from "@/lib/data";
 import { SEGMENT_COUNT } from "@/types/film";
 
 export const metadata: Metadata = {
-  title: "Data check · Cine Data Lab",
+  title: "Data check · filmlab",
   robots: { index: false },
 };
 

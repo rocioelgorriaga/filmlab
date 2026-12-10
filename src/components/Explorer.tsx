@@ -1,0 +1,294 @@
+"use client";
+
+import { useCallback, useMemo } from "react";
+import { useSearchParams } from "next/navigation";
+import {
+  CartesianGrid,
+  ResponsiveContainer,
+  Scatter,
+  ScatterChart,
+  Tooltip,
+  XAxis,
+  YAxis,
+  type TooltipContentProps,
+} from "recharts";
+import { films } from "@/lib/data";
+import { DEFAULT_X, DEFAULT_Y, METRICS, getMetric, type Metric } from "@/lib/metrics";
+import type { Film, Festival } from "@/types/film";
+import { FilmStrip } from "./FilmStrip";
+
+// Categorical slots validated for scatter (all-pairs, colorblind-safe): max 3 hues.
+// Festivals (5) exceed that cap, so festival is a highlight filter, not a color.
+const SLOT = ["#257de0", "#f47230", "#00b894"] as const;
+const CONTEXT_GRAY = "#b7bec8";
+
+type ColorMode = "format" | "winner" | "none";
+
+interface Group {
+  key: string;
+  label: string;
+  color: string;
+  match: (f: Film) => boolean;
+}
+
+const COLOR_MODES: { key: ColorMode; label: string; groups: Group[] }[] = [
+  {
+    key: "format",
+    label: "Format",
+    groups: [
+      { key: "fiction", label: "Fiction", color: SLOT[0], match: (f) => f.format === "Fiction" },
+      { key: "documentary", label: "Documentary", color: SLOT[1], match: (f) => f.format === "Documentary" },
+      { key: "animation", label: "Animation", color: SLOT[2], match: (f) => f.format === "Animation" },
+    ],
+  },
+  {
+    key: "winner",
+    label: "Main prize",
+    groups: [
+      { key: "winner", label: "Main prize winner", color: SLOT[1], match: (f) => f.winner },
+      { key: "competition", label: "In competition", color: SLOT[0], match: (f) => !f.winner },
+    ],
+  },
+  {
+    key: "none",
+    label: "No grouping",
+    groups: [{ key: "all", label: "All films", color: SLOT[0], match: () => true }],
+  },
+];
+
+const FESTIVALS: Festival[] = ["Cannes", "Venice", "Berlin", "San Sebastián", "Locarno"];
+
+interface Point {
+  x: number;
+  y: number;
+  film: Film;
+}
+
+function toPoints(list: Film[], x: Metric, y: Metric): Point[] {
+  const out: Point[] = [];
+  for (const film of list) {
+    const xv = x.value(film);
+    const yv = y.value(film);
+    if (xv !== null && yv !== null) out.push({ x: xv, y: yv, film });
+  }
+  return out;
+}
+
+// Round axis bounds to readable steps (1, 2, 2.5, 5 × 10ⁿ) so ticks read 20, 30, 40…
+function niceScale(values: number[], target = 5) {
+  if (values.length === 0) return { domain: [0, 1] as [number, number], ticks: [0, 1] };
+  const min = Math.min(...values);
+  const max = Math.max(...values);
+  const raw = (max - min || 1) / target;
+  const mag = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw)!;
+  const lo = Math.floor(min / step) * step;
+  const hi = Math.ceil(max / step) * step;
+  const ticks: number[] = [];
+  for (let t = lo; t <= hi + step / 2; t += step) ticks.push(Math.round(t * 100) / 100);
+  return { domain: [lo, hi] as [number, number], ticks };
+}
+
+function axisLabel(m: Metric) {
+  return `${m.label} (${m.unit})`;
+}
+
+export function Explorer() {
+  const params = useSearchParams();
+  const x = getMetric(params.get("x"), DEFAULT_X);
+  const y = getMetric(params.get("y"), DEFAULT_Y);
+  const colorMode = COLOR_MODES.find((c) => c.key === params.get("color")) ?? COLOR_MODES[0];
+  const festivalParam = params.get("festival");
+  const festival = FESTIVALS.find((f) => f === festivalParam) ?? null;
+
+  // View state lives in the URL so any view can be shared (PRD 4.3).
+  const setParam = useCallback(
+    (key: string, value: string | null) => {
+      const next = new URLSearchParams(params.toString());
+      if (value === null) next.delete(key);
+      else next.set(key, value);
+      const qs = next.toString();
+      window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
+    },
+    [params],
+  );
+
+  const { groups, context, missing } = useMemo(() => {
+    const inFocus = festival ? films.filter((f) => f.festival === festival) : films;
+    const outOfFocus = festival ? films.filter((f) => f.festival !== festival) : [];
+    const plotted = toPoints(inFocus, x, y);
+    return {
+      groups: colorMode.groups.map((g) => ({
+        ...g,
+        points: plotted.filter((p) => g.match(p.film)),
+      })),
+      context: toPoints(outOfFocus, x, y),
+      missing: inFocus.length - plotted.length,
+    };
+  }, [festival, x, y, colorMode]);
+
+  const shown = groups.reduce((n, g) => n + g.points.length, 0);
+
+  // Axes cover every dot drawn, including the gray context ones.
+  const { xScale, yScale } = useMemo(() => {
+    const all = [...groups.flatMap((g) => g.points), ...context];
+    return { xScale: niceScale(all.map((p) => p.x)), yScale: niceScale(all.map((p) => p.y)) };
+  }, [groups, context]);
+
+  return (
+    <section aria-labelledby="explorer-title" className="mx-auto w-full max-w-5xl px-6 pb-16">
+      <h2 id="explorer-title" className="font-display text-2xl font-medium tracking-tight">
+        {y.label} by {x.label.toLowerCase()}
+      </h2>
+      <p className="mt-1 text-sm text-ink-soft">
+        {shown} films{festival ? ` from ${festival}` : ""}
+        {missing > 0 ? `, ${missing} without data for these metrics` : ""}. Hover or tap a dot to see the film.
+      </p>
+
+      <div className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 text-sm sm:flex sm:flex-wrap sm:gap-x-5">
+        <Select label="Horizontal axis" value={x.key} onChange={(v) => setParam("x", v)}
+          options={METRICS.map((m) => ({ value: m.key, label: m.label }))} />
+        <Select label="Vertical axis" value={y.key} onChange={(v) => setParam("y", v)}
+          options={METRICS.map((m) => ({ value: m.key, label: m.label }))} />
+        <Select label="Color by" value={colorMode.key} onChange={(v) => setParam("color", v)}
+          options={COLOR_MODES.map((c) => ({ value: c.key, label: c.label }))} />
+        <Select label="Festival" value={festival ?? "all"}
+          onChange={(v) => setParam("festival", v === "all" ? null : v)}
+          options={[{ value: "all", label: "All festivals" }, ...FESTIVALS.map((f) => ({ value: f, label: f }))]} />
+      </div>
+
+      {colorMode.groups.length > 1 && (
+        <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-ink-soft" aria-label="Legend">
+          {colorMode.groups.map((g) => (
+            <li key={g.key} className="flex items-center gap-2">
+              <span aria-hidden="true" className="inline-block size-2.5 rounded-full" style={{ backgroundColor: g.color }} />
+              {g.label}
+            </li>
+          ))}
+          {festival && (
+            <li className="flex items-center gap-2">
+              <span aria-hidden="true" className="inline-block size-2.5 rounded-full" style={{ backgroundColor: CONTEXT_GRAY }} />
+              Other festivals
+            </li>
+          )}
+        </ul>
+      )}
+
+      <div className="mt-4 h-[420px] w-full rounded-md bg-white p-2 sm:h-[520px] sm:p-4">
+        <ResponsiveContainer width="100%" height="100%">
+          <ScatterChart margin={{ top: 12, right: 16, bottom: 36, left: 12 }}>
+            <CartesianGrid stroke="#e7e7e7" />
+            <XAxis
+              type="number"
+              dataKey="x"
+              name={x.label}
+              domain={xScale.domain}
+              ticks={xScale.ticks}
+              tick={{ fill: "#666666", fontSize: 12 }}
+              tickLine={false}
+              axisLine={{ stroke: "#c2c2c2" }}
+              label={{ value: axisLabel(x), position: "bottom", offset: 16, fill: "#666666", fontSize: 13 }}
+            />
+            <YAxis
+              type="number"
+              dataKey="y"
+              name={y.label}
+              domain={yScale.domain}
+              ticks={yScale.ticks}
+              tick={{ fill: "#666666", fontSize: 12 }}
+              tickLine={false}
+              axisLine={false}
+              width={44}
+              label={{ value: axisLabel(y), angle: -90, position: "insideLeft", offset: 4, dy: 60, fill: "#666666", fontSize: 13 }}
+            />
+            <Tooltip
+              cursor={false}
+              isAnimationActive={false}
+              content={(props) => <FilmTooltip {...props} x={x} y={y} />}
+            />
+            {context.length > 0 && (
+              <Scatter data={context} fill={CONTEXT_GRAY} isAnimationActive={false}
+                shape={(p: { cx?: number; cy?: number }) => (
+                  <Dot cx={p.cx} cy={p.cy} fill={CONTEXT_GRAY} fillOpacity={0.6} r={4} />
+                )} />
+            )}
+            {groups.map((g) => (
+              <Scatter key={g.key} name={g.label} data={g.points} fill={g.color} isAnimationActive={false}
+                shape={(p: { cx?: number; cy?: number }) => (
+                  <Dot cx={p.cx} cy={p.cy} fill={g.color} r={5.5} />
+                )} />
+            ))}
+          </ScatterChart>
+        </ResponsiveContainer>
+      </div>
+    </section>
+  );
+}
+
+interface DotProps {
+  cx?: number;
+  cy?: number;
+  fill: string;
+  fillOpacity?: number;
+  r?: number;
+}
+
+// Dot with a thin white ring so overlapping films stay distinguishable.
+function Dot({ cx, cy, fill, fillOpacity = 1, r = 5 }: DotProps) {
+  if (cx === undefined || cy === undefined) return null;
+  return <circle cx={cx} cy={cy} r={r} fill={fill} fillOpacity={fillOpacity} stroke="#ffffff" strokeWidth={1.5} />;
+}
+
+function FilmTooltip({ active, payload, x, y }: TooltipContentProps & { x: Metric; y: Metric }) {
+  const point = active && payload?.[0]?.payload ? (payload[0].payload as Point) : null;
+  if (!point) return null;
+  const f = point.film;
+  return (
+    <div className="w-64 rounded-md border border-rule bg-white p-3 text-sm shadow-sm">
+      <p className="font-medium text-ink">{f.title}</p>
+      <p className="text-ink-soft">
+        {f.director}, {f.country}
+      </p>
+      <p className="text-ink-soft">
+        {f.festival} {f.edition}
+        {f.winner ? ", main prize winner" : ""}
+      </p>
+      <dl className="mt-2 grid grid-cols-[1fr_auto] gap-x-3 tabular-nums">
+        <dt className="text-ink-soft">{x.label}</dt>
+        <dd className="text-right text-ink">{point.x} {x.unit === "0–100" ? "" : x.unit}</dd>
+        <dt className="text-ink-soft">{y.label}</dt>
+        <dd className="text-right text-ink">{point.y} {y.unit === "0–100" ? "" : y.unit}</dd>
+      </dl>
+      <FilmStrip segments={f.segments} className="mt-3 h-4" />
+    </div>
+  );
+}
+
+function Select({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  value: string;
+  options: { value: string; label: string }[];
+  onChange: (value: string) => void;
+}) {
+  return (
+    <label className="flex flex-col gap-1">
+      <span className="text-ink-soft">{label}</span>
+      <select
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className="w-full rounded-md border border-rule bg-white px-3 py-2 text-ink sm:w-auto"
+      >
+        {options.map((o) => (
+          <option key={o.value} value={o.value}>
+            {o.label}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+}

@@ -1,4 +1,4 @@
-// Data model for Cine Data Lab (PRD v1.1, section 6.3).
+// Data model for filmlab (PRD v1.1, section 6.3).
 // The ETL (or the mock generator in /scripts) produces JSON matching these types.
 
 export const SEGMENT_COUNT = 48;

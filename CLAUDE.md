@@ -1,4 +1,6 @@
-# Cine Data Lab
+# filmlab
+
+Antes llamado Cine Data Lab. El repo y el proyecto de Vercel conservan el nombre `cine-data-lab`.
 
 Laboratorio web de visualización de datos de cine (MVP). Plataforma en inglés.
 PRD completo: `docs/PRD-v1.1.md`.
@@ -25,3 +27,9 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 
 ## Forma de trabajo
 Tareas chicas, una por vez. No agregar dependencias sin avisar.
+
+## Visualización
+- Scatter: `src/components/Explorer.tsx`; métricas de ejes en `src/lib/metrics.ts` (clave corta = valor en la URL).
+- Estado en la URL: `x`, `y`, `color`, `festival`.
+- Colores categóricos: máximo 3 en el scatter (validados para daltonismo): `#257de0`, `#f47230`, `#00b894`.
+  Por eso Festival (5 valores) es un filtro que resalta, no un color. No agregar un 4.º color.
