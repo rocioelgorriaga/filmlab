@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "filmlab: correr piloto (métricas visuales)",
+      "type": "shell",
+      "command": "\"./Correr piloto.command\"",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    }
+  ]
+}
