@@ -225,7 +225,7 @@ export function lengthInsights(e: Edition): Insight[] {
   if (L.longest && L.shortest) {
     out.push({
       lens: "length",
-      title: "From 1 to 3 hours",
+      title: `From ${hm(L.shortest.runtimeMin!)} to ${hm(L.longest.runtimeMin!)}`,
       body: `${L.longest.title} (${L.longest.runtimeMin} min) is the longest film selected; ${L.shortest.title} (${L.shortest.runtimeMin} min), the shortest. ${pct(L.long, L.all.length)}% of all films pass two hours.`,
       params: { x: "runtime", y: "countries", film: L.longest.id },
     });

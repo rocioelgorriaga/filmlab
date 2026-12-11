@@ -51,8 +51,10 @@ export function LengthChart({ rows }: { rows: LengthRow[] }) {
   const gap = ((DOT + 2) / width) * 100;
   const all = rows.flatMap((r) => r.films.map((f) => f.runtime));
   const lo = Math.floor(Math.min(...all, 90) / 30) * 30;
-  const hi = Math.ceil(Math.max(...all, 150) / 30) * 30;
-  const pos = (m: number) => ((m - lo) / (hi - lo)) * 100;
+  // The axis stops at 4 hours: a rare longer film (e.g. 6 h) would squeeze everything else. Those sit at the edge, marked.
+  const CAP = 240;
+  const hi = Math.min(Math.ceil(Math.max(...all, 150) / 30) * 30, CAP);
+  const pos = (m: number) => ((Math.min(m, hi) - lo) / (hi - lo)) * 100;
   const ticks: number[] = [];
   for (let t = lo; t <= hi; t += 30) ticks.push(t);
   const hasWinners = rows.some((r) => r.films.some((f) => f.winner));
@@ -87,7 +89,7 @@ export function LengthChart({ rows }: { rows: LengthRow[] }) {
                 <span className="font-medium text-ink">{r.label}</span>
                 <span className="block text-xs text-ink-soft">{r.films.length} films</span>
               </div>
-              <div className="relative" style={{ height }}>
+              <div className="relative mr-12" style={{ height }}>
                 <span className="absolute inset-y-0 border-l border-dashed border-rule" style={{ left: `${pos(120)}%` }} aria-hidden="true" />
                 <span
                   className="absolute top-1 bottom-1 w-0.5 -translate-x-1/2 rounded-full bg-ink"
@@ -113,6 +115,11 @@ export function LengthChart({ rows }: { rows: LengthRow[] }) {
                         className="block rounded-full ring-2 ring-white"
                         style={{ width: DOT, height: DOT, backgroundColor: f.winner ? WINNER : OTHER }}
                       />
+                      {f.runtime > hi && (
+                        <span className="absolute top-1/2 left-full ml-0.5 -translate-y-1/2 text-[10px] whitespace-nowrap text-ink-soft tabular-nums">
+                          {hm(f.runtime)} →
+                        </span>
+                      )}
                       {hover === f.id && (
                         <span
                           role="tooltip"
@@ -139,7 +146,7 @@ export function LengthChart({ rows }: { rows: LengthRow[] }) {
         })}
         <div className="grid grid-cols-[5.5rem_1fr] gap-3 border-t border-rule/70 sm:grid-cols-[8rem_1fr_4.5rem]">
           <span />
-          <div ref={track} className="relative h-6 text-xs whitespace-nowrap text-ink-soft tabular-nums">
+          <div ref={track} className="relative mr-12 h-6 text-xs whitespace-nowrap text-ink-soft tabular-nums">
             {ticks.map((t) => (
               <span
                 key={t}
