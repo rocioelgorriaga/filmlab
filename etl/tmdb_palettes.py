@@ -90,7 +90,8 @@ def main() -> int:
             if prev.get("source") == "press stills" or prev.get("stills", 0) >= MIN_IMAGES:
                 summary.append((fid, "kept", prev.get("stills", 0)))
                 continue
-        if not f.get("tmdb"):
+        # A "low" match (director doesn't match) is probably another film: never use its images
+        if not f.get("tmdb") or f.get("match") == "low":
             summary.append((fid, "no tmdb id", 0))
             continue
         imgs = tmdb_get(f"/movie/{f['tmdb']['id']}/images", key, include_image_language="null,en")

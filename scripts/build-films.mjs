@@ -41,7 +41,15 @@ const languageName = new Intl.DisplayNames(["en"], { type: "language" });
 function orderedCountries(t) {
   const names = (t.countries ?? []).map(cleanCountry);
   const codes = t.countryCodes ?? [];
-  const origin = (t.originCountryCodes ?? []).map((code) => {
+  // With several origin countries, the one that speaks the film's original language goes first
+  // (Sentimental Value: TMDB says FR, NO; the film is Norwegian).
+  let originCodes = [...(t.originCountryCodes ?? [])];
+  if (originCodes.length > 1 && t.originalLanguage) {
+    let home = null;
+    try { home = new Intl.Locale(t.originalLanguage).maximize().region; } catch {}
+    if (home && originCodes.includes(home)) originCodes = [home, ...originCodes.filter((c) => c !== home)];
+  }
+  const origin = originCodes.map((code) => {
     const i = codes.indexOf(code);
     return i >= 0 ? names[i] : cleanCountry(regionName.of(code) ?? code);
   });
@@ -54,7 +62,8 @@ const competition = readdirSync("data/tmdb")
   .flatMap((f) => read(`data/tmdb/${f}`).films);
 const films = competition.map((s) => {
   const id = `${slug(s.festival)}-${s.edition}-${slug(s.title)}`;
-  const t = s.tmdb ?? {};
+  // A "low" match (director doesn't match) is probably another film: don't use its metadata
+  const t = s.match === "low" ? {} : (s.tmdb ?? {});
   const pal = existsSync(`data/palettes/${id}.json`) ? read(`data/palettes/${id}.json`) : null;
   const fp = existsSync(`data/pilot/metrics/${id}.json`) ? read(`data/pilot/metrics/${id}.json`) : null;
   const images = pal?.stills ?? 0;

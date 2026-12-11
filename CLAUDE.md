@@ -22,11 +22,14 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 ## Modelo de datos
 - Tipos: `src/types/film.ts` (PRD 6.3 + niveles v1.2). Acceso a datos: solo vía `src/lib/data.ts`.
 - `src/data/films.json` son DATOS REALES, generados por `node scripts/build-films.mjs` desde `data/tmdb`,
-  `data/palettes` y `data/pilot/metrics`. No editarlo a mano. Los workflows de GitHub lo regeneran solos.
+  `data/palettes` y `data/pilot/metrics`. No editarlo a mano. Los workflows de GitHub lo regeneran solos:
+  un push que toca `data/seed/` o `scripts/fetch-tmdb.mjs` dispara "Fetch TMDB metadata" y al terminar arranca solo
+  "Compute palettes from TMDB images" (cola `data-update`; cada uno hace pull antes de commitear). Claude no puede
+  correrlos a mano. Coincidencias TMDB "low" (no coincide el director) se ignoran: mejor sin datos que con otra película.
 - `dataLevel`: `fingerprint` (película completa), `palette` (8+ imágenes) o `insufficient` (no va al scatter,
   sí al buscador; PRD v1.2 opción A). Métricas sin datos = `null`; el scatter solo ofrece métricas con 5+ películas.
 - Varios años: una lista por edición (`data/seed/competitions-<año>.csv`, `awards-<año>.csv`). Los scripts y workflows
-  procesan todos los años. Hoy: 2025 y 2026.
+  procesan todos los años. Hoy: 2025 y 2026. 2026: 49 con paleta, 50 insuficientes.
 - Premios oficiales en `data/seed/awards-<año>.csv` (orden oficial = orden del archivo). En la home solo se listan
   premios de películas con paleta.
 - Idioma original (`language`) y hablados (`languages`) vienen de TMDB.

@@ -9,7 +9,6 @@ on:
     paths:
       - "data/seed/**"
       - "scripts/fetch-tmdb.mjs"
-      - ".github/workflows/fetch-tmdb.yml"
   workflow_dispatch:
     inputs:
       seed:
