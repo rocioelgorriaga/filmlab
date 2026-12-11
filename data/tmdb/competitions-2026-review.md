@@ -1,6 +1,6 @@
 # TMDB match review: competitions-2026
 
-Matches: high 160, low 2, none 1.
+Matches: high 161, low 1, none 1.
 
 **high** = director and year match. Everything else needs a manual check:
 
@@ -8,6 +8,5 @@ Matches: high 160, low 2, none 1.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | San Sebastián | Border | Ah Biao | low | Border | Naohisa Uchiyama | 2026-11-22 | 1829047 |
 | San Sebastián | My Sad Dead | Pablo Larraín | none |  |  |  |  |
-| Sundance | Lady | Olive Nwosu | low | Lady | Samuel Abrahams | 2026-08-14 | 1479333 |
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
