@@ -1,6 +1,6 @@
 # TMDB match review: competitions-2025
 
-Matches: high 96.
+Matches: high 160.
 
 **high** = director and year match. Everything else needs a manual check:
 

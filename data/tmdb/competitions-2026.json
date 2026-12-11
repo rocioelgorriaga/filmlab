@@ -1,6 +1,6 @@
 {
   "source": "TMDB",
-  "fetchedAt": "2026-12-10T23:42:30.511Z",
+  "fetchedAt": "2026-12-11T17:11:40.068Z",
   "films": [
     {
       "festival": "Cannes",
@@ -678,7 +678,7 @@
         "title": "Fjord",
         "originalTitle": "Fjord",
         "releaseDate": "2026-06-13",
-        "runtimeMin": 147,
+        "runtimeMin": 146,
         "countries": [
           "Romania",
           "Norway",
@@ -2225,7 +2225,7 @@
         "title": "Josephine",
         "originalTitle": "Josephine",
         "releaseDate": "2026-11-19",
-        "runtimeMin": 120,
+        "runtimeMin": 121,
         "countries": [
           "United States"
         ],
@@ -2442,14 +2442,14 @@
         "releaseDate": "2026-09-18",
         "runtimeMin": 121,
         "countries": [
-          "France",
           "United Kingdom",
-          "United States"
+          "United States",
+          "France"
         ],
         "countryCodes": [
-          "FR",
           "GB",
-          "US"
+          "US",
+          "FR"
         ],
         "originCountryCodes": [
           "GB"
@@ -2743,7 +2743,7 @@
         "id": 1619820,
         "title": "Yo (Love Is a Rebellious Bird)",
         "originalTitle": "Yo (Love Is a Rebellious Bird)",
-        "releaseDate": "2026-02-20",
+        "releaseDate": "2026-12-16",
         "runtimeMin": 78,
         "countries": [
           "United States"
@@ -4205,6 +4205,2716 @@
         ],
         "format": "Fiction",
         "imdbId": "tt38512625"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Bedford Park",
+      "original_title": "",
+      "director": "Stephanie Ahn",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1470198,
+        "title": "Bedford Park",
+        "originalTitle": "Bedford Park",
+        "releaseDate": "2027-03-05",
+        "runtimeMin": 121,
+        "countries": [
+          "United States",
+          "South Korea"
+        ],
+        "countryCodes": [
+          "US",
+          "KR"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "Korean",
+          "Spanish"
+        ],
+        "directors": [
+          "Stephanie Ahn"
+        ],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35504660"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Carousel",
+      "original_title": "",
+      "director": "Rachel Lambert",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1558701,
+        "title": "Carousel",
+        "originalTitle": "Carousel",
+        "releaseDate": "2026-01-22",
+        "runtimeMin": 103,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Rachel Lambert"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt38626943"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "The Friend's House Is Here",
+      "original_title": "",
+      "director": "Hossein Keshavarz;Maryam Ataei",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1596282,
+        "title": "The Friend's House is Here",
+        "originalTitle": "The Friend's House is Here",
+        "releaseDate": "2026-12-04",
+        "runtimeMin": 97,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "Persian"
+        ],
+        "directors": [
+          "Hossein Keshavarz",
+          "Maryam Ataei"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt38980819"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Ha-Chan, Shake Your Booty!",
+      "original_title": "",
+      "director": "Josef Kubota Wladyka",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1596249,
+        "title": "Ha-Chan, Shake Your Booty!",
+        "originalTitle": "Ha-Chan, Shake Your Booty!",
+        "releaseDate": "2026-09-23",
+        "runtimeMin": 122,
+        "countries": [
+          "United States",
+          "Japan"
+        ],
+        "countryCodes": [
+          "US",
+          "JP"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "ja",
+        "spokenLanguages": [
+          "English",
+          "Japanese",
+          "Spanish"
+        ],
+        "directors": [
+          "Josef Kubota Wladyka"
+        ],
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt39149197"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Hot Water",
+      "original_title": "",
+      "director": "Ramzi Bashour",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1453096,
+        "title": "Hot Water",
+        "originalTitle": "Hot Water",
+        "releaseDate": "2026-01-23",
+        "runtimeMin": 97,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "Arabic",
+          "English",
+          "French"
+        ],
+        "directors": [
+          "Ramzi Bashour"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt30833294"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Josephine",
+      "original_title": "",
+      "director": "Beth de Araújo",
+      "winner": true,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1299329,
+        "title": "Josephine",
+        "originalTitle": "Josephine",
+        "releaseDate": "2026-11-19",
+        "runtimeMin": 121,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Beth de Araújo"
+        ],
+        "genres": [
+          "Drama",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32321285"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "The Musical",
+      "original_title": "",
+      "director": "Giselle Bonilla",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1579941,
+        "title": "The Musical",
+        "originalTitle": "The Musical",
+        "releaseDate": "2026-09-18",
+        "runtimeMin": 84,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Giselle Bonilla"
+        ],
+        "genres": [
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37775809"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Run Amok",
+      "original_title": "",
+      "director": "NB Mager",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1479852,
+        "title": "Run Amok",
+        "originalTitle": "Run Amok",
+        "releaseDate": "2026-01-26",
+        "runtimeMin": 103,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "NB Mager"
+        ],
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt28144668"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Take Me Home",
+      "original_title": "",
+      "director": "Liz Sargent",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1569461,
+        "title": "Take Me Home",
+        "originalTitle": "Take Me Home",
+        "releaseDate": "2026-09-23",
+        "runtimeMin": 91,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Liz Sargent"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37263549"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Union County",
+      "original_title": "",
+      "director": "Adam Meeks",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1482938,
+        "title": "Union County",
+        "originalTitle": "Union County",
+        "releaseDate": "2026-08-14",
+        "runtimeMin": 97,
+        "countries": [
+          "United States",
+          "United Kingdom"
+        ],
+        "countryCodes": [
+          "US",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Adam Meeks"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36981462"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Big Girls Don't Cry",
+      "original_title": "",
+      "director": "Paloma Schneideman",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1477963,
+        "title": "Big Girls Don't Cry",
+        "originalTitle": "Big Girls Don't Cry",
+        "releaseDate": "2026-10-08",
+        "runtimeMin": 99,
+        "countries": [
+          "New Zealand"
+        ],
+        "countryCodes": [
+          "NZ"
+        ],
+        "originCountryCodes": [
+          "NZ"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Paloma Schneideman"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36867663"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Extra Geography",
+      "original_title": "",
+      "director": "Molly Manners",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1528830,
+        "title": "Extra Geography",
+        "originalTitle": "Extra Geography",
+        "releaseDate": "2026-10-02",
+        "runtimeMin": 94,
+        "countries": [
+          "United Kingdom"
+        ],
+        "countryCodes": [
+          "GB"
+        ],
+        "originCountryCodes": [
+          "GB"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Molly Manners"
+        ],
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34798706"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Filipiñana",
+      "original_title": "",
+      "director": "Rafael Manuel",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1417935,
+        "title": "Filipiñana",
+        "originalTitle": "Filipiñana",
+        "releaseDate": "2026-08-26",
+        "runtimeMin": 101,
+        "countries": [
+          "Philippines",
+          "United Kingdom",
+          "Singapore",
+          "France",
+          "Netherlands"
+        ],
+        "countryCodes": [
+          "PH",
+          "GB",
+          "SG",
+          "FR",
+          "NL"
+        ],
+        "originCountryCodes": [
+          "PH"
+        ],
+        "originalLanguage": "tl",
+        "spokenLanguages": [
+          "Tagalog",
+          "English",
+          "Chinese"
+        ],
+        "directors": [
+          "Rafael Manuel"
+        ],
+        "genres": [
+          "Drama",
+          "Mystery"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt29512008"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Hold Onto Me",
+      "original_title": "Κράτα Με",
+      "director": "Myrsini Aristidou",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1318824,
+        "title": "Hold onto Me",
+        "originalTitle": "Κράτα Με",
+        "releaseDate": "2026-01-26",
+        "runtimeMin": 102,
+        "countries": [
+          "Cyprus",
+          "Denmark",
+          "United States",
+          "Greece"
+        ],
+        "countryCodes": [
+          "CY",
+          "DK",
+          "US",
+          "GR"
+        ],
+        "originCountryCodes": [
+          "CY"
+        ],
+        "originalLanguage": "el",
+        "spokenLanguages": [
+          "Greek"
+        ],
+        "directors": [
+          "Myrsini Aristidou"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36840995"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "How to Divorce During the War",
+      "original_title": "Skyrybos karo metu",
+      "director": "Andrius Blaževičius",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1529024,
+        "title": "How to Divorce During the War",
+        "originalTitle": "Skyrybos karo metu",
+        "releaseDate": "2026-08-21",
+        "runtimeMin": 108,
+        "countries": [
+          "Lithuania",
+          "Luxembourg",
+          "Ireland",
+          "Czech Republic"
+        ],
+        "countryCodes": [
+          "LT",
+          "LU",
+          "IE",
+          "CZ"
+        ],
+        "originCountryCodes": [
+          "IE",
+          "LT",
+          "LU",
+          "CZ"
+        ],
+        "originalLanguage": "lt",
+        "spokenLanguages": [
+          "English",
+          "Lithuanian",
+          "Russian",
+          "Ukrainian"
+        ],
+        "directors": [
+          "Andrius Blaževičius"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt29009930"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "The Huntress",
+      "original_title": "La cazadora",
+      "director": "Suzanne Andrews Correa",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1596283,
+        "title": "The Huntress",
+        "originalTitle": "La cazadora",
+        "releaseDate": "2026-01-22",
+        "runtimeMin": 92,
+        "countries": [
+          "Mexico",
+          "United States"
+        ],
+        "countryCodes": [
+          "MX",
+          "US"
+        ],
+        "originCountryCodes": [
+          "MX",
+          "US"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
+        ],
+        "directors": [
+          "Suzanne Andrews Correa"
+        ],
+        "genres": [
+          "Drama",
+          "Thriller",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34916741"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Lady",
+      "original_title": "",
+      "director": "Olive Nwosu",
+      "winner": false,
+      "imdb_id": "",
+      "match": "low",
+      "tmdb": {
+        "id": 1479333,
+        "title": "Lady",
+        "originalTitle": "Lady",
+        "releaseDate": "2026-08-14",
+        "runtimeMin": 95,
+        "countries": [
+          "United Kingdom"
+        ],
+        "countryCodes": [
+          "GB"
+        ],
+        "originCountryCodes": [
+          "GB"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Samuel Abrahams"
+        ],
+        "genres": [
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35636239"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Levitating",
+      "original_title": "Para Perasuk",
+      "director": "Wregas Bhanuteja",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1247038,
+        "title": "Levitating",
+        "originalTitle": "Levitating",
+        "releaseDate": "2026-04-23",
+        "runtimeMin": 119,
+        "countries": [
+          "Indonesia",
+          "Philippines",
+          "Singapore",
+          "France",
+          "South Korea",
+          "Thailand",
+          "Taiwan"
+        ],
+        "countryCodes": [
+          "ID",
+          "PH",
+          "SG",
+          "FR",
+          "KR",
+          "TH",
+          "TW"
+        ],
+        "originCountryCodes": [
+          "FR",
+          "ID",
+          "PH",
+          "SG",
+          "KR",
+          "TW",
+          "TH"
+        ],
+        "originalLanguage": "id",
+        "spokenLanguages": [
+          "Indonesian"
+        ],
+        "directors": [
+          "Wregas Bhanuteja"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt31382021"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Shame and Money",
+      "original_title": "",
+      "director": "Visar Morina",
+      "winner": true,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1553591,
+        "title": "Shame and Money",
+        "originalTitle": "Hatixhja dhe Shabani",
+        "releaseDate": "2026-09-24",
+        "runtimeMin": 129,
+        "countries": [
+          "Kosovo",
+          "Germany",
+          "Slovenia",
+          "Macedonia",
+          "Albania",
+          "Belgium"
+        ],
+        "countryCodes": [
+          "XK",
+          "DE",
+          "SI",
+          "MK",
+          "AL",
+          "BE"
+        ],
+        "originCountryCodes": [
+          "AL",
+          "BE",
+          "DE",
+          "XK",
+          "MK",
+          "SI"
+        ],
+        "originalLanguage": "sq",
+        "spokenLanguages": [
+          "Albanian"
+        ],
+        "directors": [
+          "Visar Morina"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt39140264"
+      }
+    },
+    {
+      "festival": "Sundance",
+      "edition": "2026",
+      "title": "Tell Me Everything",
+      "original_title": "עצמאות",
+      "director": "Moshe Rosenthal",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1404400,
+        "title": "Tell Me Everything",
+        "originalTitle": "עצמאות",
+        "releaseDate": "2026-09-01",
+        "runtimeMin": 109,
+        "countries": [
+          "Israel",
+          "France",
+          "United Kingdom"
+        ],
+        "countryCodes": [
+          "IL",
+          "FR",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "IL"
+        ],
+        "originalLanguage": "he",
+        "spokenLanguages": [
+          "Hebrew"
+        ],
+        "directors": [
+          "Moshe Rosenthal"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt39149971"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "Angh",
+      "original_title": "",
+      "director": "Theja Rio",
+      "winner": true,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1460933,
+        "title": "Angh",
+        "originalTitle": "Angh",
+        "releaseDate": "2026-09-13",
+        "runtimeMin": 104,
+        "countries": [
+          "India"
+        ],
+        "countryCodes": [
+          "IN"
+        ],
+        "originCountryCodes": [
+          "IN"
+        ],
+        "originalLanguage": "my",
+        "spokenLanguages": [
+          "Burmese"
+        ],
+        "directors": [
+          "Theja Rio"
+        ],
+        "genres": [
+          "Drama",
+          "History"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36460247"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "Brace Your Heart",
+      "original_title": "Garrat du Váimmu",
+      "director": "Amanda Kernell",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1432701,
+        "title": "Brace Your Heart",
+        "originalTitle": "Garrat du Váimmu",
+        "releaseDate": "2026-09-15",
+        "runtimeMin": 97,
+        "countries": [
+          "Sweden",
+          "Norway",
+          "Denmark",
+          "France",
+          "Bulgaria",
+          "Iceland"
+        ],
+        "countryCodes": [
+          "SE",
+          "NO",
+          "DK",
+          "FR",
+          "BG",
+          "IS"
+        ],
+        "originCountryCodes": [
+          "SE",
+          "NO",
+          "DK",
+          "IS",
+          "BG"
+        ],
+        "originalLanguage": "se",
+        "spokenLanguages": [
+          "Northern Sami",
+          "Swedish"
+        ],
+        "directors": [
+          "Amanda Kernell"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt29010951"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "Children Untold",
+      "original_title": "わたしの知らない子どもたち",
+      "director": "Miwa Nishikawa",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1692852,
+        "title": "Children Untold",
+        "originalTitle": "わたしの知らない子どもたち",
+        "releaseDate": "2026-10-16",
+        "runtimeMin": 150,
+        "countries": [
+          "Japan"
+        ],
+        "countryCodes": [
+          "JP"
+        ],
+        "originCountryCodes": [
+          "JP"
+        ],
+        "originalLanguage": "ja",
+        "spokenLanguages": [
+          "Japanese",
+          "English",
+          "Korean"
+        ],
+        "directors": [
+          "Miwa Nishikawa"
+        ],
+        "genres": [
+          "Drama",
+          "War"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt42669159"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "Djinn Wedding",
+      "original_title": "Cinlerin Düğünü",
+      "director": "Ferit Karahan",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1709585,
+        "title": "Djinn Wedding",
+        "originalTitle": "Cinlerin Düğünü",
+        "releaseDate": "2026-11-06",
+        "runtimeMin": 132,
+        "countries": [
+          "Turkey"
+        ],
+        "countryCodes": [
+          "TR"
+        ],
+        "originCountryCodes": [
+          "TR"
+        ],
+        "originalLanguage": "tr",
+        "spokenLanguages": [
+          "Turkish"
+        ],
+        "directors": [
+          "Ferit Karahan"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt42761198"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "Idda",
+      "original_title": "",
+      "director": "Irene Dionisio",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1341804,
+        "title": "Idda",
+        "originalTitle": "Idda",
+        "releaseDate": "2026-09-11",
+        "runtimeMin": 93,
+        "countries": [
+          "Italy"
+        ],
+        "countryCodes": [
+          "IT"
+        ],
+        "originCountryCodes": [
+          "IT"
+        ],
+        "originalLanguage": "it",
+        "spokenLanguages": [
+          "Italian"
+        ],
+        "directors": [
+          "Irene Dionisio"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt29303855"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "In the Heart of the South",
+      "original_title": "",
+      "director": "Nyla Innuksuk",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1535659,
+        "title": "In the Heart of the South",
+        "originalTitle": "In the Heart of the South",
+        "releaseDate": "2026-09-10",
+        "runtimeMin": 95,
+        "countries": [
+          "Canada"
+        ],
+        "countryCodes": [
+          "CA"
+        ],
+        "originCountryCodes": [
+          "CA"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Nyla Innuksuk"
+        ],
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37677746"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "Masc",
+      "original_title": "",
+      "director": "Bertil Nilsson",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1735867,
+        "title": "Masc",
+        "originalTitle": "Masc",
+        "releaseDate": "2026-09-12",
+        "runtimeMin": 83,
+        "countries": [
+          "United Kingdom"
+        ],
+        "countryCodes": [
+          "GB"
+        ],
+        "originCountryCodes": [
+          "GB"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Bertil Nilsson"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37578559"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "On Behalf of My Son",
+      "original_title": "Vicentina Pede Desculpas",
+      "director": "Gabriel Martins",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1307474,
+        "title": "On Behalf of My Son",
+        "originalTitle": "Vicentina Pede Desculpas",
+        "releaseDate": "2026-11-05",
+        "runtimeMin": 146,
+        "countries": [
+          "Brazil"
+        ],
+        "countryCodes": [
+          "BR"
+        ],
+        "originCountryCodes": [
+          "BR"
+        ],
+        "originalLanguage": "pt",
+        "spokenLanguages": [
+          "Portuguese"
+        ],
+        "directors": [
+          "Gabriel Martins"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt33402927"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "Silenced Nights",
+      "original_title": "",
+      "director": "Lawrence Fajardo",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1735910,
+        "title": "Silenced Nights",
+        "originalTitle": "Silenced Nights",
+        "releaseDate": "2026-09-16",
+        "runtimeMin": 112,
+        "countries": [
+          "Philippines",
+          "Taiwan",
+          "France"
+        ],
+        "countryCodes": [
+          "PH",
+          "TW",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "PH"
+        ],
+        "originalLanguage": "tl",
+        "spokenLanguages": [
+          "Tagalog"
+        ],
+        "directors": [
+          "Lawrence Fajardo"
+        ],
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt43699618"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "The Smell of Apples",
+      "original_title": "",
+      "director": "John Trengove",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1484181,
+        "title": "The Smell of Apples",
+        "originalTitle": "Die Reuk van Appels",
+        "releaseDate": "2026-09-11",
+        "runtimeMin": 104,
+        "countries": [
+          "South Africa",
+          "Netherlands",
+          "Chile",
+          "France",
+          "United Kingdom"
+        ],
+        "countryCodes": [
+          "ZA",
+          "NL",
+          "CL",
+          "FR",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "ZA",
+          "NL",
+          "CL"
+        ],
+        "originalLanguage": "af",
+        "spokenLanguages": [
+          "Afrikaans",
+          "English"
+        ],
+        "directors": [
+          "John Trengove"
+        ],
+        "genres": [
+          "History",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36594684"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "Wild, Wild East",
+      "original_title": "Dziki Dziki Wschód",
+      "director": "Jan Holoubek",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1514333,
+        "title": "Wild Wild East",
+        "originalTitle": "Dziki, dziki wschód",
+        "releaseDate": "2027-01-08",
+        "runtimeMin": 105,
+        "countries": [
+          "Poland",
+          "Cyprus"
+        ],
+        "countryCodes": [
+          "PL",
+          "CY"
+        ],
+        "originCountryCodes": [
+          "PL"
+        ],
+        "originalLanguage": "pl",
+        "spokenLanguages": [
+          "Polish",
+          "German",
+          "Ukrainian"
+        ],
+        "directors": [
+          "Jan Holoubek"
+        ],
+        "genres": [
+          "War",
+          "Thriller",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36315406"
+      }
+    },
+    {
+      "festival": "TIFF",
+      "edition": "2026",
+      "title": "The World Before",
+      "original_title": "첫세계",
+      "director": "Yoon Dan-bi",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1159810,
+        "title": "The World Before",
+        "originalTitle": "첫세계",
+        "releaseDate": "2026-09-16",
+        "runtimeMin": 115,
+        "countries": [
+          "South Korea"
+        ],
+        "countryCodes": [
+          "KR"
+        ],
+        "originCountryCodes": [
+          "KR"
+        ],
+        "originalLanguage": "ko",
+        "spokenLanguages": [
+          "Korean"
+        ],
+        "directors": [
+          "Yoon Dan-bi"
+        ],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt43699620"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Paper Tiger",
+      "original_title": "",
+      "director": "James Gray",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1381273,
+        "title": "Paper Tiger",
+        "originalTitle": "Paper Tiger",
+        "releaseDate": "2026-11-13",
+        "runtimeMin": 115,
+        "countries": [
+          "United States",
+          "Brazil",
+          "Italy",
+          "France",
+          "Cyprus",
+          "United Kingdom",
+          "Qatar"
+        ],
+        "countryCodes": [
+          "US",
+          "BR",
+          "IT",
+          "FR",
+          "CY",
+          "GB",
+          "QA"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "James Gray"
+        ],
+        "genres": [
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34385689"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Behemoth!",
+      "original_title": "",
+      "director": "Tony Gilroy",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1452168,
+        "title": "Behemoth!",
+        "originalTitle": "Behemoth!",
+        "releaseDate": "2026-12-02",
+        "runtimeMin": 127,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English",
+          "French"
+        ],
+        "directors": [
+          "Tony Gilroy"
+        ],
+        "genres": [
+          "Music",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36415529"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "14th",
+      "original_title": "",
+      "director": "Ava DuVernay",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1732479,
+        "title": "14TH",
+        "originalTitle": "14TH",
+        "releaseDate": "2026-11-27",
+        "runtimeMin": 108,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Ava DuVernay"
+        ],
+        "genres": [
+          "Documentary",
+          "History"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt43682722"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "9 Temples to Heaven",
+      "original_title": "",
+      "director": "Sompot Chidgasornpongse",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1046304,
+        "title": "9 Temples to Heaven",
+        "originalTitle": "9 วัด สู่สวรรค์",
+        "releaseDate": "2026-09-17",
+        "runtimeMin": 140,
+        "countries": [
+          "Thailand",
+          "Norway",
+          "France",
+          "Singapore",
+          "China",
+          "Hong Kong SAR China",
+          "Indonesia"
+        ],
+        "countryCodes": [
+          "TH",
+          "NO",
+          "FR",
+          "SG",
+          "CN",
+          "HK",
+          "ID"
+        ],
+        "originCountryCodes": [
+          "TH"
+        ],
+        "originalLanguage": "th",
+        "spokenLanguages": [
+          "Thai"
+        ],
+        "directors": [
+          "Sompot Chidgasornpongse"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37740247"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "All of a Sudden",
+      "original_title": "Soudain",
+      "director": "Ryusuke Hamaguchi",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1476614,
+        "title": "All of a Sudden",
+        "originalTitle": "急に具合が悪くなる",
+        "releaseDate": "2026-06-19",
+        "runtimeMin": 197,
+        "countries": [
+          "Japan",
+          "France",
+          "Belgium",
+          "Germany"
+        ],
+        "countryCodes": [
+          "JP",
+          "FR",
+          "BE",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "JP"
+        ],
+        "originalLanguage": "ja",
+        "spokenLanguages": [
+          "French",
+          "Japanese",
+          "English"
+        ],
+        "directors": [
+          "Ryusuke Hamaguchi"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36834996"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Bitter Christmas",
+      "original_title": "Amarga Navidad",
+      "director": "Pedro Almodóvar",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1088548,
+        "title": "Bitter Christmas",
+        "originalTitle": "Amarga Navidad",
+        "releaseDate": "2026-03-20",
+        "runtimeMin": 111,
+        "countries": [
+          "Spain"
+        ],
+        "countryCodes": [
+          "ES"
+        ],
+        "originCountryCodes": [
+          "ES"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
+        ],
+        "directors": [
+          "Pedro Almodóvar"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt28088049"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Clarissa",
+      "original_title": "",
+      "director": "Arie Esiri;Chuko Esiri",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1630464,
+        "title": "Clarissa",
+        "originalTitle": "Clarissa",
+        "releaseDate": "2026-12-11",
+        "runtimeMin": 125,
+        "countries": [
+          "United States",
+          "Nigeria"
+        ],
+        "countryCodes": [
+          "US",
+          "NG"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Chuko Esiri",
+          "Arie Esiri"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt33335610"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Dao",
+      "original_title": "",
+      "director": "Alain Gomis",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1135582,
+        "title": "Dao",
+        "originalTitle": "Dao",
+        "releaseDate": "2026-04-29",
+        "runtimeMin": 192,
+        "countries": [
+          "France",
+          "Guinea-Bissau",
+          "Senegal"
+        ],
+        "countryCodes": [
+          "FR",
+          "GW",
+          "SN"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French",
+          "Wolof"
+        ],
+        "directors": [
+          "Alain Gomis"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32358921"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "The Day She Returns",
+      "original_title": "",
+      "director": "Hong Sang-soo",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1498915,
+        "title": "The Day She Returns",
+        "originalTitle": "그녀가 돌아온 날",
+        "releaseDate": "2026-05-06",
+        "runtimeMin": 85,
+        "countries": [
+          "South Korea"
+        ],
+        "countryCodes": [
+          "KR"
+        ],
+        "originCountryCodes": [
+          "KR"
+        ],
+        "originalLanguage": "ko",
+        "spokenLanguages": [
+          "Korean"
+        ],
+        "directors": [
+          "Hong Sang-soo"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt39368030"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "I Deserve a Lover Whose Every Rise Sets Fiery Dooms Raging Across the Skies",
+      "original_title": "",
+      "director": "Mani Haghighi",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1743728,
+        "title": "I Deserve a Lover Whose Every Rise Sets Fiery Dooms Raging Across the Skies",
+        "originalTitle": "مرا عاشق چنان باید که هر باری که برخیزد قیامت‌های پرآتش ز هر سویی برانگیزد",
+        "releaseDate": "2026-09-30",
+        "runtimeMin": 76,
+        "countries": [
+          "Iran"
+        ],
+        "countryCodes": [
+          "IR"
+        ],
+        "originCountryCodes": [
+          "IR"
+        ],
+        "originalLanguage": "fa",
+        "spokenLanguages": [
+          "Turkish",
+          "Persian"
+        ],
+        "directors": [
+          "Mani Haghighi"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt43748683"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "The Diary of a Chambermaid",
+      "original_title": "Le Journal d'une femme de chambre",
+      "director": "Radu Jude",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1472813,
+        "title": "The Diary of a Chambermaid",
+        "originalTitle": "Le Journal d'une femme de chambre",
+        "releaseDate": "2026-10-23",
+        "runtimeMin": 94,
+        "countries": [
+          "France",
+          "Romania"
+        ],
+        "countryCodes": [
+          "FR",
+          "RO"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "English",
+          "French",
+          "Romanian"
+        ],
+        "directors": [
+          "Radu Jude"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt38785098"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Double Freedom",
+      "original_title": "La libertad doble",
+      "director": "Lisandro Alonso",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1387981,
+        "title": "Double Freedom",
+        "originalTitle": "La libertad doble",
+        "releaseDate": "2026-11-25",
+        "runtimeMin": 100,
+        "countries": [
+          "Chile",
+          "Argentina",
+          "Luxembourg",
+          "Germany",
+          "United Kingdom",
+          "United States"
+        ],
+        "countryCodes": [
+          "CL",
+          "AR",
+          "LU",
+          "DE",
+          "GB",
+          "US"
+        ],
+        "originCountryCodes": [
+          "AR"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
+        ],
+        "directors": [
+          "Lisandro Alonso"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt33037660"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "The Dreamed Adventure",
+      "original_title": "Das geträumte Abenteuer",
+      "director": "Valeska Grisebach",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1013822,
+        "title": "The Dreamed Adventure",
+        "originalTitle": "Das geträumte Abenteuer",
+        "releaseDate": "2026-07-15",
+        "runtimeMin": 167,
+        "countries": [
+          "Germany",
+          "France",
+          "Austria",
+          "Bulgaria"
+        ],
+        "countryCodes": [
+          "DE",
+          "FR",
+          "AT",
+          "BG"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "Bulgarian"
+        ],
+        "directors": [
+          "Valeska Grisebach"
+        ],
+        "genres": [
+          "Drama",
+          "Crime"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt21188986"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Everything Else Is Noise",
+      "original_title": "Todo lo demás es ruido",
+      "director": "Nicolás Pereda",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1616861,
+        "title": "Everything Else Is Noise",
+        "originalTitle": "Lo demás es ruido",
+        "releaseDate": "2026-11-28",
+        "runtimeMin": 71,
+        "countries": [
+          "Mexico",
+          "Germany",
+          "Canada"
+        ],
+        "countryCodes": [
+          "MX",
+          "DE",
+          "CA"
+        ],
+        "originCountryCodes": [
+          "MX"
+        ],
+        "originalLanguage": "es",
+        "spokenLanguages": [
+          "Spanish"
+        ],
+        "directors": [
+          "Nicolás Pereda"
+        ],
+        "genres": [
+          "Comedy",
+          "Music"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt39383384"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Everytime",
+      "original_title": "",
+      "director": "Sandra Wollner",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1655419,
+        "title": "Everytime",
+        "originalTitle": "Everytime",
+        "releaseDate": "2026-08-06",
+        "runtimeMin": 121,
+        "countries": [
+          "Austria",
+          "Germany"
+        ],
+        "countryCodes": [
+          "AT",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "AT"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "German",
+          "Spanish",
+          "English"
+        ],
+        "directors": [
+          "Sandra Wollner"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt41592057"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Fatherland",
+      "original_title": "",
+      "director": "Paweł Pawlikowski",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1437696,
+        "title": "Fatherland",
+        "originalTitle": "Fatherland",
+        "releaseDate": "2026-06-19",
+        "runtimeMin": 82,
+        "countries": [
+          "Poland",
+          "Germany",
+          "France",
+          "Italy",
+          "United Kingdom"
+        ],
+        "countryCodes": [
+          "PL",
+          "DE",
+          "FR",
+          "IT",
+          "GB"
+        ],
+        "originCountryCodes": [
+          "PL"
+        ],
+        "originalLanguage": "pl",
+        "spokenLanguages": [
+          "German",
+          "English",
+          "Russian",
+          "French",
+          "Polish"
+        ],
+        "directors": [
+          "Paweł Pawlikowski"
+        ],
+        "genres": [
+          "Drama",
+          "History"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37304295"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "La Gradiva",
+      "original_title": "",
+      "director": "Marine Atlan",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1154730,
+        "title": "La Gradiva",
+        "originalTitle": "La Gradiva",
+        "releaseDate": "2026-10-21",
+        "runtimeMin": 145,
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "countryCodes": [
+          "FR",
+          "IT"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French",
+          "Italian",
+          "English"
+        ],
+        "directors": [
+          "Marine Atlan"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt36107185"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "I Rarely Wake Up Dreaming",
+      "original_title": "",
+      "director": "Isabelle Stever",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1522183,
+        "title": "I Rarely Wake Up Dreaming",
+        "originalTitle": "I Rarely Wake Up Dreaming",
+        "releaseDate": "2027-02-25",
+        "runtimeMin": 100,
+        "countries": [
+          "Germany",
+          "Ukraine"
+        ],
+        "countryCodes": [
+          "DE",
+          "UA"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "uk",
+        "spokenLanguages": [
+          "Ukrainian"
+        ],
+        "directors": [
+          "Isabelle Stever"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt27219293"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "The Loneliest Man in Town",
+      "original_title": "",
+      "director": "Tizza Covi;Rainer Frimmel",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1426957,
+        "title": "The Loneliest Man in Town",
+        "originalTitle": "The Loneliest Man in Town",
+        "releaseDate": "2026-11-13",
+        "runtimeMin": 86,
+        "countries": [
+          "Austria"
+        ],
+        "countryCodes": [
+          "AT"
+        ],
+        "originCountryCodes": [
+          "AT"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "German",
+          "English"
+        ],
+        "directors": [
+          "Tizza Covi",
+          "Rainer Frimmel"
+        ],
+        "genres": [
+          "Music",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt39382808"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "A Long Winter",
+      "original_title": "",
+      "director": "Andrew Haigh",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1534221,
+        "title": "A Long Winter",
+        "originalTitle": "A Long Winter",
+        "releaseDate": "2026-12-04",
+        "runtimeMin": 119,
+        "countries": [
+          "United Kingdom",
+          "Canada"
+        ],
+        "countryCodes": [
+          "GB",
+          "CA"
+        ],
+        "originCountryCodes": [
+          "GB"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Andrew Haigh"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt38220998"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "The Man I Love",
+      "original_title": "",
+      "director": "Ira Sachs",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1458914,
+        "title": "The Man I Love",
+        "originalTitle": "The Man I Love",
+        "releaseDate": "2027-02-03",
+        "runtimeMin": 95,
+        "countries": [
+          "United States",
+          "France"
+        ],
+        "countryCodes": [
+          "US",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Ira Sachs"
+        ],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37522972"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "A Man of His Time",
+      "original_title": "Notre salut",
+      "director": "Emmanuel Marre",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1318864,
+        "title": "A Man of His Time",
+        "originalTitle": "Notre salut",
+        "releaseDate": "2026-09-30",
+        "runtimeMin": 155,
+        "countries": [
+          "France",
+          "Belgium"
+        ],
+        "countryCodes": [
+          "FR",
+          "BE"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
+        ],
+        "directors": [
+          "Emmanuel Marre"
+        ],
+        "genres": [
+          "History",
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt41593304"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Minotaur",
+      "original_title": "Минотавр",
+      "director": "Andrey Zvyagintsev",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 848700,
+        "title": "Minotaur",
+        "originalTitle": "Minotaure",
+        "releaseDate": "2026-10-14",
+        "runtimeMin": 142,
+        "countries": [
+          "France",
+          "Latvia",
+          "United States",
+          "Switzerland",
+          "Germany"
+        ],
+        "countryCodes": [
+          "FR",
+          "LV",
+          "US",
+          "CH",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "Russian"
+        ],
+        "directors": [
+          "Andrei Zvyagintsev"
+        ],
+        "genres": [
+          "Drama",
+          "Crime",
+          "Thriller"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37118301"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Misty Green",
+      "original_title": "",
+      "director": "Chris Rock",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1381221,
+        "title": "Misty Green",
+        "originalTitle": "Misty Green",
+        "releaseDate": "2026-10-09",
+        "runtimeMin": 103,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Chris Rock"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34385184"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "My Undesirable Friends: Part II – Exile",
+      "original_title": "",
+      "director": "Julia Loktev",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1594307,
+        "title": "My Undesirable Friends: Part II - Exile",
+        "originalTitle": "My Undesirable Friends: Part II - Exile",
+        "releaseDate": "2026-10-09",
+        "runtimeMin": 355,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "Russian",
+          "Ukrainian",
+          "English"
+        ],
+        "directors": [
+          "Julia Loktev"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt39317981"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "My Wife Cries",
+      "original_title": "Meine Frau weint",
+      "director": "Angela Schanelec",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1152312,
+        "title": "My Wife Cries",
+        "originalTitle": "Meine Frau weint",
+        "releaseDate": "2026-06-11",
+        "runtimeMin": 93,
+        "countries": [
+          "Germany",
+          "France"
+        ],
+        "countryCodes": [
+          "DE",
+          "FR"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "German"
+        ],
+        "directors": [
+          "Angela Schanelec"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt34934816"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Nowhere to Lay My Eyes",
+      "original_title": "",
+      "director": "Hong Sang-soo",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1728590,
+        "title": "Nowhere to Lay My Eyes",
+        "originalTitle": "눈 둘 데가 없네",
+        "releaseDate": "2026-10-21",
+        "runtimeMin": 73,
+        "countries": [
+          "South Korea"
+        ],
+        "countryCodes": [
+          "KR"
+        ],
+        "originCountryCodes": [
+          "KR"
+        ],
+        "originalLanguage": "ko",
+        "spokenLanguages": [
+          "Korean"
+        ],
+        "directors": [
+          "Hong Sang-soo"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt43663820"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Once Upon a Time in Harlem",
+      "original_title": "",
+      "director": "William Greaves;David Greaves",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1596300,
+        "title": "Once Upon a Time in Harlem",
+        "originalTitle": "Once Upon a Time in Harlem",
+        "releaseDate": "2026-10-16",
+        "runtimeMin": 100,
+        "countries": [
+          "United States"
+        ],
+        "countryCodes": [
+          "US"
+        ],
+        "originCountryCodes": [
+          "US"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "David Greaves",
+          "William Greaves"
+        ],
+        "genres": [
+          "Documentary"
+        ],
+        "format": "Documentary",
+        "imdbId": "tt39163347"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Possible Love",
+      "original_title": "가능한 사랑",
+      "director": "Lee Chang-dong",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1483525,
+        "title": "Possible Love",
+        "originalTitle": "가능한 사랑",
+        "releaseDate": "2026-09-23",
+        "runtimeMin": 167,
+        "countries": [
+          "South Korea",
+          "United States"
+        ],
+        "countryCodes": [
+          "KR",
+          "US"
+        ],
+        "originCountryCodes": [
+          "KR"
+        ],
+        "originalLanguage": "ko",
+        "spokenLanguages": [
+          "Korean",
+          "English"
+        ],
+        "directors": [
+          "Lee Chang-dong"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt37803364"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Rose",
+      "original_title": "",
+      "director": "Markus Schleinzer",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1176962,
+        "title": "Rose",
+        "originalTitle": "Rose",
+        "releaseDate": "2026-04-17",
+        "runtimeMin": 94,
+        "countries": [
+          "Austria",
+          "Germany"
+        ],
+        "countryCodes": [
+          "AT",
+          "DE"
+        ],
+        "originCountryCodes": [
+          "DE"
+        ],
+        "originalLanguage": "de",
+        "spokenLanguages": [
+          "German"
+        ],
+        "directors": [
+          "Markus Schleinzer"
+        ],
+        "genres": [
+          "Drama",
+          "History",
+          "War"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt25399154"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "Tender Loving Care",
+      "original_title": "",
+      "director": "Mike Leigh",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1370191,
+        "title": "Tender Loving Care",
+        "originalTitle": "Tender Loving Care",
+        "releaseDate": "2026-12-11",
+        "runtimeMin": 108,
+        "countries": [
+          "United Kingdom",
+          "United States",
+          "Singapore"
+        ],
+        "countryCodes": [
+          "GB",
+          "US",
+          "SG"
+        ],
+        "originCountryCodes": [
+          "GB"
+        ],
+        "originalLanguage": "en",
+        "spokenLanguages": [
+          "English"
+        ],
+        "directors": [
+          "Mike Leigh"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt35638092"
+      }
+    },
+    {
+      "festival": "New York",
+      "edition": "2026",
+      "title": "The Unknown",
+      "original_title": "L'Inconnue",
+      "director": "Arthur Harari",
+      "winner": false,
+      "imdb_id": "",
+      "match": "high",
+      "tmdb": {
+        "id": 1182935,
+        "title": "The Unknown",
+        "originalTitle": "L'Inconnue",
+        "releaseDate": "2026-08-26",
+        "runtimeMin": 140,
+        "countries": [
+          "France",
+          "Italy"
+        ],
+        "countryCodes": [
+          "FR",
+          "IT"
+        ],
+        "originCountryCodes": [
+          "FR"
+        ],
+        "originalLanguage": "fr",
+        "spokenLanguages": [
+          "French"
+        ],
+        "directors": [
+          "Arthur Harari"
+        ],
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Horror"
+        ],
+        "format": "Fiction",
+        "imdbId": "tt32359586"
       }
     }
   ]
