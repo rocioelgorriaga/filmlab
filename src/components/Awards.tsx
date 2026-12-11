@@ -1,16 +1,20 @@
 import Link from "next/link";
-import { scopeLabel } from "@/lib/data";
+import { filmsIn, scopeLabel } from "@/lib/data";
 import { awardsByFestival, type Edition } from "@/lib/insights";
 import { PaletteBar } from "./PaletteBar";
 import { Section } from "./Section";
 
 export function Awards({ edition }: { edition: Edition }) {
   const { groups, total, shown } = awardsByFestival(edition);
+  // Some festivals (e.g. a non-competitive main slate) give no prizes: say so instead of leaving a gap.
+  const none = groups.filter((g) => filmsIn(edition).every((f) => f.festival !== g.festival || f.awards.length === 0));
   return (
     <Section
       id="awards"
       title="Awards"
-      intro={`The ${scopeLabel(edition)} competition prizes, top prize first. ${
+      intro={`The ${scopeLabel(edition)} prizes, top prize first.${
+        none.length ? ` ${none.map((g) => g.label).join(" and ")} ${none.length > 1 ? "give" : "gives"} no prizes.` : ""
+      } ${
         shown < total ? `${shown} of ${total} shown: films without enough images yet are left out. ` : ""
       }Select a film to open it.`}
     >

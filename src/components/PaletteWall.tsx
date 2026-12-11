@@ -11,7 +11,7 @@ export function PaletteWall({ edition }: { edition: Edition }) {
     <Section
       id="palettes"
       title="All palettes"
-      intro={`${analysed.length} films from the ${scopeLabel(edition)} official competitions, by festival. Select one to open it.`}
+      intro={`${analysed.length} films from the ${scopeLabel(edition)} official selections, by festival. Select one to open it.`}
     >
       {festivalsIn(edition).map((fe) => {
         const list = analysed

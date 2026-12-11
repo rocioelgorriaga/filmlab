@@ -18,7 +18,14 @@ export const FESTIVAL_INFO: Record<string, FestivalInfo> = {
   Venice: { label: "Venice", country: "Italy", hostLanguages: ["Italian"], topPrize: "Golden Lion" },
   Berlin: { label: "Berlinale", country: "Germany", hostLanguages: ["German"], topPrize: "Golden Bear" },
   "San Sebastián": { label: "San Sebastián", country: "Spain", hostLanguages: ["Spanish", "Basque", "Catalan", "Galician"], topPrize: "Golden Shell" },
-  Locarno: { label: "Locarno", country: "Switzerland", hostLanguages: ["German", "French", "Italian", "Romansh"], topPrize: "Golden Leopard" },
+  // Locarno: French is used as its main language (decision for filmlab), not all four Swiss languages.
+  Locarno: { label: "Locarno", country: "Switzerland", hostLanguages: ["French"], topPrize: "Golden Leopard" },
+  // TIFF: only Platform is juried, so it is the section filmlab follows.
+  TIFF: { label: "TIFF", country: "Canada", hostLanguages: ["English", "French"], topPrize: "Platform Prize" },
+  // Sundance: U.S. Dramatic and World Cinema Dramatic competitions (two grand jury prizes).
+  Sundance: { label: "Sundance", country: "United States of America", hostLanguages: ["English"], topPrize: "Grand Jury Prize" },
+  // New York: the Main Slate. Not a competition: no prizes.
+  "New York": { label: "New York", country: "United States of America", hostLanguages: ["English"], topPrize: "" },
 };
 
 /** Preferred display order; festivals not listed go after, alphabetically. */
@@ -31,11 +38,11 @@ export function festivalsOf(films: Film[]): Festival[] {
 }
 
 export const festivalLabel = (f: Festival) => FESTIVAL_INFO[f]?.label ?? f;
-export const topPrize = (f: Festival) => FESTIVAL_INFO[f]?.topPrize ?? "top prize";
+export const topPrize = (f: Festival) => FESTIVAL_INFO[f]?.topPrize || "top prize";
 export const hostLanguages = (f: Festival) => FESTIVAL_INFO[f]?.hostLanguages ?? [];
 
-/** "Cannes, Venice, the Berlinale, San Sebastián and Locarno" */
+/** "Cannes, Venice, the Berlinale…" */
 export function festivalSentence(list: Festival[]): string {
-  const names = list.map((f) => (f === "Berlin" ? "the Berlinale" : festivalLabel(f)));
+  const names = list.map((f) => (f === "Berlin" ? "the Berlinale" : f === "New York" ? "the New York Film Festival" : festivalLabel(f)));
   return names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : (names[0] ?? "");
 }

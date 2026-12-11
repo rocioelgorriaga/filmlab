@@ -29,7 +29,7 @@ consultar `node_modules/next/dist/docs/` antes de usar APIs de Next.
 - `dataLevel`: `fingerprint` (película completa), `palette` (8+ imágenes) o `insufficient` (no va al scatter,
   sí al buscador; PRD v1.2 opción A). Métricas sin datos = `null`; el scatter solo ofrece métricas con 5+ películas.
 - Varios años: una lista por edición (`data/seed/competitions-<año>.csv`, `awards-<año>.csv`). Los scripts y workflows
-  procesan todos los años. Hoy: 2025 y 2026. 2026: 49 con paleta, 50 insuficientes.
+  procesan todos los años. Hoy: 2025 y 2026.
 - Premios oficiales en `data/seed/awards-<año>.csv` (orden oficial = orden del archivo). En la home solo se listan
   premios de películas con paleta.
 - Idioma original (`language`) y hablados (`languages`) vienen de TMDB.
@@ -60,6 +60,10 @@ Tareas chicas, una por vez. No agregar dependencias sin avisar.
   los 3 colores), explorador, festivales (`FestivalCompare.tsx`, las tres miradas), premios, juego y todas las paletas.
   Tarjetas de hallazgos: `InsightCards.tsx` (las que tienen params configuran el scatter vía URL).
   Textos y cifras se calculan en `src/lib/insights.ts`: no escribir números a mano en los componentes.
+- Festivales (hoy): Cannes, Venecia, Berlinale, San Sebastián, Locarno (competencias oficiales), TIFF (Platform, su única
+  sección con jurado), Sundance (U.S. Dramatic + World Cinema Dramatic: dos grandes premios por año) y New York (Main
+  Slate: no es competencia, sin premios). Una película en dos festivales es dos filas; las cifras clave la cuentan una vez.
+  Locarno usa el francés como idioma anfitrión (decisión de Rocío).
 - Festivales = lista abierta: salen de los datos (`festivalsOf`). `src/lib/festivals.ts` solo agrega nombre visible,
   país e idiomas anfitriones y premio mayor. Nunca escribir la lista de festivales a mano en textos.
 - Duración e idioma están para todas las películas: en el scatter, si ningún eje es de color (métricas sin `visual`),

@@ -46,7 +46,7 @@ export function LanguageChart({ rows }: { rows: Row[] }) {
                 )}
               </div>
               <p className="mt-1 flex flex-wrap gap-x-4 text-xs text-ink tabular-nums">
-                {GROUPS.map((g) => (
+                {GROUPS.filter((g) => g.key !== "english" || !r.hostLanguages.includes("English")).map((g) => (
                   <span key={g.key}>
                     <span className="sr-only">{g.label}: </span>
                     <span className="inline-block size-2 rounded-sm align-middle" style={{ backgroundColor: g.color }} aria-hidden="true" />{" "}

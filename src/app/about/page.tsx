@@ -21,7 +21,7 @@ export default function AboutPage() {
         <BackToExplorer />
         <h1 className="font-display mt-6 text-4xl font-medium tracking-tight">About the data</h1>
         <p className="mt-4 text-lg leading-8 text-ink-soft">
-          filmlab covers the {films.length} films in the {scopeLabel(null)} official competitions of{" "}
+          filmlab covers the {films.length} films in the {scopeLabel(null)} official selections of{" "}
           {festivalSentence(festivalsOf(films))}. Length, language and countries come from TMDB for every film;{" "}
           {plotted} also have enough images for their colors to be analysed. More festivals will be added.
         </p>

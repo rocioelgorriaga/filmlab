@@ -45,7 +45,11 @@ export function HomeView({ edition }: { edition: Edition }) {
   const example =
     pool.find((f) => f.id === "cannes-2025-the-secret-agent" && f.palette.length) ??
     [...analysedIn(edition)].sort((a, b) => b.avgSaturation! - a.avgSaturation!)[Math.floor(analysedIn(edition).length / 5)];
-  const guessable = analysedIn(edition).map(({ id, title, director, festival, palette }) => ({ id, title, director, festival, palette }));
+  // A film selected by two festivals appears once in the game.
+  const seen = new Set<string | number>();
+  const guessable = analysedIn(edition)
+    .filter((f) => !seen.has(f.tmdbId ?? f.id) && Boolean(seen.add(f.tmdbId ?? f.id)))
+    .map(({ id, title, director, festival, palette }) => ({ id, title, director, festival, palette }));
   const length = lengthStats(edition);
   const lengthRows = length.rows
     .filter((r) => r.films.length)
@@ -63,12 +67,12 @@ export function HomeView({ edition }: { edition: Edition }) {
       <div className="mx-auto w-full max-w-5xl px-6 pt-6 pb-10 sm:pt-10">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <h1 className="font-display max-w-2xl text-4xl font-medium leading-[1.1] tracking-tight sm:text-5xl">
-            What festival competitions choose to show, in data.
+            What film festivals choose to show, in data.
           </h1>
           {EDITIONS.length > 1 && <YearSelect editions={EDITIONS} current={edition} />}
         </div>
         <p className="mt-5 text-lg leading-8 text-ink-soft">
-          Length, language and color of every film in the {scope} official competitions of{" "}
+          Length, language and color of every film selected for the {scope} editions of{" "}
           {festivalsSentence(edition)}, measured film by film.
         </p>
         {hero && (
@@ -96,7 +100,7 @@ export function HomeView({ edition }: { edition: Edition }) {
       <SectionNav />
 
       <main className="flex-1">
-        <Section id="highlights" title="Highlights" intro={`What stands out in the ${scope} competitions. Each finding links to the chart.`}>
+        <Section id="highlights" title="Highlights" intro={`What stands out in the ${scope} selections. Each finding links to the chart.`}>
           <InsightCards items={highlights(edition)} showLens />
         </Section>
 

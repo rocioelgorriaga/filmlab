@@ -46,7 +46,7 @@ export function GuessTheFilm({ films, scope }: { films: GuessFilm[]; scope: stri
   }
 
   return (
-    <Section id="guess" title="Guess the film" intro={`One palette, four titles. How well do you know the ${scope} competitions?`}>
+    <Section id="guess" title="Guess the film" intro={`One palette, four titles. How well do you know the ${scope} selections?`}>
       <div className="rounded-md bg-white p-5 sm:p-6">
         {!round ? (
           <button type="button" onClick={next} className="rounded-md bg-ink px-5 py-2.5 text-sm text-paper hover:opacity-90">

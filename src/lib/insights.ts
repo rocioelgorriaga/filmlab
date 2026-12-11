@@ -33,7 +33,8 @@ export function keyNumbers(e: Edition) {
   const editions = new Set(all.map((f) => `${f.festival}-${f.edition}`)).size;
   const fests = festivalsIn(e).length;
   return [
-    { value: String(all.length), label: "Films in competition" },
+    // A film shown at two festivals (e.g. Cannes and New York) counts once here.
+    { value: String(new Set(all.map((f) => f.tmdbId ?? f.id)).size), label: "Films" },
     editions > fests ? { value: String(editions), label: "Festival editions" } : { value: String(fests), label: "Festivals" },
     { value: String(languagesIn(all).length), label: "Languages" },
     { value: hm(median(runtimes(all))), label: "Median length" },
@@ -215,7 +216,7 @@ export function lengthInsights(e: Edition): Insight[] {
     out.push({
       lens: "length",
       title: Math.abs(diff) < 5 ? "Winners aren’t longer" : diff > 0 ? "Winners run longer" : "Winners run shorter",
-      body: `The ${L.winners} top-prize winners have a median of ${hm(L.winnersMedian)}, against ${hm(L.othersMedian)} for the rest of the competition${
+      body: `The ${L.winners} top-prize winners have a median of ${hm(L.winnersMedian)}, against ${hm(L.othersMedian)} for the rest of the selection${
         Math.abs(diff) < 5 ? ": length doesn’t predict the prize." : ` (${Math.abs(diff)} minutes ${diff > 0 ? "more" : "less"}).`
       }`,
       params: { x: "runtime", y: "countries", color: "winner" },
@@ -225,7 +226,7 @@ export function lengthInsights(e: Edition): Insight[] {
     out.push({
       lens: "length",
       title: "From 1 to 3 hours",
-      body: `${L.longest.title} (${L.longest.runtimeMin} min) is the longest film in competition; ${L.shortest.title} (${L.shortest.runtimeMin} min), the shortest. ${pct(L.long, L.all.length)}% of all films pass two hours.`,
+      body: `${L.longest.title} (${L.longest.runtimeMin} min) is the longest film selected; ${L.shortest.title} (${L.shortest.runtimeMin} min), the shortest. ${pct(L.long, L.all.length)}% of all films pass two hours.`,
       params: { x: "runtime", y: "countries", film: L.longest.id },
     });
   }
@@ -242,11 +243,12 @@ export function languageInsights(e: Edition): Insight[] {
     out.push({
       lens: "language",
       title: `${most.label} speaks the most languages`,
-      body: `${most.languages.length} languages in ${most.total} films. Across all competitions, films are in ${S.languages.length} languages; the most common are ${list(S.languages.slice(0, 3).map(([l, n]) => `${l} (${n})`))}.`,
+      body: `${most.languages.length} languages in ${most.total} films. Across all festivals, films are in ${S.languages.length} languages; the most common are ${list(S.languages.slice(0, 3).map(([l, n]) => `${l} (${n})`))}.`,
       params: { x: "runtime", y: "countries", festival: most.festival },
     });
   }
-  const local = rows.filter((r) => r.hostLanguages.length).sort((a, b) => b.host / b.total - a.host / a.total);
+  // English-speaking hosts are left out: there, "local" and "English" are the same thing.
+  const local = rows.filter((r) => r.hostLanguages.length && !r.hostLanguages.includes("English")).sort((a, b) => b.host / b.total - a.host / a.total);
   if (local.length >= 2) {
     const [a, z] = [local[0], local.at(-1)!];
     out.push({
@@ -256,7 +258,7 @@ export function languageInsights(e: Edition): Insight[] {
       params: { x: "runtime", y: "countries", lang: a.hostLanguages[0], festival: a.festival },
     });
   }
-  const english = S.rows.reduce((n, r) => n + r.english, 0);
+  const english = filmsIn(e).filter((f) => f.language === "English").length;
   out.push({
     lens: "language",
     title: "English is not the default",
@@ -343,7 +345,7 @@ export function colorInsights(e: Edition): Insight[] {
     out.push({
       lens: "countries",
       title: `${cp.top[0][0]} is everywhere`,
-      body: `${cp.top[0][0]} co-produced ${cp.top[0][1]} of the ${cp.total} films in the ${label} competitions, followed by ${cp.top[1][0]} (${cp.top[1][1]}) and ${cp.top[2][0]} (${cp.top[2][1]}). ${cp.multi} films had more than one producing country.`,
+      body: `${cp.top[0][0]} co-produced ${cp.top[0][1]} of the ${cp.total} films in the ${label} selections, followed by ${cp.top[1][0]} (${cp.top[1][1]}) and ${cp.top[2][0]} (${cp.top[2][1]}). ${cp.multi} films had more than one producing country.`,
       params: { x: "saturation", y: "brightness", country: cp.top[0][0] },
     });
   }

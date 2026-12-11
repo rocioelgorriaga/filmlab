@@ -194,7 +194,7 @@ export function Explorer({ edition = null }: { edition?: number | null }) {
       ...(colorMode.groups.length > 1 ? colorMode.groups.map((g) => ({ label: g.label, color: g.color })) : []),
       ...(filtered ? [{ label: "Other films", color: CONTEXT_GRAY }] : []),
     ];
-    const sub = `${shown} films from the ${scopeLabel(edition)} official competitions${focusLabel ? `, ${focusLabel}` : ""}`;
+    const sub = `${shown} films from the ${scopeLabel(edition)} official selections${focusLabel ? `, ${focusLabel}` : ""}`;
     void exportChart(svg, `${y.label} by ${x.label.toLowerCase()}`, sub, legend);
   }
 
