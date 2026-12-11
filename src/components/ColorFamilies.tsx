@@ -1,0 +1,21 @@
+interface FamilyPart { key: string; label: string; pct: number; hex: string }
+
+export function ColorFamilies({ parts }: { parts: FamilyPart[] }) {
+  return (
+    <div className="rounded-md bg-white p-5">
+      <p className="text-sm text-ink-soft">Share of all palettes by color family</p>
+      <div className="mt-3 flex h-12 gap-[2px] overflow-hidden rounded-sm">
+        {parts.map((p) => (
+          <div key={p.key} className="h-full" style={{ flex: p.pct, backgroundColor: p.hex }} aria-hidden="true" />
+        ))}
+      </div>
+      <ul className="mt-2 flex flex-wrap gap-x-6 text-sm text-ink tabular-nums">
+        {parts.map((p) => (
+          <li key={p.key}>
+            {p.label} {p.pct}%
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}

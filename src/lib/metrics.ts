@@ -9,11 +9,14 @@ export interface Metric {
   /** One-line plain-language definition (used in hints and the glossary later) */
   hint: string;
   value: (f: Film) => number | null;
+  /** Measured from images: only films with enough images have it */
+  visual?: boolean;
 }
 
 export const METRICS: Metric[] = [
   {
     key: "asl",
+    visual: true,
     label: "Average shot length",
     unit: "s",
     hint: "Average time between cuts. Higher means slower editing. Needs the full film.",
@@ -21,6 +24,7 @@ export const METRICS: Metric[] = [
   },
   {
     key: "brightness",
+    visual: true,
     label: "Brightness",
     unit: "0–100",
     hint: "How light or dark the film looks on average (CIE lightness).",
@@ -28,6 +32,7 @@ export const METRICS: Metric[] = [
   },
   {
     key: "saturation",
+    visual: true,
     label: "Saturation",
     unit: "0–100",
     hint: "How vivid the colors are, from black and white (0) to intense.",
@@ -35,6 +40,7 @@ export const METRICS: Metric[] = [
   },
   {
     key: "color-variation",
+    visual: true,
     label: "Color variation",
     unit: "0–100",
     hint: "How much the characteristic color shifts along the film. Needs the full film.",

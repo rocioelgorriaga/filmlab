@@ -3,6 +3,7 @@ import { BackToExplorer } from "@/components/BackToExplorer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { films, scopeLabel } from "@/lib/data";
+import { festivalSentence, festivalsOf } from "@/lib/festivals";
 
 export const metadata: Metadata = {
   title: "About the data · filmlab",
@@ -20,8 +21,9 @@ export default function AboutPage() {
         <BackToExplorer />
         <h1 className="font-display mt-6 text-4xl font-medium tracking-tight">About the data</h1>
         <p className="mt-4 text-lg leading-8 text-ink-soft">
-          filmlab covers the {films.length} films in the {scopeLabel(null)} official competitions of Cannes, Venice,
-          the Berlinale, San Sebastián and Locarno. {plotted} have enough images to be analysed today.
+          filmlab covers the {films.length} films in the {scopeLabel(null)} official competitions of{" "}
+          {festivalSentence(festivalsOf(films))}. Length, language and countries come from TMDB for every film;{" "}
+          {plotted} also have enough images for their colors to be analysed. More festivals will be added.
         </p>
 
         <h2 className="font-display mt-10 text-2xl font-medium tracking-tight">Two levels of data</h2>

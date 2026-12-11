@@ -3,7 +3,8 @@
 
 export const SEGMENT_COUNT = 48;
 
-export type Festival = "Cannes" | "Venice" | "Berlin" | "San Sebastián" | "Locarno";
+/** Festival name as written in data/seed (open list: festivals are added by adding seed files). */
+export type Festival = string;
 
 export type FilmFormat = "Fiction" | "Documentary" | "Animation";
 

@@ -54,10 +54,16 @@ Tareas chicas, una por vez. No agregar dependencias sin avisar.
 ## Visualización
 - Rutas: `/` = todos los años, `/2025`, `/2026` = un año (`src/app/[year]`). Las dos usan `HomeView.tsx`;
   `YearSelect.tsx` cambia de ruta. Los insights se calculan por año (`Edition = number | null` en `insights.ts`).
-- Home (scroll narrativo): portada + cifras clave, navegación por secciones, How to read (`HowToRead.tsx`),
-  What the data says (`DataInsights.tsx`, algunas tarjetas configuran el scatter vía URL), explorador, festivales
-  (`FestivalCompare.tsx`), premios (`Awards.tsx`), juego Guess the film (`GuessTheFilm.tsx`) y todas las paletas.
+- Home (scroll narrativo, tres miradas): portada + cifras clave (películas, festivales, idiomas, duración mediana),
+  Highlights (mezcla de las miradas), capítulos Color (`HowToRead.tsx`, `ColorFamilies.tsx`), Length (`LengthChart.tsx`,
+  un punto por película por festival) y Language (`LanguageChart.tsx`: idioma del país anfitrión / inglés / otro =
+  los 3 colores), explorador, festivales (`FestivalCompare.tsx`, las tres miradas), premios, juego y todas las paletas.
+  Tarjetas de hallazgos: `InsightCards.tsx` (las que tienen params configuran el scatter vía URL).
   Textos y cifras se calculan en `src/lib/insights.ts`: no escribir números a mano en los componentes.
+- Festivales = lista abierta: salen de los datos (`festivalsOf`). `src/lib/festivals.ts` solo agrega nombre visible,
+  país e idiomas anfitriones y premio mayor. Nunca escribir la lista de festivales a mano en textos.
+- Duración e idioma están para todas las películas: en el scatter, si ningún eje es de color (métricas sin `visual`),
+  se grafican también las películas sin paleta.
 - Scatter: `src/components/Explorer.tsx`; métricas de ejes en `src/lib/metrics.ts` (clave corta = valor en la URL).
 - Estado en la URL: `x`, `y`, `color`, `festival`, `country`, `lang`, `film`. Festival, país e idioma resaltan (el resto
   queda gris). Modo de color "Year" solo cuando hay más de un año.

@@ -1,10 +1,12 @@
 const SECTIONS = [
-  { id: "how-to-read", label: "How to read" },
-  { id: "insights", label: "What the data says" },
+  { id: "highlights", label: "Highlights" },
+  { id: "color", label: "Color" },
+  { id: "length", label: "Length" },
+  { id: "language", label: "Language" },
   { id: "explorer", label: "Explore" },
   { id: "festivals", label: "Festivals" },
   { id: "awards", label: "Awards" },
-  { id: "guess", label: "Guess the film" },
+  { id: "guess", label: "Game" },
   { id: "palettes", label: "All palettes" },
 ];
 

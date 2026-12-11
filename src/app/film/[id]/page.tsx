@@ -11,6 +11,7 @@ import { competitionMedian, films, getFilm } from "@/lib/data";
 import { METRICS } from "@/lib/metrics";
 import { countryLine } from "@/lib/format";
 import { percentile } from "@/lib/insights";
+import { festivalLabel } from "@/lib/festivals";
 import type { Film } from "@/types/film";
 
 export function generateStaticParams() {
@@ -23,13 +24,6 @@ export async function generateMetadata(props: PageProps<"/film/[id]">): Promise<
   return { title: film ? `${film.title} · filmlab` : "Film not found · filmlab" };
 }
 
-const FESTIVAL_NAME: Record<Film["festival"], string> = {
-  Cannes: "Cannes",
-  Venice: "Venice",
-  Berlin: "Berlinale",
-  "San Sebastián": "San Sebastián",
-  Locarno: "Locarno",
-};
 
 function sourceNote(f: Film) {
   if (!f.paletteSource) return "No images analysed yet.";
@@ -57,8 +51,9 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
   const { id } = await props.params;
   const film = getFilm(id);
   if (!film) notFound();
-  // Comparisons are against the same festival year.
-  const plotted = films.filter((f) => f.dataLevel !== "insufficient" && f.edition === film.edition);
+  // Comparisons are against the same festival year; color metrics only among films with enough images.
+  const sameYear = films.filter((f) => f.edition === film.edition);
+  const shownMetrics = METRICS.filter((m) => m.value(film) !== null);
 
   return (
     <>
@@ -74,12 +69,21 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
           Directed by {film.director}. {film.format}
           {film.runtimeMin ? `, ${film.runtimeMin} min` : ""}.
         </p>
+        {film.language && (
+          <p className="text-ink-soft">
+            Original language: {film.language}
+            {film.languages.filter((l) => l !== film.language).length > 0
+              ? ` (also ${film.languages.filter((l) => l !== film.language).join(", ")})`
+              : ""}
+            .
+          </p>
+        )}
         {film.countries.length > 0 && (
           <p className="text-ink-soft">
             {film.countries.length === 1 ? "Country" : "Countries"}: {countryLine(film)}.
           </p>
         )}
-        <p className="text-ink-soft">{FESTIVAL_NAME[film.festival]} {film.edition}, official competition.</p>
+        <p className="text-ink-soft">{festivalLabel(film.festival)} {film.edition}, official competition.</p>
         {film.awards.length > 0 && (
           <ul className="mt-4 flex flex-wrap gap-2">
             {film.awards.map((a) => (
@@ -151,16 +155,16 @@ export default async function FilmPage(props: PageProps<"/film/[id]">) {
           )}
         </section>
 
-        {film.dataLevel !== "insufficient" && (
+        {shownMetrics.length > 0 && (
           <section aria-labelledby="metrics-title" className="mt-10">
             <h2 id="metrics-title" className="font-display text-2xl font-medium tracking-tight">
               Metrics
             </h2>
             <dl className="mt-4 grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
-              {METRICS.filter((m) => m.value(film) !== null).map((m) => {
+              {shownMetrics.map((m) => {
                 const v = m.value(film)!;
                 const unit = m.unit === "0–100" ? "" : ` ${m.unit}`;
-                const peers = plotted.filter((f) => m.value(f) !== null);
+                const peers = sameYear.filter((f) => m.value(f) !== null);
                 return (
                   <div key={m.key} className="border-t border-rule pt-3">
                     <dt className="text-sm text-ink-soft">{m.label}</dt>

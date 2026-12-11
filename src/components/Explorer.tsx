@@ -15,7 +15,8 @@ import {
 } from "recharts";
 import { filmsIn, scopeLabel } from "@/lib/data";
 import { DEFAULT_X, DEFAULT_Y, availableMetrics, getMetric, type Metric } from "@/lib/metrics";
-import type { Film, Festival } from "@/types/film";
+import type { Film } from "@/types/film";
+import { festivalsOf } from "@/lib/festivals";
 import { PaletteBar } from "./PaletteBar";
 import { awardLine, countryLine } from "@/lib/format";
 import { exportChart } from "@/lib/export-png";
@@ -67,15 +68,14 @@ const COLOR_MODES: { key: ColorMode; label: string; groups: Group[] }[] = [
   },
 ];
 
-const FESTIVALS: Festival[] = ["Cannes", "Venice", "Berlin", "San Sebastián", "Locarno"];
-
 /** Everything that depends on which edition (year) is on screen. */
 function useScope(edition: number | null) {
   return useMemo(() => {
     const films = filmsIn(edition);
-    // Films with too few images stay searchable but are not plotted (PRD v1.2, option A).
-    const plottable = films.filter((f) => f.dataLevel !== "insufficient");
-    const editions = [...new Set(plottable.map((f) => f.edition))].sort();
+    // Films with too few images are not plotted on color axes (PRD v1.2, option A); on axes that don't come
+    // from images (runtime, countries) every film is plotted.
+    const analysed = films.filter((f) => f.dataLevel !== "insufficient");
+    const editions = [...new Set(films.map((f) => f.edition))].sort();
     const colorOptions = COLOR_MODES.map((c) => ({
       ...c,
       groups:
@@ -83,7 +83,7 @@ function useScope(edition: number | null) {
           ? editions.slice(-3).map((y, i) => ({
               key: String(y), label: String(y), color: SLOT[i], match: (f: Film) => f.edition === y,
             }))
-          : c.groups.filter((g) => plottable.some(g.match)),
+          : c.groups.filter((g) => films.some(g.match)),
     })).filter((c) => c.key !== "year" || c.groups.length > 1);
     const byCount = (values: string[]) => {
       const n = new Map<string, number>();
@@ -92,11 +92,12 @@ function useScope(edition: number | null) {
     };
     return {
       films,
-      plottable,
-      metricOptions: availableMetrics(plottable),
+      analysed,
+      festivals: festivalsOf(films),
+      metricOptions: availableMetrics(films),
       colorOptions,
-      countries: byCount(plottable.flatMap((f) => f.countries)),
-      languages: byCount(plottable.map((f) => f.language).filter((l): l is string => Boolean(l))),
+      countries: byCount(films.flatMap((f) => f.countries)),
+      languages: byCount(films.map((f) => f.language).filter((l): l is string => Boolean(l))),
     };
   }, [edition]);
 }
@@ -138,15 +139,16 @@ function axisLabel(m: Metric) {
 
 export function Explorer({ edition = null }: { edition?: number | null }) {
   const params = useSearchParams();
-  const { films, plottable, metricOptions, colorOptions, countries, languages } = useScope(edition);
+  const { films, analysed, festivals, metricOptions, colorOptions, countries, languages } = useScope(edition);
   const x = getMetric(params.get("x"), DEFAULT_X, metricOptions);
   const y = getMetric(params.get("y"), DEFAULT_Y, metricOptions);
   const colorMode = colorOptions.find((c) => c.key === params.get("color")) ?? colorOptions[0];
   const festivalParam = params.get("festival");
-  const festival = FESTIVALS.find((f) => f === festivalParam) ?? null;
+  const festival = festivals.find((f) => f === festivalParam) ?? null;
   const country = countries.find((c) => c.value === params.get("country"))?.value ?? null;
   const language = languages.find((l) => l.value === params.get("lang"))?.value ?? null;
   const selected = films.find((f) => f.id === params.get("film")) ?? null;
+  const plottable = x.visual || y.visual ? analysed : films;
   const filtered = Boolean(festival || country || language);
 
   // View state lives in the URL so any view can be shared (PRD 4.3).
@@ -211,7 +213,10 @@ export function Explorer({ edition = null }: { edition?: number | null }) {
       <p className="mt-1 text-sm text-ink-soft">
         {shown} films from {scopeLabel(edition)}
         {focusLabel ? ` (${focusLabel})` : ""}
-        {missing > 0 ? `, plus ${missing} without enough images yet (find them with search)` : ""}. Hover a dot to see
+        {missing > 0
+          ? `, plus ${missing} ${x.visual || y.visual ? "without enough images yet" : "without data for these axes"} (find them with search)`
+          : ""}
+        . Hover a dot to see
         the film; click or tap it to select it.
       </p>
 
@@ -228,7 +233,7 @@ export function Explorer({ edition = null }: { edition?: number | null }) {
           options={colorOptions.map((c) => ({ value: c.key, label: c.label }))} />
         <Select label="Festival" value={festival ?? "all"}
           onChange={(v) => setParam("festival", v === "all" ? null : v)}
-          options={[{ value: "all", label: "All festivals" }, ...FESTIVALS.map((f) => ({ value: f, label: f }))]} />
+          options={[{ value: "all", label: "All festivals" }, ...festivals.map((f) => ({ value: f, label: f }))]} />
         <Select label="Country" value={country ?? "all"}
           onChange={(v) => setParam("country", v === "all" ? null : v)}
           options={[{ value: "all", label: "All countries" }, ...countries.map((c) => ({ value: c.value, label: `${c.value} (${c.count})` }))]} />

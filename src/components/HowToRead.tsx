@@ -2,17 +2,11 @@ import Link from "next/link";
 import { scaleExamples, type Edition } from "@/lib/insights";
 import type { Film } from "@/types/film";
 import { PaletteBar } from "./PaletteBar";
-import { Section } from "./Section";
 
-// Didactic primer: the three measures, each shown on a scale with real films as anchors.
+// Didactic primer for the color chapter: the three color measures, each on a scale with real films as anchors.
 export function HowToRead({ example, edition }: { example?: Film; edition: Edition }) {
   const s = scaleExamples(edition);
   return (
-    <Section
-      id="how-to-read"
-      title="How to read filmlab"
-      intro="Every film is measured from its still images. Three things are worth knowing before you explore."
-    >
       <div className="grid gap-4 md:grid-cols-3">
         <Card n="Palette" body="Up to five colors that define the film’s look. Each counts by how much of the image it covers and how vivid it is, so a strong accent can beat a plain wall.">
           {example && (
@@ -47,7 +41,6 @@ export function HowToRead({ example, edition }: { example?: Film; edition: Editi
           />
         </Card>
       </div>
-    </Section>
   );
 }
 
