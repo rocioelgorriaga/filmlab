@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2026-o-jacare",
- "computedAt": "2026-12-11T17:20:23+00:00",
+ "computedAt": "2026-12-11T17:33:47+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,45 +10,45 @@
  "stills": 2,
  "palette": [
   {
-   "hex": "#683d29",
-   "share": 0.23,
-   "chroma": 26.3
+   "hex": "#6e3c23",
+   "share": 0.199,
+   "chroma": 31.7
   },
   {
-   "hex": "#8a4b2c",
-   "share": 0.109,
-   "chroma": 37.7
+   "hex": "#a06645",
+   "share": 0.168,
+   "chroma": 34.3
   },
   {
-   "hex": "#42271b",
-   "share": 0.24,
-   "chroma": 17.4
+   "hex": "#44261a",
+   "share": 0.231,
+   "chroma": 19.0
   },
   {
-   "hex": "#a36f4f",
-   "share": 0.121,
-   "chroma": 30.8
+   "hex": "#6b473e",
+   "share": 0.117,
+   "chroma": 18.4
   },
   {
-   "hex": "#786665",
-   "share": 0.113,
-   "chroma": 7.9
+   "hex": "#827170",
+   "share": 0.09,
+   "chroma": 7.0
   }
  ],
- "avgBrightness": 29.0,
- "avgSaturation": 18.6,
+ "avgBrightness": 28.9,
+ "avgSaturation": 19.0,
  "perStill": [
   {
    "file": "/z6K25AJk9iRWezWgGQFNcAmddeQ.jpg",
-   "hex": "#874f31",
-   "brightness": 23.3,
-   "saturation": 17.9
+   "hex": "#834c2f",
+   "brightness": 23.1,
+   "saturation": 18.3
   },
   {
    "file": "/bfxmI0BcpsBsLG068qhLabBOX9i.jpg",
-   "hex": "#663a25",
-   "brightness": 34.7,
-   "saturation": 19.3
+   "hex": "#613523",
+   "brightness": 34.6,
+   "saturation": 19.6
   }
  ],
  "warnings": [

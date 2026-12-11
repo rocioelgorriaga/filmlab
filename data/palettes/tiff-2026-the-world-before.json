@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-the-world-before",
- "computedAt": "2026-12-11T17:22:39+00:00",
+ "computedAt": "2026-12-11T17:34:22+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,62 +10,62 @@
  "stills": 5,
  "palette": [
   {
-   "hex": "#bfb27a",
-   "share": 0.123,
-   "chroma": 30.5
+   "hex": "#bfb179",
+   "share": 0.122,
+   "chroma": 30.6
   },
   {
-   "hex": "#57869a",
-   "share": 0.16,
-   "chroma": 18.8
+   "hex": "#598699",
+   "share": 0.177,
+   "chroma": 18.1
   },
   {
-   "hex": "#836b4d",
-   "share": 0.112,
-   "chroma": 21.3
+   "hex": "#a68875",
+   "share": 0.149,
+   "chroma": 17.0
   },
   {
-   "hex": "#41542f",
-   "share": 0.092,
-   "chroma": 24.3
+   "hex": "#67623a",
+   "share": 0.104,
+   "chroma": 24.2
   },
   {
-   "hex": "#af9788",
-   "share": 0.131,
-   "chroma": 12.9
+   "hex": "#323929",
+   "share": 0.133,
+   "chroma": 11.0
   }
  ],
- "avgBrightness": 57.0,
+ "avgBrightness": 56.9,
  "avgSaturation": 16.7,
  "perStill": [
   {
    "file": "/ulh63P8ncToedwBYTglJYESXwVS.jpg",
    "hex": "#57869a",
-   "brightness": 52.8,
+   "brightness": 52.6,
    "saturation": 17.5
   },
   {
    "file": "/dtQnoDoX7GFeORgRCNQ2XzTdu3s.jpg",
-   "hex": "#b19b68",
-   "brightness": 58.5,
+   "hex": "#aaa261",
+   "brightness": 58.4,
    "saturation": 22.8
   },
   {
    "file": "/25BI0NIgPXhbJPhnlaOYiPDlJ3I.jpg",
-   "hex": "#af9385",
-   "brightness": 54.2,
+   "hex": "#af9284",
+   "brightness": 54.0,
    "saturation": 16.5
   },
   {
    "file": "/ed44swAWe6clG7rjiviT7KSwcyU.jpg",
-   "hex": "#e6dcd1",
-   "brightness": 66.8,
-   "saturation": 9.1
+   "hex": "#8f7365",
+   "brightness": 66.6,
+   "saturation": 9.2
   },
   {
    "file": "/5uAJ2OX4W9fwQWPpEj4eoBO7VPT.jpg",
-   "hex": "#bbb17d",
-   "brightness": 52.9,
+   "hex": "#b8ae78",
+   "brightness": 52.8,
    "saturation": 17.5
   }
  ],

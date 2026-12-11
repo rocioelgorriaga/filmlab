@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2026-donkey-princess",
- "computedAt": "2026-12-11T17:20:25+00:00",
+ "computedAt": "2026-12-11T17:33:49+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,75 +10,75 @@
  "stills": 7,
  "palette": [
   {
-   "hex": "#d34a24",
-   "share": 0.142,
-   "chroma": 71.7
+   "hex": "#d14823",
+   "share": 0.158,
+   "chroma": 71.4
   },
   {
-   "hex": "#822518",
-   "share": 0.235,
-   "chroma": 49.1
+   "hex": "#7f2418",
+   "share": 0.234,
+   "chroma": 48.8
   },
   {
-   "hex": "#15225c",
-   "share": 0.099,
-   "chroma": 40.1
+   "hex": "#15225d",
+   "share": 0.106,
+   "chroma": 40.3
   },
   {
-   "hex": "#05392a",
-   "share": 0.181,
-   "chroma": 21.1
+   "hex": "#04392a",
+   "share": 0.179,
+   "chroma": 21.0
   },
   {
-   "hex": "#442626",
-   "share": 0.225,
-   "chroma": 15.5
+   "hex": "#3f2325",
+   "share": 0.201,
+   "chroma": 14.4
   }
  ],
- "avgBrightness": 15.8,
- "avgSaturation": 22.6,
+ "avgBrightness": 15.6,
+ "avgSaturation": 22.8,
  "perStill": [
   {
    "file": "/dwUR44KC3BH1YrI30rq4qaJWFQX.jpg",
-   "hex": "#112663",
-   "brightness": 10.2,
-   "saturation": 25.1
+   "hex": "#102565",
+   "brightness": 10.1,
+   "saturation": 25.3
   },
   {
    "file": "/uwNQaciSfIB711rOPVFJycAZS6J.jpg",
-   "hex": "#92221b",
-   "brightness": 20.3,
-   "saturation": 14.5
+   "hex": "#91211a",
+   "brightness": 19.9,
+   "saturation": 14.8
   },
   {
    "file": "/jPKMl6yR6FtwHm05AifGBJtYhIH.jpg",
-   "hex": "#1d235a",
-   "brightness": 7.2,
-   "saturation": 19.1
+   "hex": "#1c2158",
+   "brightness": 7.1,
+   "saturation": 19.4
   },
   {
    "file": "/rl0kwCx7QWWz6acOOPxiYm4Z8MZ.jpg",
-   "hex": "#cd421f",
-   "brightness": 22.3,
-   "saturation": 35.2
+   "hex": "#d24520",
+   "brightness": 22.2,
+   "saturation": 35.5
   },
   {
    "file": "/eTasCWL67IXbyhSWXwcbFZpiJ4r.jpg",
-   "hex": "#033126",
-   "brightness": 13.8,
-   "saturation": 14.4
+   "hex": "#8e381d",
+   "brightness": 13.7,
+   "saturation": 14.3
   },
   {
    "file": "/vf6zLvCBx8bugxUzzOqQgdOGGcp.jpg",
-   "hex": "#8b371d",
-   "brightness": 14.4,
-   "saturation": 14.6
+   "hex": "#023226",
+   "brightness": 14.2,
+   "saturation": 14.5
   },
   {
    "file": "/qvENGwkoDh4qApnovpwNpwoFUpU.jpg",
-   "hex": "#ec5d2d",
-   "brightness": 22.3,
-   "saturation": 35.3
+   "hex": "#cd4220",
+   "brightness": 22.2,
+   "saturation": 35.6
   }
  ],
  "warnings": [

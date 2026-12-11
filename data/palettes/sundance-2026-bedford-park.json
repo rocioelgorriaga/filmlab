@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2026-bedford-park",
- "computedAt": "2026-12-11T17:20:33+00:00",
+ "computedAt": "2026-12-11T17:33:55+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,68 +10,68 @@
  "stills": 6,
  "palette": [
   {
-   "hex": "#5c372a",
-   "share": 0.158,
-   "chroma": 21.2
+   "hex": "#433027",
+   "share": 0.295,
+   "chroma": 12.2
   },
   {
-   "hex": "#c08b6f",
-   "share": 0.087,
-   "chroma": 28.4
+   "hex": "#7f5444",
+   "share": 0.113,
+   "chroma": 23.3
   },
   {
-   "hex": "#392e27",
-   "share": 0.269,
-   "chroma": 7.4
+   "hex": "#dda482",
+   "share": 0.064,
+   "chroma": 31.0
   },
   {
-   "hex": "#213033",
-   "share": 0.162,
-   "chroma": 6.2
+   "hex": "#252d2e",
+   "share": 0.226,
+   "chroma": 3.1
   },
   {
-   "hex": "#8f9f83",
-   "share": 0.073,
-   "chroma": 17.3
+   "hex": "#909f83",
+   "share": 0.077,
+   "chroma": 16.4
   }
  ],
- "avgBrightness": 29.6,
- "avgSaturation": 11.2,
+ "avgBrightness": 29.5,
+ "avgSaturation": 11.3,
  "perStill": [
   {
    "file": "/cuctce94c9edsC0ZrCyZFkRzkZZ.jpg",
-   "hex": "#4e2a1f",
-   "brightness": 32.6,
-   "saturation": 18.5
+   "hex": "#4c2b21",
+   "brightness": 32.2,
+   "saturation": 18.8
   },
   {
    "file": "/uBD2ouIdYPEYLoMyXsK5SOGJV9X.jpg",
-   "hex": "#613324",
-   "brightness": 32.4,
-   "saturation": 18.5
+   "hex": "#623a2e",
+   "brightness": 32.2,
+   "saturation": 18.8
   },
   {
    "file": "/i4dvAjGldiS9AMrQQ614sAdJZlt.jpg",
-   "hex": "#2b2f2e",
-   "brightness": 39.4,
-   "saturation": 6.2
+   "hex": "#cecbc0",
+   "brightness": 39.2,
+   "saturation": 6.3
   },
   {
    "file": "/duuZ5CmRDvDISv7pY1RazKjazVP.jpg",
-   "hex": "#96a886",
-   "brightness": 26.3,
-   "saturation": 10.6
+   "hex": "#93a582",
+   "brightness": 26.0,
+   "saturation": 10.4
   },
   {
    "file": "/8bv0gt5XhZqeAUAmfuTzCkRwsVH.jpg",
-   "hex": "#1d2933",
-   "brightness": 29.5,
-   "saturation": 6.4
+   "hex": "#212d34",
+   "brightness": 30.1,
+   "saturation": 6.6
   },
   {
    "file": "/lCSMivvBDhBpKXEATyfvyBJNeMD.jpg",
-   "hex": "#3a3327",
-   "brightness": 17.2,
+   "hex": "#3f3629",
+   "brightness": 17.0,
    "saturation": 7.1
   }
  ],

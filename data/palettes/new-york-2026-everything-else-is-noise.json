@@ -1,6 +1,6 @@
 {
  "filmId": "new-york-2026-everything-else-is-noise",
- "computedAt": "2026-12-11T17:24:00+00:00",
+ "computedAt": "2026-12-11T17:34:28+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,44 +10,44 @@
  "stills": 2,
  "palette": [
   {
-   "hex": "#534631",
-   "share": 0.139,
-   "chroma": 15.3
+   "hex": "#523723",
+   "share": 0.127,
+   "chroma": 19.9
   },
   {
-   "hex": "#352d24",
-   "share": 0.16,
-   "chroma": 7.8
+   "hex": "#e3e7dc",
+   "share": 0.214,
+   "chroma": 6.1
   },
   {
-   "hex": "#c3c6b9",
-   "share": 0.164,
-   "chroma": 7.1
+   "hex": "#352b21",
+   "share": 0.155,
+   "chroma": 8.7
   },
   {
-   "hex": "#e6ece1",
-   "share": 0.172,
-   "chroma": 6.0
+   "hex": "#b9baad",
+   "share": 0.167,
+   "chroma": 7.0
   },
   {
-   "hex": "#716655",
-   "share": 0.107,
-   "chroma": 11.6
+   "hex": "#997153",
+   "share": 0.054,
+   "chroma": 25.9
   }
  ],
- "avgBrightness": 49.3,
- "avgSaturation": 11.0,
+ "avgBrightness": 49.0,
+ "avgSaturation": 11.1,
  "perStill": [
   {
    "file": "/sIkAgTajjOdZIBG5obvwcPIxRvY.jpg",
-   "hex": "#574936",
-   "brightness": 27.1,
-   "saturation": 11.0
+   "hex": "#543924",
+   "brightness": 26.7,
+   "saturation": 11.1
   },
   {
    "file": "/oWkxBUl3gfj3mshPLdpmhV4Bf99.jpg",
-   "hex": "#cbccbd",
-   "brightness": 71.5,
+   "hex": "#e4e9de",
+   "brightness": 71.3,
    "saturation": 11.0
   }
  ],

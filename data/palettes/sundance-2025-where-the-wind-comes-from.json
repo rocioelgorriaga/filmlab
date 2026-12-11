@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2025-where-the-wind-comes-from",
- "computedAt": "2026-12-11T17:14:11+00:00",
+ "computedAt": "2026-12-11T17:32:10+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,63 +10,63 @@
  "stills": 5,
  "palette": [
   {
-   "hex": "#c5cec9",
-   "share": 0.36,
+   "hex": "#c6cfcb",
+   "share": 0.341,
    "chroma": 4.1
   },
   {
-   "hex": "#b1a181",
-   "share": 0.134,
-   "chroma": 19.0
+   "hex": "#8e7d63",
+   "share": 0.118,
+   "chroma": 16.9
   },
   {
-   "hex": "#766551",
-   "share": 0.124,
-   "chroma": 14.4
+   "hex": "#bfb290",
+   "share": 0.099,
+   "chroma": 19.1
   },
   {
-   "hex": "#2f3630",
-   "share": 0.191,
-   "chroma": 5.4
+   "hex": "#164569",
+   "share": 0.059,
+   "chroma": 25.3
   },
   {
-   "hex": "#124167",
-   "share": 0.053,
-   "chroma": 26.3
+   "hex": "#29312b",
+   "share": 0.15,
+   "chroma": 5.5
   }
  ],
- "avgBrightness": 50.9,
+ "avgBrightness": 51.1,
  "avgSaturation": 12.6,
  "perStill": [
   {
    "file": "/nobw7O0QhU30uuiKVvvW3nJhojN.jpg",
    "hex": "#76180d",
-   "brightness": 30.9,
+   "brightness": 31.1,
    "saturation": 13.1
   },
   {
    "file": "/sWzG6GFWLO01fxzRHxoDwErEQW7.jpg",
-   "hex": "#901c0f",
-   "brightness": 36.6,
+   "hex": "#8f1f12",
+   "brightness": 37.0,
    "saturation": 14.1
   },
   {
    "file": "/axd1GjLHBnHXoAlSgKSAUMH5fFX.jpg",
-   "hex": "#073761",
-   "brightness": 47.9,
-   "saturation": 15.2
+   "hex": "#063761",
+   "brightness": 48.0,
+   "saturation": 15.0
   },
   {
    "file": "/eKPou113jCtxpssCirQw42P1pTP.jpg",
-   "hex": "#c6b793",
-   "brightness": 65.1,
+   "hex": "#c7b691",
+   "brightness": 65.2,
    "saturation": 11.8
   },
   {
    "file": "/3VRCi23ZEGyHvqTnkxFhyWKKHYv.jpg",
-   "hex": "#c2cbc2",
-   "brightness": 73.9,
-   "saturation": 8.9
+   "hex": "#c2ccc3",
+   "brightness": 74.1,
+   "saturation": 9.1
   }
  ],
  "warnings": [

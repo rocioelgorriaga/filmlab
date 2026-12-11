@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2026-far-from-the-trees",
- "computedAt": "2026-12-11T17:20:18+00:00",
+ "computedAt": "2026-12-11T17:33:42+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,69 +10,69 @@
  "stills": 6,
  "palette": [
   {
-   "hex": "#5991b7",
-   "share": 0.178,
-   "chroma": 26.7
+   "hex": "#5a92b9",
+   "share": 0.154,
+   "chroma": 27.0
   },
   {
-   "hex": "#51301d",
-   "share": 0.118,
-   "chroma": 22.4
+   "hex": "#3b6d94",
+   "share": 0.107,
+   "chroma": 26.8
   },
   {
-   "hex": "#2c2b23",
-   "share": 0.309,
-   "chroma": 6.0
+   "hex": "#3e281e",
+   "share": 0.151,
+   "chroma": 13.9
   },
   {
-   "hex": "#35678e",
-   "share": 0.09,
-   "chroma": 26.6
+   "hex": "#292c25",
+   "share": 0.242,
+   "chroma": 5.1
   },
   {
-   "hex": "#4d5244",
-   "share": 0.161,
-   "chroma": 9.1
+   "hex": "#4c5243",
+   "share": 0.162,
+   "chroma": 9.8
   }
  ],
- "avgBrightness": 19.9,
- "avgSaturation": 10.5,
+ "avgBrightness": 19.7,
+ "avgSaturation": 10.6,
  "perStill": [
   {
    "file": "/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg",
-   "hex": "#5990b8",
-   "brightness": 45.4,
+   "hex": "#45779f",
+   "brightness": 45.0,
    "saturation": 23.7
   },
   {
    "file": "/7kX7eNLDk5Yx0kvAPB8CTvX4VR4.jpg",
-   "hex": "#262920",
-   "brightness": 12.1,
-   "saturation": 6.8
+   "hex": "#25291f",
+   "brightness": 11.9,
+   "saturation": 6.7
   },
   {
    "file": "/y00O9DnHSHKU5FJXf91Udki88r6.jpg",
-   "hex": "#2b2c2c",
-   "brightness": 14.3,
-   "saturation": 4.1
+   "hex": "#292a2a",
+   "brightness": 14.2,
+   "saturation": 4.3
   },
   {
    "file": "/xXA7mH4qIBoDs0aY8d7L9QHyTAy.jpg",
-   "hex": "#222f19",
-   "brightness": 17.0,
+   "hex": "#213018",
+   "brightness": 16.8,
    "saturation": 9.2
   },
   {
    "file": "/qGjNTBojm2D3CebtGyCUh4JNkgu.jpg",
-   "hex": "#3c2515",
-   "brightness": 10.5,
-   "saturation": 10.4
+   "hex": "#3a2516",
+   "brightness": 10.3,
+   "saturation": 10.5
   },
   {
    "file": "/jGUTQOUCKyJe5I6x6TLe2PPK2ea.jpg",
-   "hex": "#303331",
-   "brightness": 20.0,
-   "saturation": 9.1
+   "hex": "#312b29",
+   "brightness": 19.8,
+   "saturation": 9.3
   }
  ],
  "warnings": [

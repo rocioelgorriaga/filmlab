@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-on-behalf-of-my-son",
- "computedAt": "2026-12-11T17:22:32+00:00",
+ "computedAt": "2026-12-11T17:34:17+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,75 +10,75 @@
  "stills": 7,
  "palette": [
   {
-   "hex": "#3a2c15",
-   "share": 0.235,
-   "chroma": 17.4
+   "hex": "#39301e",
+   "share": 0.529,
+   "chroma": 13.3
   },
   {
-   "hex": "#d7c49f",
-   "share": 0.162,
+   "hex": "#d7c39e",
+   "share": 0.163,
    "chroma": 21.2
   },
   {
-   "hex": "#684c28",
-   "share": 0.093,
-   "chroma": 26.9
+   "hex": "#664c28",
+   "share": 0.103,
+   "chroma": 26.1
   },
   {
-   "hex": "#262d23",
-   "share": 0.236,
-   "chroma": 7.5
+   "hex": "#6a6657",
+   "share": 0.094,
+   "chroma": 9.2
   },
   {
-   "hex": "#474231",
-   "share": 0.172,
-   "chroma": 11.4
+   "hex": "#18302d",
+   "share": 0.078,
+   "chroma": 9.3
   }
  ],
- "avgBrightness": 19.7,
+ "avgBrightness": 19.6,
  "avgSaturation": 10.2,
  "perStill": [
   {
    "file": "/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
    "hex": "#d9c49e",
-   "brightness": 58.9,
-   "saturation": 16.4
+   "brightness": 58.8,
+   "saturation": 16.5
   },
   {
    "file": "/tJ2MxAJVk4T2YwGar46S8uq3bzp.jpg",
-   "hex": "#52401e",
-   "brightness": 15.7,
+   "hex": "#453516",
+   "brightness": 15.5,
    "saturation": 14.3
   },
   {
    "file": "/84OQQmnDVywOOkd0q33I0FMJbMB.jpg",
-   "hex": "#1b2c28",
-   "brightness": 5.8,
-   "saturation": 3.7
+   "hex": "#1b2a27",
+   "brightness": 5.7,
+   "saturation": 3.6
   },
   {
    "file": "/3EjbwRfm4TtMsfd8XdlK6yXE6jW.jpg",
-   "hex": "#2f301d",
-   "brightness": 11.4,
+   "hex": "#302f1d",
+   "brightness": 11.2,
    "saturation": 8.9
   },
   {
    "file": "/kbRD2qENJtqSUeUAk5ozEWYttMi.jpg",
-   "hex": "#3f3a27",
-   "brightness": 23.9,
-   "saturation": 11.2
+   "hex": "#3f3927",
+   "brightness": 23.7,
+   "saturation": 11.1
   },
   {
    "file": "/sDG61TlCf81Q3vVH0LtxvDBaglQ.jpg",
-   "hex": "#392d17",
-   "brightness": 10.7,
+   "hex": "#273526",
+   "brightness": 10.4,
    "saturation": 9.0
   },
   {
    "file": "/7bxxJPVjmdJI9yVoiyhLx8154qn.jpg",
-   "hex": "#282e1f",
-   "brightness": 11.8,
-   "saturation": 8.1
+   "hex": "#2c3223",
+   "brightness": 11.6,
+   "saturation": 8.0
   }
  ],
  "warnings": [

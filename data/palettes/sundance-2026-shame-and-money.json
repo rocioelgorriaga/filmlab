@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2026-shame-and-money",
- "computedAt": "2026-12-11T17:22:05+00:00",
+ "computedAt": "2026-12-11T17:34:08+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,45 +10,45 @@
  "stills": 2,
  "palette": [
   {
-   "hex": "#3b281a",
-   "share": 0.43,
-   "chroma": 14.3
+   "hex": "#403226",
+   "share": 0.478,
+   "chroma": 11.1
   },
   {
-   "hex": "#694327",
-   "share": 0.118,
-   "chroma": 26.9
-  },
-  {
-   "hex": "#8d6a45",
-   "share": 0.112,
+   "hex": "#684125",
+   "share": 0.121,
    "chroma": 27.5
   },
   {
-   "hex": "#4f4133",
-   "share": 0.19,
-   "chroma": 11.3
+   "hex": "#8c6844",
+   "share": 0.115,
+   "chroma": 27.9
+  },
+  {
+   "hex": "#462815",
+   "share": 0.139,
+   "chroma": 21.5
   },
   {
    "hex": "#b39f84",
-   "share": 0.07,
-   "chroma": 17.2
+   "share": 0.072,
+   "chroma": 17.4
   }
  ],
- "avgBrightness": 16.2,
- "avgSaturation": 10.1,
+ "avgBrightness": 16.4,
+ "avgSaturation": 10.4,
  "perStill": [
   {
    "file": "/vfloRasPeecRRL7rHtv1mttlOEL.jpg",
-   "hex": "#85512c",
-   "brightness": 8.0,
-   "saturation": 7.0
+   "hex": "#412312",
+   "brightness": 8.4,
+   "saturation": 7.7
   },
   {
    "file": "/4rTVbOJnHDbdyfNKW5wXP0QNXrl.jpg",
-   "hex": "#825f3d",
-   "brightness": 24.5,
-   "saturation": 13.1
+   "hex": "#85613f",
+   "brightness": 24.3,
+   "saturation": 13.2
   }
  ],
  "warnings": [

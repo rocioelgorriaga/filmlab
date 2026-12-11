@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-masc",
- "computedAt": "2026-12-11T17:22:30+00:00",
+ "computedAt": "2026-12-11T17:34:15+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,28 +10,33 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#133954",
-   "share": 0.484,
-   "chroma": 20.3
+   "hex": "#204763",
+   "share": 0.458,
+   "chroma": 20.9
   },
   {
-   "hex": "#30556e",
-   "share": 0.142,
-   "chroma": 19.0
+   "hex": "#0d2b41",
+   "share": 0.24,
+   "chroma": 17.2
   },
   {
-   "hex": "#182425",
-   "share": 0.329,
-   "chroma": 5.3
+   "hex": "#172423",
+   "share": 0.242,
+   "chroma": 5.7
+  },
+  {
+   "hex": "#322b37",
+   "share": 0.06,
+   "chroma": 8.2
   }
  ],
- "avgBrightness": 13.1,
+ "avgBrightness": 12.9,
  "avgSaturation": 8.7,
  "perStill": [
   {
    "file": "/kWKb2vDFL7orfeXFmGJq1DNZBDs.jpg",
-   "hex": "#1a405b",
-   "brightness": 13.1,
+   "hex": "#1e4561",
+   "brightness": 12.9,
    "saturation": 8.7
   }
  ],

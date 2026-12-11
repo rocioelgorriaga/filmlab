@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2026-manhunt",
- "computedAt": "2026-12-11T17:20:19+00:00",
+ "computedAt": "2026-12-11T17:33:44+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,51 +10,51 @@
  "stills": 3,
  "palette": [
   {
-   "hex": "#879fb4",
-   "share": 0.221,
-   "chroma": 14.1
+   "hex": "#8ba2b5",
+   "share": 0.199,
+   "chroma": 13.1
   },
   {
-   "hex": "#c28366",
-   "share": 0.063,
-   "chroma": 33.1
+   "hex": "#654a3c",
+   "share": 0.158,
+   "chroma": 15.9
   },
   {
-   "hex": "#6a4b3c",
-   "share": 0.122,
-   "chroma": 17.6
+   "hex": "#c18264",
+   "share": 0.065,
+   "chroma": 33.5
   },
   {
-   "hex": "#c1d6e4",
+   "hex": "#41302c",
+   "share": 0.197,
+   "chroma": 9.2
+  },
+  {
+   "hex": "#c1d5e4",
    "share": 0.15,
    "chroma": 10.3
-  },
-  {
-   "hex": "#3e2b26",
-   "share": 0.147,
-   "chroma": 10.2
   }
  ],
- "avgBrightness": 48.3,
- "avgSaturation": 12.9,
+ "avgBrightness": 48.1,
+ "avgSaturation": 13.0,
  "perStill": [
   {
    "file": "/rO5P7YuanMLR9qGNZxcZYRzH7jJ.jpg",
-   "hex": "#859fb4",
-   "brightness": 58.3,
-   "saturation": 13.8
+   "hex": "#859db4",
+   "brightness": 58.0,
+   "saturation": 13.9
   },
   {
    "file": "/rMeVkmSRVxVxYpdKO2qaebAoSJx.jpg",
-   "hex": "#3c2c26",
-   "brightness": 30.7,
-   "saturation": 11.1
+   "hex": "#b8b695",
+   "brightness": 30.5,
+   "saturation": 11.2
   },
   {
    "file": "/ueUUbQsflFPi6qobxgxGVeXG4TQ.jpg",
-   "hex": "#bb7f63",
-   "brightness": 56.0,
-   "saturation": 13.7
+   "hex": "#bc7f62",
+   "brightness": 55.9,
+   "saturation": 13.9
   }
  ],
  "warnings": [

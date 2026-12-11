@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2025-the-virgin-of-the-quarry-lake",
- "computedAt": "2026-12-11T17:14:09+00:00",
+ "computedAt": "2026-12-11T17:32:07+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,63 +10,63 @@
  "stills": 5,
  "palette": [
   {
-   "hex": "#60271d",
-   "share": 0.112,
-   "chroma": 31.1
+   "hex": "#672c20",
+   "share": 0.126,
+   "chroma": 32.2
   },
   {
-   "hex": "#a09363",
-   "share": 0.109,
-   "chroma": 26.7
+   "hex": "#87804f",
+   "share": 0.108,
+   "chroma": 27.7
   },
   {
-   "hex": "#665e40",
-   "share": 0.156,
-   "chroma": 18.5
+   "hex": "#ba9478",
+   "share": 0.13,
+   "chroma": 23.3
   },
   {
-   "hex": "#b77e61",
-   "share": 0.082,
-   "chroma": 31.4
+   "hex": "#595136",
+   "share": 0.121,
+   "chroma": 17.0
   },
   {
-   "hex": "#7098a2",
-   "share": 0.134,
-   "chroma": 14.1
+   "hex": "#729ba5",
+   "share": 0.125,
+   "chroma": 14.3
   }
  ],
- "avgBrightness": 39.3,
- "avgSaturation": 16.2,
+ "avgBrightness": 39.4,
+ "avgSaturation": 16.1,
  "perStill": [
   {
    "file": "/SJqQWNxO4Inzf2GFKFVDaodD6m.jpg",
-   "hex": "#aa6040",
-   "brightness": 48.4,
-   "saturation": 14.6
+   "hex": "#a86040",
+   "brightness": 48.5,
+   "saturation": 14.5
   },
   {
    "file": "/6BSPMKuN3KdsAbq4AJ5KrcyuW5O.jpg",
-   "hex": "#918363",
-   "brightness": 39.5,
-   "saturation": 16.2
+   "hex": "#656444",
+   "brightness": 39.7,
+   "saturation": 16.1
   },
   {
    "file": "/oVnb88XMgoS2Rs1qxrtghFYc8zN.jpg",
-   "hex": "#96805d",
-   "brightness": 57.6,
+   "hex": "#868733",
+   "brightness": 57.7,
    "saturation": 18.3
   },
   {
    "file": "/bL3zF1MzeqFI4Jnd3avwflzzlor.jpg",
-   "hex": "#4b7f8d",
-   "brightness": 39.2,
-   "saturation": 13.9
+   "hex": "#497e8b",
+   "brightness": 39.6,
+   "saturation": 14.0
   },
   {
    "file": "/vGHIs1wbjrMgyISzFCXedVAiOAn.jpg",
-   "hex": "#4b1a12",
-   "brightness": 11.6,
-   "saturation": 17.8
+   "hex": "#4b1c13",
+   "brightness": 11.7,
+   "saturation": 17.6
   }
  ],
  "warnings": [

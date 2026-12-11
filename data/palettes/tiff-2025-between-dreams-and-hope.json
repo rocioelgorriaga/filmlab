@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2025-between-dreams-and-hope",
- "computedAt": "2026-12-11T17:14:13+00:00",
+ "computedAt": "2026-12-11T17:32:13+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,45 +10,45 @@
  "stills": 2,
  "palette": [
   {
-   "hex": "#b0a97d",
-   "share": 0.132,
-   "chroma": 24.2
+   "hex": "#a09e6c",
+   "share": 0.122,
+   "chroma": 27.3
   },
   {
-   "hex": "#2b2e25",
-   "share": 0.238,
-   "chroma": 6.4
+   "hex": "#262b20",
+   "share": 0.217,
+   "chroma": 8.4
   },
   {
-   "hex": "#6a713d",
-   "share": 0.053,
-   "chroma": 29.4
+   "hex": "#414c24",
+   "share": 0.07,
+   "chroma": 25.0
   },
   {
-   "hex": "#2a2d40",
-   "share": 0.111,
-   "chroma": 12.7
+   "hex": "#282d3f",
+   "share": 0.106,
+   "chroma": 12.5
   },
   {
-   "hex": "#303b1b",
-   "share": 0.068,
-   "chroma": 21.0
+   "hex": "#736b6c",
+   "share": 0.162,
+   "chroma": 3.7
   }
  ],
- "avgBrightness": 22.2,
- "avgSaturation": 8.7,
+ "avgBrightness": 22.4,
+ "avgSaturation": 8.6,
  "perStill": [
   {
    "file": "/aQSMRUZm2A1EdGOV0tgBVRXaUvx.jpg",
-   "hex": "#a9a476",
-   "brightness": 21.0,
-   "saturation": 8.6
+   "hex": "#aaa579",
+   "brightness": 21.2,
+   "saturation": 8.5
   },
   {
    "file": "/aq658ngmRw7yBPCCQR05lDgSGjh.jpg",
-   "hex": "#2c3023",
-   "brightness": 23.4,
-   "saturation": 8.8
+   "hex": "#aba679",
+   "brightness": 23.5,
+   "saturation": 8.7
   }
  ],
  "warnings": [

@@ -1,6 +1,6 @@
 {
  "filmId": "new-york-2026-the-man-i-love",
- "computedAt": "2026-12-11T17:24:36+00:00",
+ "computedAt": "2026-12-11T17:34:37+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,51 +10,51 @@
  "stills": 7,
  "palette": [
   {
-   "hex": "#3f2c27",
-   "share": 0.277,
-   "chroma": 10.7
+   "hex": "#7b5044",
+   "share": 0.114,
+   "chroma": 22.0
   },
   {
-   "hex": "#6f483e",
-   "share": 0.151,
-   "chroma": 20.2
+   "hex": "#573730",
+   "share": 0.129,
+   "chroma": 16.9
   },
   {
-   "hex": "#956e57",
-   "share": 0.086,
-   "chroma": 22.5
+   "hex": "#3a2822",
+   "share": 0.163,
+   "chroma": 10.6
   },
   {
-   "hex": "#878577",
-   "share": 0.196,
-   "chroma": 8.1
+   "hex": "#878678",
+   "share": 0.188,
+   "chroma": 7.9
   },
   {
-   "hex": "#26242e",
-   "share": 0.125,
-   "chroma": 7.0
+   "hex": "#98735c",
+   "share": 0.076,
+   "chroma": 21.8
   }
  ],
- "avgBrightness": 30.2,
- "avgSaturation": 11.9,
+ "avgBrightness": 30.1,
+ "avgSaturation": 12.1,
  "perStill": [
   {
    "file": "/fYd7Aiat6LAqy9wDT1728Hn6or1.jpg",
-   "hex": "#805b4c",
-   "brightness": 27.5,
-   "saturation": 12.6
+   "hex": "#865f4d",
+   "brightness": 27.4,
+   "saturation": 13.0
   },
   {
    "file": "/4ZwhxRUS389AtMegEkM1Wo2SZiG.jpg",
-   "hex": "#4f352b",
-   "brightness": 33.9,
-   "saturation": 11.3
+   "hex": "#4d3329",
+   "brightness": 33.7,
+   "saturation": 11.5
   },
   {
    "file": "/vEbf4c5Sx7eIPu6AHxtyD7UVTdz.jpg",
-   "hex": "#38271e",
-   "brightness": 23.4,
-   "saturation": 9.9
+   "hex": "#38261e",
+   "brightness": 23.0,
+   "saturation": 10.1
   },
   {
    "file": "/uRX55IogUFUoFolR059mPHs1jSG.jpg",

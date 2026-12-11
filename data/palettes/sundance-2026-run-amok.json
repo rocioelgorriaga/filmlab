@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2026-run-amok",
- "computedAt": "2026-12-11T17:20:55+00:00",
+ "computedAt": "2026-12-11T17:34:01+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,45 +10,45 @@
  "stills": 2,
  "palette": [
   {
-   "hex": "#8d8a76",
-   "share": 0.241,
-   "chroma": 11.2
+   "hex": "#949788",
+   "share": 0.255,
+   "chroma": 8.1
   },
   {
-   "hex": "#48382e",
-   "share": 0.229,
-   "chroma": 10.5
+   "hex": "#3b3128",
+   "share": 0.215,
+   "chroma": 7.7
   },
   {
-   "hex": "#1a2b30",
-   "share": 0.174,
-   "chroma": 6.8
+   "hex": "#542628",
+   "share": 0.067,
+   "chroma": 22.8
   },
   {
-   "hex": "#a0ada9",
-   "share": 0.144,
-   "chroma": 4.8
+   "hex": "#80664f",
+   "share": 0.075,
+   "chroma": 18.2
   },
   {
-   "hex": "#58625a",
-   "share": 0.127,
-   "chroma": 6.0
+   "hex": "#142b33",
+   "share": 0.125,
+   "chroma": 9.6
   }
  ],
- "avgBrightness": 27.5,
- "avgSaturation": 9.3,
+ "avgBrightness": 27.3,
+ "avgSaturation": 9.4,
  "perStill": [
   {
    "file": "/ut3521XynjGcj6FBEqJXGfS1RQL.jpg",
-   "hex": "#462f28",
-   "brightness": 27.5,
+   "hex": "#8c8e7e",
+   "brightness": 27.3,
    "saturation": 9.3
   },
   {
    "file": "/9Zw5GLS4Vxiu75l3xiWM7T2kJEs.jpg",
-   "hex": "#8a8c7c",
-   "brightness": 27.5,
-   "saturation": 9.3
+   "hex": "#8f907f",
+   "brightness": 27.3,
+   "saturation": 9.4
   }
  ],
  "warnings": [

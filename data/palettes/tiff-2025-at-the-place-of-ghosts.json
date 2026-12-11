@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2025-at-the-place-of-ghosts",
- "computedAt": "2026-12-11T17:14:13+00:00",
+ "computedAt": "2026-12-11T17:32:12+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,51 +10,51 @@
  "stills": 3,
  "palette": [
   {
-   "hex": "#3d583d",
-   "share": 0.17,
-   "chroma": 20.6
+   "hex": "#334d35",
+   "share": 0.19,
+   "chroma": 19.2
   },
   {
-   "hex": "#78946c",
-   "share": 0.097,
-   "chroma": 25.2
+   "hex": "#698861",
+   "share": 0.109,
+   "chroma": 25.5
   },
   {
-   "hex": "#657b6f",
-   "share": 0.161,
-   "chroma": 11.2
+   "hex": "#657d71",
+   "share": 0.167,
+   "chroma": 11.6
   },
   {
-   "hex": "#2e3627",
-   "share": 0.148,
-   "chroma": 10.6
+   "hex": "#35474a",
+   "share": 0.154,
+   "chroma": 7.1
   },
   {
-   "hex": "#262e32",
-   "share": 0.185,
-   "chroma": 4.5
+   "hex": "#262c2b",
+   "share": 0.214,
+   "chroma": 2.8
   }
  ],
- "avgBrightness": 32.7,
- "avgSaturation": 12.0,
+ "avgBrightness": 32.8,
+ "avgSaturation": 12.1,
  "perStill": [
   {
    "file": "/oifkFpbFcMeeUQ0X2ojL8aci73j.jpg",
-   "hex": "#355137",
-   "brightness": 33.0,
-   "saturation": 11.8
+   "hex": "#4a6a4a",
+   "brightness": 33.2,
+   "saturation": 12.0
   },
   {
    "file": "/aUzu5ZGOPAvjYhSpUxueOsCglgr.jpg",
-   "hex": "#d6b81c",
+   "hex": "#d0b72b",
    "brightness": 30.2,
-   "saturation": 12.5
+   "saturation": 12.3
   },
   {
    "file": "/e4X8tD0w8QESeliWNucWPnWcxi3.jpg",
-   "hex": "#364d37",
-   "brightness": 34.9,
-   "saturation": 11.8
+   "hex": "#3b583c",
+   "brightness": 35.1,
+   "saturation": 11.9
   }
  ],
  "warnings": [

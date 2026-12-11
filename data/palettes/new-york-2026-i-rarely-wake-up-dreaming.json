@@ -1,6 +1,6 @@
 {
  "filmId": "new-york-2026-i-rarely-wake-up-dreaming",
- "computedAt": "2026-12-11T17:24:29+00:00",
+ "computedAt": "2026-12-11T17:34:30+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,75 +10,70 @@
  "stills": 7,
  "palette": [
   {
-   "hex": "#323a3f",
-   "share": 0.32,
-   "chroma": 4.6
+   "hex": "#313a41",
+   "share": 0.332,
+   "chroma": 5.7
   },
   {
-   "hex": "#617374",
-   "share": 0.278,
-   "chroma": 5.9
+   "hex": "#37528c",
+   "share": 0.069,
+   "chroma": 35.9
   },
   {
-   "hex": "#243b66",
-   "share": 0.07,
-   "chroma": 28.6
+   "hex": "#627273",
+   "share": 0.279,
+   "chroma": 5.5
   },
   {
-   "hex": "#29340f",
-   "share": 0.075,
-   "chroma": 23.9
-  },
-  {
-   "hex": "#b0c4ca",
-   "share": 0.132,
-   "chroma": 7.5
+   "hex": "#aabfce",
+   "share": 0.161,
+   "chroma": 10.5
   }
  ],
- "avgBrightness": 27.7,
+ "avgBrightness": 27.5,
  "avgSaturation": 10.2,
  "perStill": [
   {
    "file": "/cK52W4bm7dh9vvX55CxBtJJ86a7.jpg",
-   "hex": "#25390e",
-   "brightness": 16.2,
-   "saturation": 18.3
+   "hex": "#24380d",
+   "brightness": 15.8,
+   "saturation": 18.1
   },
   {
    "file": "/oM4YRb0FW4iLqF9Om17ZXJcthnF.jpg",
-   "hex": "#5e6662",
-   "brightness": 39.6,
-   "saturation": 9.5
+   "hex": "#5f6662",
+   "brightness": 39.4,
+   "saturation": 9.4
   },
   {
    "file": "/566FRMkBjUrQy3kNFyhkfWjF1Ft.jpg",
-   "hex": "#526879",
-   "brightness": 19.1,
+   "hex": "#1e2c33",
+   "brightness": 19.0,
    "saturation": 6.3
   },
   {
    "file": "/qaK0yQKuZAOoX2JKyCvpoRJmmcj.jpg",
-   "hex": "#7b97da",
-   "brightness": 29.1,
-   "saturation": 21.5
+   "hex": "#8da6e3",
+   "brightness": 28.9,
+   "saturation": 21.7
   },
   {
    "file": "/yjQlHN0QibYI2b225jju6gLfDQ2.jpg",
-   "hex": "#618990",
-   "brightness": 23.3,
+   "hex": "#1f4360",
+   "brightness": 23.2,
    "saturation": 6.4
   },
   {
    "file": "/4zNQ27ORAnBXXvR4olhQNy9SyvP.jpg",
-   "hex": "#a8bbbd",
-   "brightness": 21.5,
-   "saturation": 4.6
+   "hex": "#a5b8bb",
+   "brightness": 21.4,
+   "saturation": 4.5
   },
   {
    "file": "/jrrP19p2tqzJ6sh4b6UfvKU822O.jpg",
-   "hex": "#4b4847",
-   "brightness": 45.0,
-   "saturation": 5.1
+   "hex": "#cad5dc",
+   "brightness": 44.8,
+   "saturation": 5.2
   }
  ],
  "warnings": [

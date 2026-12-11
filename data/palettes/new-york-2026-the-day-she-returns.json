@@ -1,6 +1,6 @@
 {
  "filmId": "new-york-2026-the-day-she-returns",
- "computedAt": "2026-12-11T17:23:36+00:00",
+ "computedAt": "2026-12-11T17:34:26+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,28 +10,28 @@
  "stills": 4,
  "palette": [
   {
-   "hex": "#4b4b4b",
-   "share": 0.327,
+   "hex": "#4a4a4a",
+   "share": 0.393,
    "chroma": 0.0
   },
   {
-   "hex": "#757575",
-   "share": 0.191,
+   "hex": "#dadada",
+   "share": 0.202,
    "chroma": 0.0
   },
   {
-   "hex": "#dddddd",
-   "share": 0.18,
+   "hex": "#282828",
+   "share": 0.135,
    "chroma": 0.0
   },
   {
-   "hex": "#2a2a2a",
-   "share": 0.175,
+   "hex": "#707070",
+   "share": 0.108,
    "chroma": 0.0
   },
   {
-   "hex": "#9b9b9b",
-   "share": 0.068,
+   "hex": "#8a8a8a",
+   "share": 0.09,
    "chroma": 0.0
   }
  ],
@@ -58,7 +58,7 @@
   },
   {
    "file": "/aHHzp5453eHWo9W6FLmKFf0nqqc.jpg",
-   "hex": "#494949",
+   "hex": "#323232",
    "brightness": 12.6,
    "saturation": 0.0
   }

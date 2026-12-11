@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-wild-wild-east",
- "computedAt": "2026-12-11T17:22:35+00:00",
+ "computedAt": "2026-12-11T17:34:19+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,29 +10,34 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#3a3f52",
-   "share": 0.349,
-   "chroma": 12.1
+   "hex": "#646268",
+   "share": 0.549,
+   "chroma": 3.6
   },
   {
-   "hex": "#6b6a6d",
-   "share": 0.532,
-   "chroma": 2.2
+   "hex": "#1b2a44",
+   "share": 0.168,
+   "chroma": 18.7
   },
   {
-   "hex": "#152641",
-   "share": 0.106,
-   "chroma": 19.4
+   "hex": "#373c50",
+   "share": 0.189,
+   "chroma": 12.8
+  },
+  {
+   "hex": "#817d7b",
+   "share": 0.068,
+   "chroma": 2.0
   }
  ],
- "avgBrightness": 17.3,
- "avgSaturation": 16.5,
+ "avgBrightness": 17.1,
+ "avgSaturation": 16.8,
  "perStill": [
   {
    "file": "/ryoB4QAgd1fw7ZbOQPTXvvSId5Z.jpg",
-   "hex": "#69676b",
-   "brightness": 17.3,
-   "saturation": 16.5
+   "hex": "#68666b",
+   "brightness": 17.1,
+   "saturation": 16.8
   }
  ],
  "warnings": [

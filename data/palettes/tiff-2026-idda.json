@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-idda",
- "computedAt": "2026-12-11T17:22:29+00:00",
+ "computedAt": "2026-12-11T17:34:14+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,45 +10,45 @@
  "stills": 2,
  "palette": [
   {
-   "hex": "#795d46",
-   "share": 0.209,
-   "chroma": 19.5
+   "hex": "#d6a382",
+   "share": 0.113,
+   "chroma": 28.7
   },
   {
-   "hex": "#d3a281",
-   "share": 0.118,
-   "chroma": 28.1
+   "hex": "#694d41",
+   "share": 0.205,
+   "chroma": 15.8
   },
   {
-   "hex": "#45332a",
-   "share": 0.271,
-   "chroma": 11.6
+   "hex": "#752736",
+   "share": 0.068,
+   "chroma": 36.1
   },
   {
-   "hex": "#742737",
-   "share": 0.065,
-   "chroma": 35.6
+   "hex": "#3b2e2a",
+   "share": 0.225,
+   "chroma": 7.8
   },
   {
-   "hex": "#948b80",
-   "share": 0.115,
-   "chroma": 7.2
+   "hex": "#927e6e",
+   "share": 0.16,
+   "chroma": 12.7
   }
  ],
- "avgBrightness": 36.2,
- "avgSaturation": 15.2,
+ "avgBrightness": 36.0,
+ "avgSaturation": 15.4,
  "perStill": [
   {
    "file": "/bHc09fkG4CS8fuA6yPLlbSbsV7W.jpg",
-   "hex": "#49322a",
-   "brightness": 33.1,
-   "saturation": 14.1
+   "hex": "#4d342c",
+   "brightness": 32.9,
+   "saturation": 14.3
   },
   {
    "file": "/ebmkbBm4vl8moD6EWzIY5LZjcsc.jpg",
-   "hex": "#742638",
-   "brightness": 39.2,
-   "saturation": 16.3
+   "hex": "#742538",
+   "brightness": 39.0,
+   "saturation": 16.5
   }
  ],
  "warnings": [

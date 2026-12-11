@@ -1,6 +1,6 @@
 {
  "filmId": "venice-2026-woman-unknown",
- "computedAt": "2026-12-11T17:19:12+00:00",
+ "computedAt": "2026-12-11T17:32:38+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",

@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-silenced-nights",
- "computedAt": "2026-12-11T17:22:34+00:00",
+ "computedAt": "2026-12-11T17:34:18+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,44 +10,44 @@
  "stills": 2,
  "palette": [
   {
-   "hex": "#402d1f",
-   "share": 0.259,
-   "chroma": 14.6
+   "hex": "#342a22",
+   "share": 0.36,
+   "chroma": 8.2
   },
   {
-   "hex": "#77b5d5",
-   "share": 0.092,
-   "chroma": 24.7
+   "hex": "#70acd0",
+   "share": 0.101,
+   "chroma": 25.8
   },
   {
-   "hex": "#4aa59c",
-   "share": 0.058,
-   "chroma": 27.6
+   "hex": "#5b4836",
+   "share": 0.138,
+   "chroma": 15.2
   },
   {
-   "hex": "#4e7699",
-   "share": 0.062,
-   "chroma": 22.7
+   "hex": "#48a59c",
+   "share": 0.057,
+   "chroma": 28.0
   },
   {
-   "hex": "#726659",
-   "share": 0.11,
-   "chroma": 9.8
+   "hex": "#476781",
+   "share": 0.065,
+   "chroma": 17.5
   }
  ],
- "avgBrightness": 37.7,
+ "avgBrightness": 37.5,
  "avgSaturation": 11.2,
  "perStill": [
   {
    "file": "/omFExlhaegpgI9G1lbATFwcJaLk.jpg",
    "hex": "#7bb5d4",
-   "brightness": 58.7,
-   "saturation": 13.6
+   "brightness": 58.5,
+   "saturation": 13.7
   },
   {
    "file": "/2ribjmgtj71qePWvquUJr8tkxPR.jpg",
-   "hex": "#37291e",
-   "brightness": 16.6,
+   "hex": "#3f2d20",
+   "brightness": 16.4,
    "saturation": 8.8
   }
  ],

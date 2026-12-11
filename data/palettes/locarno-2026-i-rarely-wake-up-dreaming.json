@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2026-i-rarely-wake-up-dreaming",
- "computedAt": "2026-12-11T17:20:10+00:00",
+ "computedAt": "2026-12-11T17:33:37+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,32 +10,32 @@
  "stills": 7,
  "palette": [
   {
-   "hex": "#323a3f",
-   "share": 0.32,
-   "chroma": 4.6
+   "hex": "#3a5791",
+   "share": 0.067,
+   "chroma": 36.3
   },
   {
-   "hex": "#617374",
-   "share": 0.278,
-   "chroma": 5.9
+   "hex": "#2b343d",
+   "share": 0.268,
+   "chroma": 6.7
   },
   {
-   "hex": "#243b66",
-   "share": 0.07,
-   "chroma": 28.6
+   "hex": "#29350f",
+   "share": 0.068,
+   "chroma": 24.8
   },
   {
-   "hex": "#29340f",
-   "share": 0.075,
-   "chroma": 23.9
+   "hex": "#545e5d",
+   "share": 0.235,
+   "chroma": 3.6
   },
   {
-   "hex": "#b0c4ca",
-   "share": 0.132,
-   "chroma": 7.5
+   "hex": "#728c90",
+   "share": 0.149,
+   "chroma": 8.6
   }
  ],
- "avgBrightness": 27.7,
+ "avgBrightness": 27.6,
  "avgSaturation": 10.2,
  "perStill": [
   {
@@ -64,21 +64,21 @@
   },
   {
    "file": "/yjQlHN0QibYI2b225jju6gLfDQ2.jpg",
-   "hex": "#618990",
-   "brightness": 23.3,
+   "hex": "#1f4360",
+   "brightness": 23.2,
    "saturation": 6.4
   },
   {
    "file": "/4zNQ27ORAnBXXvR4olhQNy9SyvP.jpg",
-   "hex": "#a8bbbd",
-   "brightness": 21.5,
-   "saturation": 4.6
+   "hex": "#a5b8bb",
+   "brightness": 21.4,
+   "saturation": 4.5
   },
   {
    "file": "/jrrP19p2tqzJ6sh4b6UfvKU822O.jpg",
-   "hex": "#4b4847",
-   "brightness": 45.0,
-   "saturation": 5.1
+   "hex": "#cad5dc",
+   "brightness": 44.8,
+   "saturation": 5.2
   }
  ],
  "warnings": [

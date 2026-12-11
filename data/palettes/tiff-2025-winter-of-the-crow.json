@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2025-winter-of-the-crow",
- "computedAt": "2026-12-11T17:14:35+00:00",
+ "computedAt": "2026-12-11T17:32:17+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,39 +10,39 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#1d2d2e",
-   "share": 0.331,
-   "chroma": 6.8
+   "hex": "#203132",
+   "share": 0.416,
+   "chroma": 7.2
   },
   {
-   "hex": "#2e4649",
-   "share": 0.175,
-   "chroma": 9.4
+   "hex": "#73b0b7",
+   "share": 0.105,
+   "chroma": 20.1
   },
   {
-   "hex": "#5f9ba2",
-   "share": 0.08,
-   "chroma": 19.9
+   "hex": "#355154",
+   "share": 0.142,
+   "chroma": 10.8
   },
   {
-   "hex": "#43666a",
-   "share": 0.111,
-   "chroma": 13.1
+   "hex": "#4b7579",
+   "share": 0.089,
+   "chroma": 14.7
   },
   {
-   "hex": "#8fc5cb",
-   "share": 0.057,
-   "chroma": 17.9
+   "hex": "#dbf4f6",
+   "share": 0.112,
+   "chroma": 8.3
   }
  ],
- "avgBrightness": 36.2,
- "avgSaturation": 9.9,
+ "avgBrightness": 36.5,
+ "avgSaturation": 10.0,
  "perStill": [
   {
    "file": "/2V3EgEgyF3cq93Pw63pcUeb0PNT.jpg",
-   "hex": "#263535",
-   "brightness": 36.2,
-   "saturation": 9.9
+   "hex": "#1d2e2e",
+   "brightness": 36.5,
+   "saturation": 10.0
   }
  ],
  "warnings": [

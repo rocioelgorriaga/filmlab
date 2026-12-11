@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2026-the-house-on-the-moon",
- "computedAt": "2026-12-11T17:20:27+00:00",
+ "computedAt": "2026-12-11T17:33:51+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,39 +10,39 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#f59901",
-   "share": 0.271,
-   "chroma": 80.0
+   "hex": "#f59801",
+   "share": 0.273,
+   "chroma": 80.1
   },
   {
-   "hex": "#872602",
+   "hex": "#882601",
    "share": 0.208,
-   "chroma": 58.0
+   "chroma": 58.9
   },
   {
-   "hex": "#a73102",
-   "share": 0.114,
-   "chroma": 68.2
+   "hex": "#6b1f01",
+   "share": 0.201,
+   "chroma": 47.4
   },
   {
-   "hex": "#6a2002",
-   "share": 0.197,
-   "chroma": 46.5
+   "hex": "#a83101",
+   "share": 0.112,
+   "chroma": 69.2
   },
   {
-   "hex": "#c84704",
-   "share": 0.059,
-   "chroma": 75.7
+   "hex": "#ca4903",
+   "share": 0.056,
+   "chroma": 76.2
   }
  ],
- "avgBrightness": 39.7,
- "avgSaturation": 57.9,
+ "avgBrightness": 39.6,
+ "avgSaturation": 58.1,
  "perStill": [
   {
    "file": "/i5SqSNW5ExtCL1zAG2UnAPWCRBy.jpg",
-   "hex": "#f59702",
-   "brightness": 39.7,
-   "saturation": 57.9
+   "hex": "#f59801",
+   "brightness": 39.6,
+   "saturation": 58.1
   }
  ],
  "warnings": [

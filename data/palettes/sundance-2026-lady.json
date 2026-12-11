@@ -1,0 +1,64 @@
+{
+ "filmId": "sundance-2026-lady",
+ "computedAt": "2026-12-11T17:34:07+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#890814",
+   "share": 0.249,
+   "chroma": 58.3
+  },
+  {
+   "hex": "#62070d",
+   "share": 0.215,
+   "chroma": 44.5
+  },
+  {
+   "hex": "#582b24",
+   "share": 0.137,
+   "chroma": 24.3
+  },
+  {
+   "hex": "#92574f",
+   "share": 0.114,
+   "chroma": 28.2
+  },
+  {
+   "hex": "#c36850",
+   "share": 0.051,
+   "chroma": 45.5
+  }
+ ],
+ "avgBrightness": 21.9,
+ "avgSaturation": 26.1,
+ "perStill": [
+  {
+   "file": "/7RtlGBxwJF6daG6s0sSU0uhnzLc.jpg",
+   "hex": "#8f0614",
+   "brightness": 22.5,
+   "saturation": 28.8
+  },
+  {
+   "file": "/uDYq1n2Ekhx8YK7Tl2vwkMuhH5q.jpg",
+   "hex": "#83111b",
+   "brightness": 21.8,
+   "saturation": 24.7
+  },
+  {
+   "file": "/zuGKfT3APBbXR3sxTY7hf9nuSp4.jpg",
+   "hex": "#79040e",
+   "brightness": 21.5,
+   "saturation": 24.8
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1596257
+}

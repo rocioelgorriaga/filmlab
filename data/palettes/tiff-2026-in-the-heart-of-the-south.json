@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-in-the-heart-of-the-south",
- "computedAt": "2026-12-11T17:22:29+00:00",
+ "computedAt": "2026-12-11T17:34:14+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,39 +10,39 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#8db3ad",
-   "share": 0.304,
-   "chroma": 13.9
+   "hex": "#88afa9",
+   "share": 0.389,
+   "chroma": 14.5
   },
   {
-   "hex": "#689b95",
-   "share": 0.164,
-   "chroma": 18.3
+   "hex": "#598f8a",
+   "share": 0.142,
+   "chroma": 19.3
   },
   {
-   "hex": "#487f7b",
-   "share": 0.139,
-   "chroma": 19.5
+   "hex": "#3c736f",
+   "share": 0.111,
+   "chroma": 19.0
   },
   {
-   "hex": "#6a7056",
-   "share": 0.099,
-   "chroma": 15.5
+   "hex": "#676c52",
+   "share": 0.113,
+   "chroma": 15.4
   },
   {
-   "hex": "#494c3a",
-   "share": 0.093,
-   "chroma": 11.6
+   "hex": "#173231",
+   "share": 0.109,
+   "chroma": 9.4
   }
  ],
- "avgBrightness": 42.6,
- "avgSaturation": 12.7,
+ "avgBrightness": 42.3,
+ "avgSaturation": 12.6,
  "perStill": [
   {
    "file": "/5uClAJ6ByWLVEJwdaWP53NK0sFw.jpg",
-   "hex": "#87afa9",
-   "brightness": 42.6,
-   "saturation": 12.7
+   "hex": "#8cb2ac",
+   "brightness": 42.3,
+   "saturation": 12.6
   }
  ],
  "warnings": [

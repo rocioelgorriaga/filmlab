@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2026-take-me-home",
- "computedAt": "2026-12-11T17:21:00+00:00",
+ "computedAt": "2026-12-11T17:34:04+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,75 +10,75 @@
  "stills": 7,
  "palette": [
   {
-   "hex": "#917961",
-   "share": 0.1,
-   "chroma": 17.6
+   "hex": "#917861",
+   "share": 0.103,
+   "chroma": 17.8
   },
   {
-   "hex": "#4f4236",
-   "share": 0.146,
-   "chroma": 10.2
+   "hex": "#4f4338",
+   "share": 0.154,
+   "chroma": 9.8
   },
   {
-   "hex": "#282d2d",
-   "share": 0.229,
-   "chroma": 1.7
-  },
-  {
-   "hex": "#96a69b",
+   "hex": "#99a89c",
    "share": 0.133,
-   "chroma": 8.3
+   "chroma": 8.5
   },
   {
-   "hex": "#525f64",
-   "share": 0.153,
-   "chroma": 5.3
+   "hex": "#d6e1e8",
+   "share": 0.165,
+   "chroma": 5.2
+  },
+  {
+   "hex": "#282c2c",
+   "share": 0.226,
+   "chroma": 1.2
   }
  ],
- "avgBrightness": 36.4,
+ "avgBrightness": 36.2,
  "avgSaturation": 8.7,
  "perStill": [
   {
    "file": "/rNn6YfRDP0e8iiH8ZlByjWLvqvs.jpg",
-   "hex": "#355667",
-   "brightness": 25.4,
-   "saturation": 7.1
+   "hex": "#325263",
+   "brightness": 25.2,
+   "saturation": 7.2
   },
   {
    "file": "/uepZB2urweKR0w5tTrVNwC1zvrG.jpg",
-   "hex": "#86aaa0",
-   "brightness": 30.0,
-   "saturation": 9.0
+   "hex": "#68978c",
+   "brightness": 29.8,
+   "saturation": 8.9
   },
   {
    "file": "/4k2K5LeIgIDKOLCmGmj212IwGpV.jpg",
-   "hex": "#6387c0",
-   "brightness": 59.4,
-   "saturation": 11.1
+   "hex": "#6285bf",
+   "brightness": 59.2,
+   "saturation": 11.2
   },
   {
    "file": "/k7OLXgTfbJJzfWHRt7sBpas6oP4.jpg",
-   "hex": "#94765d",
-   "brightness": 57.6,
-   "saturation": 11.6
+   "hex": "#7982a9",
+   "brightness": 57.2,
+   "saturation": 11.7
   },
   {
    "file": "/6EWXGLykURhLw9dxalEIGmT3aMs.jpg",
-   "hex": "#4f5662",
-   "brightness": 23.8,
-   "saturation": 6.6
+   "hex": "#312f2e",
+   "brightness": 23.7,
+   "saturation": 6.7
   },
   {
    "file": "/9VnYwiTooSMuZWxRmKqwfM8ZmXl.jpg",
-   "hex": "#686a59",
-   "brightness": 20.5,
+   "hex": "#686959",
+   "brightness": 20.3,
    "saturation": 6.3
   },
   {
    "file": "/3v0VUVBdQEtsJUkSqt20nVZECrE.jpg",
-   "hex": "#b5baaf",
-   "brightness": 38.0,
-   "saturation": 8.9
+   "hex": "#8f6e54",
+   "brightness": 37.8,
+   "saturation": 8.8
   }
  ],
  "warnings": [

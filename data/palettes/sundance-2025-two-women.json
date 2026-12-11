@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2025-two-women",
- "computedAt": "2026-12-11T17:14:08+00:00",
+ "computedAt": "2026-12-11T17:32:04+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,63 +10,63 @@
  "stills": 5,
  "palette": [
   {
-   "hex": "#692823",
-   "share": 0.116,
-   "chroma": 33.6
+   "hex": "#5c1d1e",
+   "share": 0.086,
+   "chroma": 31.9
   },
   {
-   "hex": "#b07d53",
-   "share": 0.068,
-   "chroma": 34.1
+   "hex": "#4e3f34",
+   "share": 0.238,
+   "chroma": 10.0
   },
   {
-   "hex": "#4d6f78",
-   "share": 0.178,
+   "hex": "#905338",
+   "share": 0.069,
+   "chroma": 35.0
+  },
+  {
+   "hex": "#907858",
+   "share": 0.117,
+   "chroma": 21.6
+  },
+  {
+   "hex": "#4d7079",
+   "share": 0.177,
    "chroma": 13.0
-  },
-  {
-   "hex": "#473730",
-   "share": 0.208,
-   "chroma": 9.3
-  },
-  {
-   "hex": "#716049",
-   "share": 0.135,
-   "chroma": 15.9
   }
  ],
- "avgBrightness": 30.0,
+ "avgBrightness": 30.3,
  "avgSaturation": 15.1,
  "perStill": [
   {
    "file": "/kgz5mxoIMIx9DORgo23q5SMHmsw.jpg",
-   "hex": "#7f2c21",
-   "brightness": 34.2,
-   "saturation": 23.5
+   "hex": "#671216",
+   "brightness": 34.3,
+   "saturation": 23.3
   },
   {
    "file": "/lBIMuoJ3KkuHhv2KEJnCFP3Sfmt.jpg",
-   "hex": "#4b6e74",
-   "brightness": 28.4,
+   "hex": "#56787b",
+   "brightness": 28.8,
    "saturation": 12.6
   },
   {
    "file": "/25Jh1z2WPbOjtngVvDA9QqCk3yq.jpg",
-   "hex": "#547782",
-   "brightness": 27.2,
+   "hex": "#4e717c",
+   "brightness": 27.7,
    "saturation": 11.1
   },
   {
    "file": "/tDNLq7aDAUjTdnyXJDujzmk8NNc.jpg",
-   "hex": "#52747f",
-   "brightness": 27.6,
+   "hex": "#1a655d",
+   "brightness": 27.8,
    "saturation": 11.2
   },
   {
    "file": "/8eb7EY3UjNT9Tau9yrjcW4OX0gH.jpg",
-   "hex": "#864b38",
-   "brightness": 32.8,
-   "saturation": 17.3
+   "hex": "#783f2f",
+   "brightness": 32.9,
+   "saturation": 17.1
   }
  ],
  "warnings": [

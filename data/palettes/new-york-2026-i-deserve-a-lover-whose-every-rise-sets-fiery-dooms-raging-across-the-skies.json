@@ -1,6 +1,6 @@
 {
  "filmId": "new-york-2026-i-deserve-a-lover-whose-every-rise-sets-fiery-dooms-raging-across-the-skies",
- "computedAt": "2026-12-11T17:23:36+00:00",
+ "computedAt": "2026-12-11T17:34:27+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,39 +10,39 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#f64462",
-   "share": 0.092,
-   "chroma": 72.2
+   "hex": "#f84a6a",
+   "share": 0.154,
+   "chroma": 70.5
   },
   {
-   "hex": "#677ecb",
-   "share": 0.187,
-   "chroma": 44.2
+   "hex": "#ea5a87",
+   "share": 0.154,
+   "chroma": 59.5
   },
   {
-   "hex": "#fa587c",
-   "share": 0.098,
-   "chroma": 65.5
+   "hex": "#813262",
+   "share": 0.157,
+   "chroma": 40.9
   },
   {
-   "hex": "#eb5b8a",
-   "share": 0.103,
-   "chroma": 59.4
+   "hex": "#6462aa",
+   "share": 0.122,
+   "chroma": 43.4
   },
   {
-   "hex": "#353566",
-   "share": 0.182,
-   "chroma": 32.1
+   "hex": "#313368",
+   "share": 0.133,
+   "chroma": 34.9
   }
  ],
- "avgBrightness": 39.9,
- "avgSaturation": 36.7,
+ "avgBrightness": 39.6,
+ "avgSaturation": 37.0,
  "perStill": [
   {
    "file": "/poa3cohNzLvmUqmEwP83vvq59hS.jpg",
-   "hex": "#f25379",
-   "brightness": 39.9,
-   "saturation": 36.7
+   "hex": "#f35278",
+   "brightness": 39.6,
+   "saturation": 37.0
   }
  ],
  "warnings": [

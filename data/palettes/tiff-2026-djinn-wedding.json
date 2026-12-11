@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-djinn-wedding",
- "computedAt": "2026-12-11T17:22:27+00:00",
+ "computedAt": "2026-12-11T17:34:13+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,57 +10,57 @@
  "stills": 4,
  "palette": [
   {
-   "hex": "#3f352b",
-   "share": 0.469,
-   "chroma": 8.6
+   "hex": "#3c342c",
+   "share": 0.563,
+   "chroma": 6.6
   },
   {
-   "hex": "#5c2216",
-   "share": 0.126,
-   "chroma": 32.9
+   "hex": "#612114",
+   "share": 0.095,
+   "chroma": 36.3
   },
   {
-   "hex": "#674a39",
-   "share": 0.085,
-   "chroma": 17.9
+   "hex": "#6b4b3a",
+   "share": 0.072,
+   "chroma": 19.5
   },
   {
-   "hex": "#575853",
-   "share": 0.096,
-   "chroma": 3.2
+   "hex": "#422317",
+   "share": 0.071,
+   "chroma": 19.8
   },
   {
-   "hex": "#292a28",
-   "share": 0.099,
-   "chroma": 1.4
+   "hex": "#4c504e",
+   "share": 0.132,
+   "chroma": 1.9
   }
  ],
- "avgBrightness": 17.7,
- "avgSaturation": 8.8,
+ "avgBrightness": 17.5,
+ "avgSaturation": 8.9,
  "perStill": [
   {
    "file": "/fH9OLaT7XklOHNnWDVN3dRirbtX.jpg",
-   "hex": "#3e352c",
-   "brightness": 25.6,
-   "saturation": 7.6
+   "hex": "#40362d",
+   "brightness": 25.2,
+   "saturation": 7.7
   },
   {
    "file": "/cqTHlFm0ENKbmyqpLdYNKpnbx8K.jpg",
-   "hex": "#482015",
-   "brightness": 13.8,
-   "saturation": 11.4
+   "hex": "#6b3222",
+   "brightness": 13.7,
+   "saturation": 11.5
   },
   {
    "file": "/dcXsxytui1GnFGrEzMsH93HQfSl.jpg",
-   "hex": "#4f5452",
-   "brightness": 13.7,
+   "hex": "#474c4c",
+   "brightness": 13.6,
    "saturation": 4.1
   },
   {
    "file": "/hBE8VbHHG4UdpFxLR9oazHV42o0.jpg",
-   "hex": "#6d2113",
-   "brightness": 17.7,
-   "saturation": 12.1
+   "hex": "#611b10",
+   "brightness": 17.5,
+   "saturation": 12.2
   }
  ],
  "warnings": [

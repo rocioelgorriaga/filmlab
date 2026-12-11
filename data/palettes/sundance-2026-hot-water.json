@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2026-hot-water",
- "computedAt": "2026-12-11T17:20:40+00:00",
+ "computedAt": "2026-12-11T17:34:00+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,39 +10,39 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#7896ac",
-   "share": 0.426,
-   "chroma": 15.7
+   "hex": "#7795ab",
+   "share": 0.432,
+   "chroma": 15.8
   },
   {
-   "hex": "#936a53",
-   "share": 0.081,
-   "chroma": 23.3
+   "hex": "#856556",
+   "share": 0.127,
+   "chroma": 17.5
   },
   {
-   "hex": "#28313c",
-   "share": 0.181,
-   "chroma": 8.4
+   "hex": "#272f3b",
+   "share": 0.183,
+   "chroma": 8.3
   },
   {
-   "hex": "#977f6f",
-   "share": 0.098,
-   "chroma": 14.0
+   "hex": "#9b7f6d",
+   "share": 0.101,
+   "chroma": 16.2
   },
   {
-   "hex": "#6b5e5a",
-   "share": 0.109,
-   "chroma": 6.6
+   "hex": "#534642",
+   "share": 0.135,
+   "chroma": 7.1
   }
  ],
- "avgBrightness": 44.9,
- "avgSaturation": 13.1,
+ "avgBrightness": 44.5,
+ "avgSaturation": 13.3,
  "perStill": [
   {
    "file": "/dwppSC3ZfOt6iMK9AavvZ5rIRFk.jpg",
-   "hex": "#7796ac",
-   "brightness": 44.9,
-   "saturation": 13.1
+   "hex": "#7795ab",
+   "brightness": 44.5,
+   "saturation": 13.3
   }
  ],
  "warnings": [

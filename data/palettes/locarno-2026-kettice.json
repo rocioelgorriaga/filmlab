@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2026-kettice",
- "computedAt": "2026-12-11T17:20:13+00:00",
+ "computedAt": "2026-12-11T17:33:40+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,69 +10,69 @@
  "stills": 6,
  "palette": [
   {
-   "hex": "#25343c",
-   "share": 0.268,
-   "chroma": 7.8
+   "hex": "#25353e",
+   "share": 0.253,
+   "chroma": 8.4
   },
   {
-   "hex": "#3c2e22",
-   "share": 0.176,
-   "chroma": 11.3
+   "hex": "#4e3625",
+   "share": 0.122,
+   "chroma": 17.4
   },
   {
-   "hex": "#625f51",
-   "share": 0.179,
-   "chroma": 8.6
+   "hex": "#7d4a35",
+   "share": 0.069,
+   "chroma": 29.0
   },
   {
-   "hex": "#614227",
-   "share": 0.075,
-   "chroma": 24.2
+   "hex": "#43858b",
+   "share": 0.09,
+   "chroma": 20.2
   },
   {
-   "hex": "#448489",
-   "share": 0.093,
-   "chroma": 19.5
+   "hex": "#636053",
+   "share": 0.175,
+   "chroma": 8.3
   }
  ],
- "avgBrightness": 28.2,
- "avgSaturation": 10.8,
+ "avgBrightness": 27.9,
+ "avgSaturation": 10.9,
  "perStill": [
   {
    "file": "/oQt9Lg9Dq9ykthMEBhK3bmiOtAN.jpg",
-   "hex": "#5b5346",
-   "brightness": 36.1,
-   "saturation": 12.4
+   "hex": "#5d5446",
+   "brightness": 35.9,
+   "saturation": 12.5
   },
   {
    "file": "/zzYWEqR6tZhE1NPQfavwtgDGnFp.jpg",
-   "hex": "#212b32",
-   "brightness": 25.8,
+   "hex": "#222b32",
+   "brightness": 25.6,
    "saturation": 8.8
   },
   {
    "file": "/xRVZtcK6ErzNnqNJKNdtam0f1ag.jpg",
-   "hex": "#273036",
-   "brightness": 25.9,
+   "hex": "#212c34",
+   "brightness": 25.7,
    "saturation": 8.8
   },
   {
    "file": "/5ZXEKRCb7R2H2qLdEWQrxuBxTlD.jpg",
-   "hex": "#3b2a19",
-   "brightness": 16.5,
-   "saturation": 10.2
+   "hex": "#5e3a1b",
+   "brightness": 16.3,
+   "saturation": 10.4
   },
   {
    "file": "/iujtLvuhj0BSfpyNuNzWZkspeDQ.jpg",
-   "hex": "#5f3b1c",
-   "brightness": 16.5,
-   "saturation": 10.2
+   "hex": "#5e3a1b",
+   "brightness": 16.3,
+   "saturation": 10.4
   },
   {
    "file": "/i6178WlBdCmlceTWRfQyD7L7Xq7.jpg",
-   "hex": "#c4a593",
-   "brightness": 48.1,
-   "saturation": 14.3
+   "hex": "#c9ab99",
+   "brightness": 47.9,
+   "saturation": 14.5
   }
  ],
  "warnings": [

@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2026-the-huntress",
- "computedAt": "2026-12-11T17:21:53+00:00",
+ "computedAt": "2026-12-11T17:34:05+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,51 +10,51 @@
  "stills": 3,
  "palette": [
   {
-   "hex": "#432610",
-   "share": 0.271,
-   "chroma": 22.2
+   "hex": "#672111",
+   "share": 0.141,
+   "chroma": 40.4
   },
   {
-   "hex": "#4e170f",
-   "share": 0.174,
-   "chroma": 31.5
+   "hex": "#442811",
+   "share": 0.246,
+   "chroma": 22.4
   },
   {
-   "hex": "#6f2714",
-   "share": 0.119,
-   "chroma": 41.9
+   "hex": "#49160e",
+   "share": 0.161,
+   "chroma": 29.3
   },
   {
-   "hex": "#7c5530",
-   "share": 0.146,
-   "chroma": 30.2
+   "hex": "#7d5630",
+   "share": 0.145,
+   "chroma": 30.7
   },
   {
-   "hex": "#b6a687",
-   "share": 0.103,
-   "chroma": 18.7
+   "hex": "#95381c",
+   "share": 0.07,
+   "chroma": 52.2
   }
  ],
- "avgBrightness": 16.1,
- "avgSaturation": 17.0,
+ "avgBrightness": 16.0,
+ "avgSaturation": 17.2,
  "perStill": [
   {
    "file": "/iDYGaxJOjgz4wur1Tn4ZlNDvHQD.jpg",
-   "hex": "#983b1b",
-   "brightness": 17.9,
-   "saturation": 18.8
+   "hex": "#7b4d22",
+   "brightness": 17.8,
+   "saturation": 19.0
   },
   {
    "file": "/joiz2yV8qYfPdFDJoyKTl73rQ0o.jpg",
-   "hex": "#a89075",
-   "brightness": 18.9,
-   "saturation": 12.3
+   "hex": "#34251b",
+   "brightness": 18.7,
+   "saturation": 12.4
   },
   {
    "file": "/kls8QC8Oe1qgP9HzcnSUWd86Li4.jpg",
-   "hex": "#5e1b10",
-   "brightness": 11.6,
-   "saturation": 20.0
+   "hex": "#621c10",
+   "brightness": 11.5,
+   "saturation": 20.3
   }
  ],
  "warnings": [

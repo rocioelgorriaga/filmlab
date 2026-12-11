@@ -1,6 +1,6 @@
 {
  "filmId": "sundance-2026-ha-chan-shake-your-booty",
- "computedAt": "2026-12-11T17:20:40+00:00",
+ "computedAt": "2026-12-11T17:33:59+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,75 +10,75 @@
  "stills": 7,
  "palette": [
   {
-   "hex": "#c71319",
-   "share": 0.213,
-   "chroma": 79.4
+   "hex": "#cb141a",
+   "share": 0.203,
+   "chroma": 80.6
   },
   {
-   "hex": "#7c381e",
+   "hex": "#d18651",
+   "share": 0.127,
+   "chroma": 46.2
+  },
+  {
+   "hex": "#784225",
    "share": 0.165,
-   "chroma": 39.8
+   "chroma": 34.1
   },
   {
-   "hex": "#402819",
-   "share": 0.228,
-   "chroma": 17.2
+   "hex": "#790b07",
+   "share": 0.05,
+   "chroma": 54.5
   },
   {
-   "hex": "#da873c",
-   "share": 0.051,
-   "chroma": 57.9
-  },
-  {
-   "hex": "#d29673",
-   "share": 0.093,
-   "chroma": 33.3
+   "hex": "#3e2719",
+   "share": 0.206,
+   "chroma": 16.1
   }
  ],
- "avgBrightness": 25.9,
- "avgSaturation": 24.9,
+ "avgBrightness": 25.7,
+ "avgSaturation": 25.1,
  "perStill": [
   {
    "file": "/7Xl8abp4EeEHyXW66hHEc5qFvuH.jpg",
-   "hex": "#d51d24",
-   "brightness": 44.3,
-   "saturation": 44.0
+   "hex": "#d51d23",
+   "brightness": 44.4,
+   "saturation": 44.4
   },
   {
    "file": "/1wa0GiATZr9dV07Q0fdb2Q7HX34.jpg",
-   "hex": "#cb7c56",
-   "brightness": 19.7,
-   "saturation": 15.2
+   "hex": "#cb7b55",
+   "brightness": 19.5,
+   "saturation": 15.3
   },
   {
    "file": "/4RYWw9VMFPkGgeKYsdUPoI8zQ4s.jpg",
-   "hex": "#3d2110",
-   "brightness": 15.6,
-   "saturation": 15.7
+   "hex": "#3e2110",
+   "brightness": 15.4,
+   "saturation": 15.8
   },
   {
    "file": "/9xEB32Cm6663Sv8LYuXPqdUZNQf.jpg",
-   "hex": "#8f4822",
-   "brightness": 45.4,
-   "saturation": 33.1
+   "hex": "#75361a",
+   "brightness": 45.1,
+   "saturation": 33.4
   },
   {
    "file": "/nTN4jUOGqCWKIr9d3ryXSKQBP3O.jpg",
-   "hex": "#b8060d",
-   "brightness": 19.9,
-   "saturation": 42.9
+   "hex": "#b8050c",
+   "brightness": 19.8,
+   "saturation": 43.2
   },
   {
    "file": "/A1tehSMRLFKZKDi5F9eBRvsXJqL.jpg",
-   "hex": "#673e27",
-   "brightness": 19.9,
-   "saturation": 12.9
+   "hex": "#6b4028",
+   "brightness": 19.5,
+   "saturation": 13.1
   },
   {
    "file": "/dEu8lwu4q6k3m8xOLxGJzYoxjix.jpg",
-   "hex": "#764932",
-   "brightness": 16.5,
-   "saturation": 10.4
+   "hex": "#70442e",
+   "brightness": 16.3,
+   "saturation": 10.5
   }
  ],
  "warnings": [

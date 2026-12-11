@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-brace-your-heart",
- "computedAt": "2026-12-11T17:22:17+00:00",
+ "computedAt": "2026-12-11T17:34:11+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,38 +10,38 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#7a6f6a",
-   "share": 0.222,
-   "chroma": 5.5
+   "hex": "#212a31",
+   "share": 0.188,
+   "chroma": 5.9
   },
   {
-   "hex": "#222b32",
-   "share": 0.192,
-   "chroma": 6.3
+   "hex": "#39434e",
+   "share": 0.158,
+   "chroma": 8.0
   },
   {
-   "hex": "#3b4550",
-   "share": 0.168,
-   "chroma": 7.6
-  },
-  {
-   "hex": "#574f48",
-   "share": 0.111,
+   "hex": "#7b706b",
+   "share": 0.172,
    "chroma": 5.6
   },
   {
-   "hex": "#97999c",
-   "share": 0.148,
-   "chroma": 1.7
+   "hex": "#64554f",
+   "share": 0.105,
+   "chroma": 7.6
+  },
+  {
+   "hex": "#413b35",
+   "share": 0.113,
+   "chroma": 5.1
   }
  ],
- "avgBrightness": 30.3,
+ "avgBrightness": 30.1,
  "avgSaturation": 6.7,
  "perStill": [
   {
    "file": "/cDwX753Ui2ZOxH9IGFAFld6Qs0F.jpg",
-   "hex": "#252d34",
-   "brightness": 30.3,
+   "hex": "#252d33",
+   "brightness": 30.1,
    "saturation": 6.7
   }
  ],

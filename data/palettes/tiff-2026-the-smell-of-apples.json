@@ -1,6 +1,6 @@
 {
  "filmId": "tiff-2026-the-smell-of-apples",
- "computedAt": "2026-12-11T17:22:35+00:00",
+ "computedAt": "2026-12-11T17:34:19+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,39 +10,39 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#4b3931",
-   "share": 0.186,
-   "chroma": 10.3
+   "hex": "#42322c",
+   "share": 0.21,
+   "chroma": 9.1
   },
   {
-   "hex": "#866251",
-   "share": 0.102,
-   "chroma": 19.8
+   "hex": "#705649",
+   "share": 0.123,
+   "chroma": 14.6
   },
   {
-   "hex": "#2c2928",
-   "share": 0.199,
-   "chroma": 2.1
+   "hex": "#ab8067",
+   "share": 0.059,
+   "chroma": 24.4
   },
   {
-   "hex": "#5c666a",
+   "hex": "#5e696f",
+   "share": 0.163,
+   "chroma": 5.3
+  },
+  {
+   "hex": "#434744",
    "share": 0.14,
-   "chroma": 4.2
-  },
-  {
-   "hex": "#464945",
-   "share": 0.145,
-   "chroma": 2.9
+   "chroma": 2.4
   }
  ],
- "avgBrightness": 33.6,
- "avgSaturation": 8.4,
+ "avgBrightness": 33.2,
+ "avgSaturation": 8.5,
  "perStill": [
   {
    "file": "/jFIc2YBQbRQtIVUxV6d7sNbVrLU.jpg",
-   "hex": "#4a3831",
-   "brightness": 33.6,
-   "saturation": 8.4
+   "hex": "#3d2f2a",
+   "brightness": 33.2,
+   "saturation": 8.5
   }
  ],
  "warnings": [
