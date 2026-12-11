@@ -1,0 +1,64 @@
+{
+ "filmId": "new-york-2025-below-the-clouds",
+ "computedAt": "2026-12-11T17:15:04+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#818181",
+   "share": 0.362,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#595959",
+   "share": 0.244,
+   "chroma": 0.1
+  },
+  {
+   "hex": "#3d3d3d",
+   "share": 0.202,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#272727",
+   "share": 0.105,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#aaaaaa",
+   "share": 0.087,
+   "chroma": 0.0
+  }
+ ],
+ "avgBrightness": 35.6,
+ "avgSaturation": 0.0,
+ "perStill": [
+  {
+   "file": "/xcYSnFlxhRLTJa4L44aeJvR4eHU.jpg",
+   "hex": "#6c6c6c",
+   "brightness": 29.3,
+   "saturation": 0.0
+  },
+  {
+   "file": "/iW32nm4xEn8Ku9NUBQM1zZNjECi.jpg",
+   "hex": "#8b8b8b",
+   "brightness": 41.0,
+   "saturation": 0.0
+  },
+  {
+   "file": "/3PogVHa85MhQ7PjEOrMayFXTLCF.jpg",
+   "hex": "#6c6c6c",
+   "brightness": 36.5,
+   "saturation": 0.1
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1457188
+}

@@ -1,0 +1,158 @@
+{
+ "filmId": "sundance-2026-how-to-divorce-during-the-war",
+ "computedAt": "2026-12-11T17:21:51+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 19,
+ "palette": [
+  {
+   "hex": "#282923",
+   "share": 0.392,
+   "chroma": 4.7
+  },
+  {
+   "hex": "#4b4237",
+   "share": 0.14,
+   "chroma": 8.5
+  },
+  {
+   "hex": "#2f3f40",
+   "share": 0.137,
+   "chroma": 6.7
+  },
+  {
+   "hex": "#7b6f5c",
+   "share": 0.085,
+   "chroma": 12.2
+  },
+  {
+   "hex": "#536062",
+   "share": 0.099,
+   "chroma": 4.8
+  }
+ ],
+ "avgBrightness": 20.1,
+ "avgSaturation": 5.8,
+ "perStill": [
+  {
+   "file": "/lSkwzoCKgVmxh34RZrUQsO5ZWQd.jpg",
+   "hex": "#8dbfd1",
+   "brightness": 21.3,
+   "saturation": 8.3
+  },
+  {
+   "file": "/qIih7PREV5E3QoFORjwTh21FyMp.jpg",
+   "hex": "#030707",
+   "brightness": 2.6,
+   "saturation": 1.7
+  },
+  {
+   "file": "/1WQn1wt88tL1cDmj2ytEzJELtnU.jpg",
+   "hex": "#353530",
+   "brightness": 29.7,
+   "saturation": 4.1
+  },
+  {
+   "file": "/hXPP6uxJCI3GV1mQTbEpz8TFVq6.jpg",
+   "hex": "#272b27",
+   "brightness": 13.3,
+   "saturation": 4.3
+  },
+  {
+   "file": "/ojeA6lcCIFcij5adbEKg9UwKoh8.jpg",
+   "hex": "#333633",
+   "brightness": 24.1,
+   "saturation": 5.3
+  },
+  {
+   "file": "/x3hNkOO9qUA158qPA9oRFKZNNq7.jpg",
+   "hex": "#292922",
+   "brightness": 12.8,
+   "saturation": 4.3
+  },
+  {
+   "file": "/lbZnSJ8tT2Vyjb6V6T1Z5RlvpYB.jpg",
+   "hex": "#2e281d",
+   "brightness": 8.7,
+   "saturation": 5.4
+  },
+  {
+   "file": "/wulbMxFKiqTyEV3DZ0X7WkexsRq.jpg",
+   "hex": "#2e2a29",
+   "brightness": 12.0,
+   "saturation": 2.7
+  },
+  {
+   "file": "/nNY1FFDbQsXqkVf6PISRcOCBCx0.jpg",
+   "hex": "#2c281e",
+   "brightness": 10.0,
+   "saturation": 5.3
+  },
+  {
+   "file": "/f3yGLHfgSHlf9n7OJjcE3P3MgrT.jpg",
+   "hex": "#412c1f",
+   "brightness": 13.1,
+   "saturation": 5.8
+  },
+  {
+   "file": "/2JnoZpvSZgSmTp86E2PIVwOeMGZ.jpg",
+   "hex": "#2a2c28",
+   "brightness": 32.5,
+   "saturation": 4.3
+  },
+  {
+   "file": "/bcZpUs9z7XcqixhZthJDwLwYXj5.jpg",
+   "hex": "#42433d",
+   "brightness": 33.4,
+   "saturation": 5.4
+  },
+  {
+   "file": "/4FeDPtdGxHQgJjBVN7emC3bz7ln.jpg",
+   "hex": "#322c1f",
+   "brightness": 14.8,
+   "saturation": 8.4
+  },
+  {
+   "file": "/qOyPF1hnC0q6d7zCUXnISImKwLs.jpg",
+   "hex": "#2c2f24",
+   "brightness": 26.1,
+   "saturation": 6.1
+  },
+  {
+   "file": "/le03ySaVWSEZgM15iKqNoirJcxw.jpg",
+   "hex": "#233133",
+   "brightness": 15.9,
+   "saturation": 7.1
+  },
+  {
+   "file": "/alpxAasxuY9FG9JyCMv29O6Md29.jpg",
+   "hex": "#777262",
+   "brightness": 31.1,
+   "saturation": 9.5
+  },
+  {
+   "file": "/r0KOPXUkQTw6f4X7TI0kbi5MJki.jpg",
+   "hex": "#4f4429",
+   "brightness": 10.7,
+   "saturation": 4.3
+  },
+  {
+   "file": "/mHKxYHxCDtCTa5aPMhGjmtE7lG0.jpg",
+   "hex": "#20332e",
+   "brightness": 22.4,
+   "saturation": 9.2
+  },
+  {
+   "file": "/f0SgGqZp8DPUV08a1zAOztRM4U.jpg",
+   "hex": "#dcd7c9",
+   "brightness": 46.7,
+   "saturation": 7.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1529024
+}

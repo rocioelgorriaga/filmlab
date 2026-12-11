@@ -1,0 +1,58 @@
+{
+ "filmId": "new-york-2026-everything-else-is-noise",
+ "computedAt": "2026-12-11T17:24:00+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#534631",
+   "share": 0.139,
+   "chroma": 15.3
+  },
+  {
+   "hex": "#352d24",
+   "share": 0.16,
+   "chroma": 7.8
+  },
+  {
+   "hex": "#c3c6b9",
+   "share": 0.164,
+   "chroma": 7.1
+  },
+  {
+   "hex": "#e6ece1",
+   "share": 0.172,
+   "chroma": 6.0
+  },
+  {
+   "hex": "#716655",
+   "share": 0.107,
+   "chroma": 11.6
+  }
+ ],
+ "avgBrightness": 49.3,
+ "avgSaturation": 11.0,
+ "perStill": [
+  {
+   "file": "/sIkAgTajjOdZIBG5obvwcPIxRvY.jpg",
+   "hex": "#574936",
+   "brightness": 27.1,
+   "saturation": 11.0
+  },
+  {
+   "file": "/oWkxBUl3gfj3mshPLdpmhV4Bf99.jpg",
+   "hex": "#cbccbd",
+   "brightness": 71.5,
+   "saturation": 11.0
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1616861
+}

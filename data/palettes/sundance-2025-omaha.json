@@ -1,0 +1,140 @@
+{
+ "filmId": "sundance-2025-omaha",
+ "computedAt": "2026-12-11T17:13:06+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 16,
+ "palette": [
+  {
+   "hex": "#889994",
+   "share": 0.175,
+   "chroma": 7.1
+  },
+  {
+   "hex": "#524129",
+   "share": 0.082,
+   "chroma": 18.0
+  },
+  {
+   "hex": "#302b1e",
+   "share": 0.133,
+   "chroma": 9.5
+  },
+  {
+   "hex": "#436d76",
+   "share": 0.094,
+   "chroma": 15.2
+  },
+  {
+   "hex": "#283030",
+   "share": 0.184,
+   "chroma": 3.2
+  }
+ ],
+ "avgBrightness": 32.9,
+ "avgSaturation": 7.4,
+ "perStill": [
+  {
+   "file": "/kvP8kaGlMaFTd0cb3VVKLFWRYx5.jpg",
+   "hex": "#282a2f",
+   "brightness": 9.8,
+   "saturation": 3.2
+  },
+  {
+   "file": "/rf8V9z28gJre58U9ObHN3NJph4A.jpg",
+   "hex": "#232828",
+   "brightness": 23.3,
+   "saturation": 5.5
+  },
+  {
+   "file": "/zqZoK4Uh2e4NiDTkvsUa3Uhk0rY.jpg",
+   "hex": "#f1f0ea",
+   "brightness": 62.1,
+   "saturation": 7.5
+  },
+  {
+   "file": "/pRXkPTgaeJaudYd5Y2Yz2qkRQco.jpg",
+   "hex": "#282d14",
+   "brightness": 25.3,
+   "saturation": 10.6
+  },
+  {
+   "file": "/5esG6Gpv4hjy1ZcvP38qasEpasT.jpg",
+   "hex": "#7a9390",
+   "brightness": 52.8,
+   "saturation": 8.9
+  },
+  {
+   "file": "/74hSQvjVKXAwHhJgGlzQ4jBEPxd.jpg",
+   "hex": "#79765d",
+   "brightness": 17.2,
+   "saturation": 6.1
+  },
+  {
+   "file": "/w5hcaxwMdJSnVNIBMIGd1bMBxoa.jpg",
+   "hex": "#492f1a",
+   "brightness": 18.0,
+   "saturation": 11.0
+  },
+  {
+   "file": "/4eaSXDhMExHmKguBOcyrRDPEo2V.jpg",
+   "hex": "#2a2a26",
+   "brightness": 17.0,
+   "saturation": 4.1
+  },
+  {
+   "file": "/cCrzSWPL62ojmV0sUKtvFcWEpw7.jpg",
+   "hex": "#252d2b",
+   "brightness": 13.3,
+   "saturation": 3.0
+  },
+  {
+   "file": "/ebXBykH8jN3bqceq2uW3j6AzX1d.jpg",
+   "hex": "#595756",
+   "brightness": 26.1,
+   "saturation": 4.8
+  },
+  {
+   "file": "/4jjZlbKgxFnoLH87TsQa1NUmHwv.jpg",
+   "hex": "#f3f1e8",
+   "brightness": 71.0,
+   "saturation": 7.0
+  },
+  {
+   "file": "/u5oAXbr0HqpniBLKqhe8Ra4fbDD.jpg",
+   "hex": "#292e2b",
+   "brightness": 14.9,
+   "saturation": 4.4
+  },
+  {
+   "file": "/nl51Zeh4AauuTdsZjgJXlGqrP6q.jpg",
+   "hex": "#2c291d",
+   "brightness": 45.5,
+   "saturation": 9.3
+  },
+  {
+   "file": "/oYAEz8SrAMMraBorMtb6ilZ3wbm.jpg",
+   "hex": "#9e9886",
+   "brightness": 33.6,
+   "saturation": 5.8
+  },
+  {
+   "file": "/7IXmOFWvvzwKQqIWQQN8GcoxKLu.jpg",
+   "hex": "#6b877e",
+   "brightness": 40.0,
+   "saturation": 12.4
+  },
+  {
+   "file": "/1CRoTOPbOEen5fCKvpA4Kb2sAo1.jpg",
+   "hex": "#3f6b78",
+   "brightness": 55.8,
+   "saturation": 15.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1233655
+}

@@ -1,6 +1,6 @@
 {
  "filmId": "berlin-2026-wolfram",
- "computedAt": "2026-12-10T23:56:12+00:00",
+ "computedAt": "2026-12-11T17:19:41+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,62 +10,62 @@
  "stills": 5,
  "palette": [
   {
-   "hex": "#dfbba4",
-   "share": 0.32,
-   "chroma": 19.0
+   "hex": "#e9c7b4",
+   "share": 0.215,
+   "chroma": 16.7
   },
   {
-   "hex": "#b57954",
-   "share": 0.086,
-   "chroma": 35.6
+   "hex": "#7497c4",
+   "share": 0.1,
+   "chroma": 26.7
   },
   {
-   "hex": "#6a8fbc",
-   "share": 0.079,
-   "chroma": 27.5
+   "hex": "#d0ac92",
+   "share": 0.123,
+   "chroma": 20.4
   },
   {
-   "hex": "#a5bee0",
-   "share": 0.096,
-   "chroma": 19.8
+   "hex": "#bcc2df",
+   "share": 0.13,
+   "chroma": 15.1
   },
   {
-   "hex": "#42352b",
-   "share": 0.171,
-   "chroma": 9.2
+   "hex": "#43352a",
+   "share": 0.167,
+   "chroma": 10.3
   }
  ],
- "avgBrightness": 55.3,
- "avgSaturation": 16.8,
+ "avgBrightness": 55.5,
+ "avgSaturation": 16.7,
  "perStill": [
   {
    "file": "/tSHlpi7JfzzVScMy0AQ4lziN7lO.jpg",
-   "hex": "#e9c6b0",
-   "brightness": 71.2,
-   "saturation": 16.5
+   "hex": "#e8c7b0",
+   "brightness": 71.3,
+   "saturation": 16.4
   },
   {
    "file": "/y62ABtryB6ld68Gp2ACCEvGE60s.jpg",
-   "hex": "#eca78b",
-   "brightness": 50.7,
-   "saturation": 20.2
+   "hex": "#eca688",
+   "brightness": 50.9,
+   "saturation": 20.1
   },
   {
    "file": "/8D1ufNShqIp1y7ckRfn8I9k9CGx.jpg",
-   "hex": "#e68c40",
-   "brightness": 35.4,
-   "saturation": 14.1
+   "hex": "#e68d40",
+   "brightness": 35.6,
+   "saturation": 14.0
   },
   {
    "file": "/i0yltNVNGvJTYeTiaPl9LVvVeUE.jpg",
-   "hex": "#6e94c3",
-   "brightness": 48.0,
-   "saturation": 16.9
+   "hex": "#6d93c1",
+   "brightness": 48.2,
+   "saturation": 16.8
   },
   {
    "file": "/6pJO5dqr4RfaUbnkcGI9KDKol86.jpg",
-   "hex": "#e6c4ae",
-   "brightness": 71.2,
+   "hex": "#eac9b4",
+   "brightness": 71.4,
    "saturation": 16.4
   }
  ],

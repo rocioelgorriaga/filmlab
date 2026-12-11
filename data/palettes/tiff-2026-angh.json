@@ -1,0 +1,88 @@
+{
+ "filmId": "tiff-2026-angh",
+ "computedAt": "2026-12-11T17:22:17+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#6a4c3a",
+   "share": 0.095,
+   "chroma": 19.0
+  },
+  {
+   "hex": "#5c5f4e",
+   "share": 0.154,
+   "chroma": 10.3
+  },
+  {
+   "hex": "#bfb7bb",
+   "share": 0.236,
+   "chroma": 3.8
+  },
+  {
+   "hex": "#39271d",
+   "share": 0.113,
+   "chroma": 12.1
+  },
+  {
+   "hex": "#403e34",
+   "share": 0.158,
+   "chroma": 6.7
+  }
+ ],
+ "avgBrightness": 30.7,
+ "avgSaturation": 7.6,
+ "perStill": [
+  {
+   "file": "/5byv2fLg9uyGUYXItQXJTY73Skd.jpg",
+   "hex": "#783316",
+   "brightness": 11.2,
+   "saturation": 7.2
+  },
+  {
+   "file": "/uTq0clZWHunnmIX1otGt6slHrlF.jpg",
+   "hex": "#5e5f52",
+   "brightness": 32.2,
+   "saturation": 7.0
+  },
+  {
+   "file": "/sM9ILoN7cE0cK3RWusshwbwvieB.jpg",
+   "hex": "#0f0e0e",
+   "brightness": 5.7,
+   "saturation": 3.7
+  },
+  {
+   "file": "/r0I0Ac4ckbysqB1BXNeXGJrX95R.jpg",
+   "hex": "#4e553f",
+   "brightness": 30.0,
+   "saturation": 9.9
+  },
+  {
+   "file": "/4UWjreay2lea5b7RSnrf6QtHP3F.jpg",
+   "hex": "#523829",
+   "brightness": 25.1,
+   "saturation": 11.6
+  },
+  {
+   "file": "/4AEPXKZurPZkpOEcrDAlLxQho06.jpg",
+   "hex": "#cfc9df",
+   "brightness": 47.5,
+   "saturation": 9.0
+  },
+  {
+   "file": "/4s23rcKQiYqMa719MHlZknwE20M.jpg",
+   "hex": "#b2aaa8",
+   "brightness": 63.0,
+   "saturation": 4.8
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1460933
+}

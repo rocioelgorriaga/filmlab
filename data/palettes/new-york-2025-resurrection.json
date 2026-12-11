@@ -1,0 +1,164 @@
+{
+ "filmId": "new-york-2025-resurrection",
+ "computedAt": "2026-12-11T17:17:49+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#ee3c3f",
+   "share": 0.159,
+   "chroma": 77.2
+  },
+  {
+   "hex": "#680d09",
+   "share": 0.187,
+   "chroma": 46.4
+  },
+  {
+   "hex": "#a5211e",
+   "share": 0.11,
+   "chroma": 62.0
+  },
+  {
+   "hex": "#b79455",
+   "share": 0.087,
+   "chroma": 37.9
+  },
+  {
+   "hex": "#473018",
+   "share": 0.164,
+   "chroma": 20.1
+  }
+ ],
+ "avgBrightness": 24.6,
+ "avgSaturation": 27.9,
+ "perStill": [
+  {
+   "file": "/gry8VX2ssomFFv0ogcmlv3ZGUWd.jpg",
+   "hex": "#c7dae2",
+   "brightness": 30.2,
+   "saturation": 6.7
+  },
+  {
+   "file": "/6eZZNMseE3DnvM74j6jkmZz02Z5.jpg",
+   "hex": "#96d5f9",
+   "brightness": 55.4,
+   "saturation": 31.1
+  },
+  {
+   "file": "/2JcKTEP0L6EXk88ITGVGU4uo7hm.jpg",
+   "hex": "#e91410",
+   "brightness": 14.4,
+   "saturation": 35.1
+  },
+  {
+   "file": "/fWoVOpUQZnnLSsMiE9aZYCH161c.jpg",
+   "hex": "#64381b",
+   "brightness": 25.3,
+   "saturation": 23.7
+  },
+  {
+   "file": "/ywxUH1REZnrHzlsBKTOYYwY6bfB.jpg",
+   "hex": "#26215a",
+   "brightness": 8.3,
+   "saturation": 15.9
+  },
+  {
+   "file": "/cwwKUgUNhEj8oA0XB3ixo8P8Mdo.jpg",
+   "hex": "#620101",
+   "brightness": 25.1,
+   "saturation": 58.7
+  },
+  {
+   "file": "/sbmHT55N2aIwctQEY1pWOwRrxK0.jpg",
+   "hex": "#f14548",
+   "brightness": 45.4,
+   "saturation": 55.2
+  },
+  {
+   "file": "/jt2CY2fZeeGAMnc2iQgutBfudS.jpg",
+   "hex": "#fa5353",
+   "brightness": 48.4,
+   "saturation": 53.0
+  },
+  {
+   "file": "/taCWQqyNtflEVvGbRxz3c0Hl4KJ.jpg",
+   "hex": "#d8800d",
+   "brightness": 8.2,
+   "saturation": 10.1
+  },
+  {
+   "file": "/7hDB5eZ6FjsmfWHv0QyUyuC8CMa.jpg",
+   "hex": "#f63341",
+   "brightness": 44.8,
+   "saturation": 60.3
+  },
+  {
+   "file": "/5LDs7IlMtxXKhwAS8xjro5Die3f.jpg",
+   "hex": "#a4ae3b",
+   "brightness": 14.4,
+   "saturation": 14.2
+  },
+  {
+   "file": "/8DsB9bO2qHujsGql6ttcg6M0oWH.jpg",
+   "hex": "#6c0603",
+   "brightness": 25.5,
+   "saturation": 49.5
+  },
+  {
+   "file": "/c3bqbw24zuWtM3RN3pTcDHkTyx1.jpg",
+   "hex": "#640302",
+   "brightness": 8.0,
+   "saturation": 18.7
+  },
+  {
+   "file": "/vOrqZy2luVNJFq4jj2R8tHckYsZ.jpg",
+   "hex": "#661a17",
+   "brightness": 17.4,
+   "saturation": 17.3
+  },
+  {
+   "file": "/3RNKpDB6DvGVuBfk8GLKQwLYcnf.jpg",
+   "hex": "#3b260d",
+   "brightness": 17.0,
+   "saturation": 18.5
+  },
+  {
+   "file": "/q71WnoTJkzbjlqt756Tbj0v2qoA.jpg",
+   "hex": "#bc8839",
+   "brightness": 29.3,
+   "saturation": 19.6
+  },
+  {
+   "file": "/fHDSXHwwfA2C65RwQ3oA46ZzVvw.jpg",
+   "hex": "#352510",
+   "brightness": 26.3,
+   "saturation": 15.9
+  },
+  {
+   "file": "/u2Qc8MmexCqaXpwyhm9J5RC6zpY.jpg",
+   "hex": "#2d3b40",
+   "brightness": 18.0,
+   "saturation": 5.5
+  },
+  {
+   "file": "/6Jj2vyWySDrFFmMRSFBZnjbIhtJ.jpg",
+   "hex": "#024398",
+   "brightness": 19.7,
+   "saturation": 22.7
+  },
+  {
+   "file": "/vP1cX0pglVslrZoPly3cCKW28ON.jpg",
+   "hex": "#5c0303",
+   "brightness": 10.0,
+   "saturation": 27.3
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 878608
+}

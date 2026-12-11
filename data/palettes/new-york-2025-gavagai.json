@@ -1,0 +1,88 @@
+{
+ "filmId": "new-york-2025-gavagai",
+ "computedAt": "2026-12-11T17:15:20+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#b9a995",
+   "share": 0.153,
+   "chroma": 12.8
+  },
+  {
+   "hex": "#ddd8c8",
+   "share": 0.198,
+   "chroma": 8.3
+  },
+  {
+   "hex": "#957c62",
+   "share": 0.093,
+   "chroma": 18.8
+  },
+  {
+   "hex": "#674434",
+   "share": 0.061,
+   "chroma": 20.7
+  },
+  {
+   "hex": "#342e29",
+   "share": 0.159,
+   "chroma": 4.9
+  }
+ ],
+ "avgBrightness": 46.9,
+ "avgSaturation": 9.8,
+ "perStill": [
+  {
+   "file": "/5m9iBkB2rTyivyg3TOESme7P5pY.jpg",
+   "hex": "#8f684f",
+   "brightness": 54.0,
+   "saturation": 11.1
+  },
+  {
+   "file": "/ephjEQcNj9p9H80l5IDu7AlPuD2.jpg",
+   "hex": "#402e27",
+   "brightness": 47.4,
+   "saturation": 10.2
+  },
+  {
+   "file": "/uMT1jxYiHZURicX2YPijbTFUELc.jpg",
+   "hex": "#6e6a54",
+   "brightness": 38.4,
+   "saturation": 11.7
+  },
+  {
+   "file": "/mV7B58EyXUcvQXamPJTkMekJ41A.jpg",
+   "hex": "#d6d2c6",
+   "brightness": 47.2,
+   "saturation": 9.3
+  },
+  {
+   "file": "/2QtAPC364g8fLJcCEJnC9Uw7iTd.jpg",
+   "hex": "#332a25",
+   "brightness": 10.2,
+   "saturation": 4.4
+  },
+  {
+   "file": "/b4m84Bgap2q8EzQmvFjdVWeacQN.jpg",
+   "hex": "#dcd3c1",
+   "brightness": 67.5,
+   "saturation": 11.6
+  },
+  {
+   "file": "/iCc4Nzk4bZ2icLBl0jXJEwH6v22.jpg",
+   "hex": "#809d9b",
+   "brightness": 63.7,
+   "saturation": 10.6
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1214833
+}

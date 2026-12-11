@@ -1,6 +1,6 @@
 {
  "filmId": "berlin-2026-the-loneliest-man-in-town",
- "computedAt": "2026-12-10T23:56:10+00:00",
+ "computedAt": "2026-12-11T17:19:37+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,63 +10,63 @@
  "stills": 5,
  "palette": [
   {
-   "hex": "#744f27",
-   "share": 0.134,
-   "chroma": 31.2
+   "hex": "#57371c",
+   "share": 0.17,
+   "chroma": 24.7
   },
   {
-   "hex": "#7c1e11",
-   "share": 0.061,
-   "chroma": 50.3
+   "hex": "#7a1d11",
+   "share": 0.058,
+   "chroma": 49.6
   },
   {
-   "hex": "#432e20",
-   "share": 0.227,
-   "chroma": 14.8
+   "hex": "#966f3f",
+   "share": 0.071,
+   "chroma": 33.7
   },
   {
-   "hex": "#3d512e",
-   "share": 0.084,
-   "chroma": 23.4
+   "hex": "#3f542f",
+   "share": 0.08,
+   "chroma": 24.2
   },
   {
-   "hex": "#a39576",
-   "share": 0.086,
-   "chroma": 18.5
+   "hex": "#342d28",
+   "share": 0.218,
+   "chroma": 5.4
   }
  ],
- "avgBrightness": 30.9,
- "avgSaturation": 14.4,
+ "avgBrightness": 31.1,
+ "avgSaturation": 14.3,
  "perStill": [
   {
    "file": "/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
-   "hex": "#354c25",
-   "brightness": 50.4,
-   "saturation": 13.4
+   "hex": "#364d27",
+   "brightness": 50.7,
+   "saturation": 13.5
   },
   {
    "file": "/sNfzZw6UZgoBhSI8YUkXOcgzmFP.jpg",
-   "hex": "#76180e",
-   "brightness": 16.2,
-   "saturation": 21.6
+   "hex": "#841e11",
+   "brightness": 16.4,
+   "saturation": 21.3
   },
   {
    "file": "/tJ47TesiaKuNDuytcBCGEZ5dyAj.jpg",
-   "hex": "#9a693e",
-   "brightness": 39.7,
-   "saturation": 9.9
+   "hex": "#95673f",
+   "brightness": 39.9,
+   "saturation": 9.7
   },
   {
    "file": "/zeDYPzldn22WfFsnTfuBkCCFJIZ.jpg",
-   "hex": "#382f26",
-   "brightness": 24.2,
-   "saturation": 7.4
+   "hex": "#3b3228",
+   "brightness": 24.3,
+   "saturation": 7.3
   },
   {
    "file": "/t8eD5spBDqHyufHjG275skXboyp.jpg",
-   "hex": "#67451c",
-   "brightness": 23.9,
-   "saturation": 19.9
+   "hex": "#63431c",
+   "brightness": 24.1,
+   "saturation": 19.7
   }
  ],
  "warnings": [

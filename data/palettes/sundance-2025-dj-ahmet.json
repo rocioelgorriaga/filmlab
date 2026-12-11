@@ -1,0 +1,92 @@
+{
+ "filmId": "sundance-2025-dj-ahmet",
+ "computedAt": "2026-12-11T17:13:46+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#9b865e",
+   "share": 0.18,
+   "chroma": 24.6
+  },
+  {
+   "hex": "#7e3636",
+   "share": 0.081,
+   "chroma": 34.6
+  },
+  {
+   "hex": "#d8dcc8",
+   "share": 0.226,
+   "chroma": 10.1
+  },
+  {
+   "hex": "#3e372a",
+   "share": 0.204,
+   "chroma": 9.7
+  },
+  {
+   "hex": "#b2ab99",
+   "share": 0.137,
+   "chroma": 10.6
+  }
+ ],
+ "avgBrightness": 49.0,
+ "avgSaturation": 16.9,
+ "perStill": [
+  {
+   "file": "/nJuvjdbdCOwosvnOyPrcNmJr97h.jpg",
+   "hex": "#b4a376",
+   "brightness": 54.2,
+   "saturation": 18.3
+  },
+  {
+   "file": "/dVi1CupAgOzYykw9pmr8qBMmWw4.jpg",
+   "hex": "#b9a57b",
+   "brightness": 51.5,
+   "saturation": 18.8
+  },
+  {
+   "file": "/pfblA9k7GAnAcwH1meNtkahHSYA.jpg",
+   "hex": "#303a24",
+   "brightness": 34.8,
+   "saturation": 22.0
+  },
+  {
+   "file": "/utqVpjfaVdDTKSR8k2sHu3SORBn.jpg",
+   "hex": "#7d471f",
+   "brightness": 27.7,
+   "saturation": 14.7
+  },
+  {
+   "file": "/yQt3csWxRGl7ymUun57aw89XzLZ.jpg",
+   "hex": "#b1c0a7",
+   "brightness": 57.2,
+   "saturation": 18.8
+  },
+  {
+   "file": "/s7815VcZcrEXKA4GMWX1HFHu44z.jpg",
+   "hex": "#d1d7cd",
+   "brightness": 65.0,
+   "saturation": 10.4
+  },
+  {
+   "file": "/3xX6XK0OPAhksHCMg66DIsT2aV7.jpg",
+   "hex": "#e45e9e",
+   "brightness": 53.5,
+   "saturation": 15.1
+  },
+  {
+   "file": "/mARIcH2ECqtgjzvinHXx3OpXLJg.jpg",
+   "hex": "#6a5834",
+   "brightness": 48.0,
+   "saturation": 16.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1400743
+}

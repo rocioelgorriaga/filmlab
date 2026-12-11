@@ -1,0 +1,164 @@
+{
+ "filmId": "sundance-2025-the-things-you-kill",
+ "computedAt": "2026-12-11T17:14:06+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#92805a",
+   "share": 0.157,
+   "chroma": 23.2
+  },
+  {
+   "hex": "#5c5136",
+   "share": 0.129,
+   "chroma": 17.7
+  },
+  {
+   "hex": "#3a2e1e",
+   "share": 0.148,
+   "chroma": 12.5
+  },
+  {
+   "hex": "#aca394",
+   "share": 0.14,
+   "chroma": 9.2
+  },
+  {
+   "hex": "#d6d6ce",
+   "share": 0.14,
+   "chroma": 4.3
+  }
+ ],
+ "avgBrightness": 38.4,
+ "avgSaturation": 12.0,
+ "perStill": [
+  {
+   "file": "/cq9FMokMsq6omQ1KTWEGyWaQDiC.jpg",
+   "hex": "#2d2f2c",
+   "brightness": 13.1,
+   "saturation": 4.4
+  },
+  {
+   "file": "/vBxmOOKhgZU5DtFh8546PvfQH14.jpg",
+   "hex": "#b99c68",
+   "brightness": 63.1,
+   "saturation": 14.5
+  },
+  {
+   "file": "/irMZ6Xi8cLOq3zmpVf8oWGSU1wa.jpg",
+   "hex": "#7f674a",
+   "brightness": 30.8,
+   "saturation": 12.1
+  },
+  {
+   "file": "/iymLZnKejEn4Uj3UY94PnQNeSps.jpg",
+   "hex": "#8d7e60",
+   "brightness": 43.3,
+   "saturation": 13.7
+  },
+  {
+   "file": "/j3cUlsE0vQByu79WSRvYPPIn5c1.jpg",
+   "hex": "#776943",
+   "brightness": 52.9,
+   "saturation": 13.0
+  },
+  {
+   "file": "/dfRlobaomTecPuT18OseKC0eCdr.jpg",
+   "hex": "#272823",
+   "brightness": 11.2,
+   "saturation": 4.4
+  },
+  {
+   "file": "/7gbbuERhLlZ1yxjqCThotUVXOF8.jpg",
+   "hex": "#67725d",
+   "brightness": 43.7,
+   "saturation": 10.9
+  },
+  {
+   "file": "/sk2AcxwfBviOQKTY2DtUPBQIu7.jpg",
+   "hex": "#2f2817",
+   "brightness": 16.6,
+   "saturation": 13.1
+  },
+  {
+   "file": "/81aIon8MEVc22269MqR6tVkt9rx.jpg",
+   "hex": "#968460",
+   "brightness": 56.6,
+   "saturation": 14.4
+  },
+  {
+   "file": "/1zjOy988SXd88sfRiIVATYNnEf1.jpg",
+   "hex": "#5b2e26",
+   "brightness": 30.5,
+   "saturation": 15.7
+  },
+  {
+   "file": "/7rkkJCrF9bY1ZkWXUXxGlH2g6SG.jpg",
+   "hex": "#3d3834",
+   "brightness": 27.7,
+   "saturation": 5.1
+  },
+  {
+   "file": "/bPr9RykPzEdjYKpuDDm5gsoJACb.jpg",
+   "hex": "#6c683b",
+   "brightness": 49.0,
+   "saturation": 13.6
+  },
+  {
+   "file": "/h4MR0D3yLzRMlUPLOzxNYDAnFvB.jpg",
+   "hex": "#89784e",
+   "brightness": 52.9,
+   "saturation": 12.9
+  },
+  {
+   "file": "/pRr6iy6BO8kl3OlkYzPlThA4bsg.jpg",
+   "hex": "#793317",
+   "brightness": 34.5,
+   "saturation": 26.1
+  },
+  {
+   "file": "/dPAPrbx34CNLoc2pZzDQQWZpLBU.jpg",
+   "hex": "#d0bca3",
+   "brightness": 75.1,
+   "saturation": 11.4
+  },
+  {
+   "file": "/gJcDgbctqMqiY2w10jgsPeErTKW.jpg",
+   "hex": "#43392e",
+   "brightness": 33.7,
+   "saturation": 8.6
+  },
+  {
+   "file": "/A64Ao6irpuXjeYnaXpHexXDFGU5.jpg",
+   "hex": "#4c4033",
+   "brightness": 24.1,
+   "saturation": 7.3
+  },
+  {
+   "file": "/16f5ljSEW7ZNtwz1tOSa2LIzlS.jpg",
+   "hex": "#8c7b59",
+   "brightness": 43.8,
+   "saturation": 10.7
+  },
+  {
+   "file": "/74aViwTDmZnVZMzhoSUd2kE9wIw.jpg",
+   "hex": "#a18f6f",
+   "brightness": 44.1,
+   "saturation": 14.3
+  },
+  {
+   "file": "/gO76K4RhMsbrro39mLc7sdUYnaM.jpg",
+   "hex": "#4a3522",
+   "brightness": 21.5,
+   "saturation": 12.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1001270
+}

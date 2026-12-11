@@ -1,0 +1,52 @@
+{
+ "filmId": "new-york-2026-i-deserve-a-lover-whose-every-rise-sets-fiery-dooms-raging-across-the-skies",
+ "computedAt": "2026-12-11T17:23:36+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#f64462",
+   "share": 0.092,
+   "chroma": 72.2
+  },
+  {
+   "hex": "#677ecb",
+   "share": 0.187,
+   "chroma": 44.2
+  },
+  {
+   "hex": "#fa587c",
+   "share": 0.098,
+   "chroma": 65.5
+  },
+  {
+   "hex": "#eb5b8a",
+   "share": 0.103,
+   "chroma": 59.4
+  },
+  {
+   "hex": "#353566",
+   "share": 0.182,
+   "chroma": 32.1
+  }
+ ],
+ "avgBrightness": 39.9,
+ "avgSaturation": 36.7,
+ "perStill": [
+  {
+   "file": "/poa3cohNzLvmUqmEwP83vvq59hS.jpg",
+   "hex": "#f25379",
+   "brightness": 39.9,
+   "saturation": 36.7
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1743728
+}

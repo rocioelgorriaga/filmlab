@@ -1,0 +1,92 @@
+{
+ "filmId": "sundance-2025-cactus-pears",
+ "computedAt": "2026-12-11T17:13:53+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#7a6a46",
+   "share": 0.12,
+   "chroma": 22.4
+  },
+  {
+   "hex": "#8a876c",
+   "share": 0.15,
+   "chroma": 15.4
+  },
+  {
+   "hex": "#b9b38f",
+   "share": 0.108,
+   "chroma": 19.5
+  },
+  {
+   "hex": "#b49160",
+   "share": 0.059,
+   "chroma": 31.8
+  },
+  {
+   "hex": "#636152",
+   "share": 0.154,
+   "chroma": 8.9
+  }
+ ],
+ "avgBrightness": 34.6,
+ "avgSaturation": 12.7,
+ "perStill": [
+  {
+   "file": "/iX8Yxxjxdx3mXD3kuUonKLSO59b.jpg",
+   "hex": "#7b7c61",
+   "brightness": 34.4,
+   "saturation": 11.7
+  },
+  {
+   "file": "/h86QmJfX0mctboGY7oSv4GdqiB3.jpg",
+   "hex": "#827149",
+   "brightness": 22.1,
+   "saturation": 9.1
+  },
+  {
+   "file": "/sUjAV1zKVjNDV6UKh45igVJXqqD.jpg",
+   "hex": "#948e70",
+   "brightness": 44.3,
+   "saturation": 16.3
+  },
+  {
+   "file": "/A3N2gPmaJ4eQjbNJgH64cYnx5K7.jpg",
+   "hex": "#9b784d",
+   "brightness": 39.8,
+   "saturation": 17.0
+  },
+  {
+   "file": "/sWhZDY7wktL6SipoWLtRIbj66nH.jpg",
+   "hex": "#a18255",
+   "brightness": 38.3,
+   "saturation": 16.5
+  },
+  {
+   "file": "/nmlMRNnFndf4DVjqnBXieZt55Tb.jpg",
+   "hex": "#969783",
+   "brightness": 39.2,
+   "saturation": 8.4
+  },
+  {
+   "file": "/swHYABisRhPGi8yQKpET4g6R3KY.jpg",
+   "hex": "#223e54",
+   "brightness": 10.2,
+   "saturation": 6.8
+  },
+  {
+   "file": "/aI5cPvqXoN7ncmnXtl9kXRCKIDt.jpg",
+   "hex": "#bfb994",
+   "brightness": 48.4,
+   "saturation": 15.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1288748
+}

@@ -1,0 +1,64 @@
+{
+ "filmId": "sundance-2025-sunfish-other-stories-on-green-lake",
+ "computedAt": "2026-12-11T17:13:29+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#c66006",
+   "share": 0.063,
+   "chroma": 69.3
+  },
+  {
+   "hex": "#a5856d",
+   "share": 0.107,
+   "chroma": 19.5
+  },
+  {
+   "hex": "#c9c8c4",
+   "share": 0.271,
+   "chroma": 2.2
+  },
+  {
+   "hex": "#32342a",
+   "share": 0.182,
+   "chroma": 6.4
+  },
+  {
+   "hex": "#655641",
+   "share": 0.097,
+   "chroma": 15.6
+  }
+ ],
+ "avgBrightness": 50.5,
+ "avgSaturation": 12.2,
+ "perStill": [
+  {
+   "file": "/wl1hvf2FVfiPMhkqAeshyYoO6nB.jpg",
+   "hex": "#b24d06",
+   "brightness": 56.5,
+   "saturation": 20.0
+  },
+  {
+   "file": "/lI4Xe7TIu59aVuPu3BJ2jlBPhbL.jpg",
+   "hex": "#9c816b",
+   "brightness": 62.0,
+   "saturation": 7.5
+  },
+  {
+   "file": "/bpapt6IonsyTE03plvlUeHBtGzc.jpg",
+   "hex": "#292c22",
+   "brightness": 33.0,
+   "saturation": 9.2
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1400733
+}

@@ -1,0 +1,88 @@
+{
+ "filmId": "sundance-2026-take-me-home",
+ "computedAt": "2026-12-11T17:21:00+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 7,
+ "palette": [
+  {
+   "hex": "#917961",
+   "share": 0.1,
+   "chroma": 17.6
+  },
+  {
+   "hex": "#4f4236",
+   "share": 0.146,
+   "chroma": 10.2
+  },
+  {
+   "hex": "#282d2d",
+   "share": 0.229,
+   "chroma": 1.7
+  },
+  {
+   "hex": "#96a69b",
+   "share": 0.133,
+   "chroma": 8.3
+  },
+  {
+   "hex": "#525f64",
+   "share": 0.153,
+   "chroma": 5.3
+  }
+ ],
+ "avgBrightness": 36.4,
+ "avgSaturation": 8.7,
+ "perStill": [
+  {
+   "file": "/rNn6YfRDP0e8iiH8ZlByjWLvqvs.jpg",
+   "hex": "#355667",
+   "brightness": 25.4,
+   "saturation": 7.1
+  },
+  {
+   "file": "/uepZB2urweKR0w5tTrVNwC1zvrG.jpg",
+   "hex": "#86aaa0",
+   "brightness": 30.0,
+   "saturation": 9.0
+  },
+  {
+   "file": "/4k2K5LeIgIDKOLCmGmj212IwGpV.jpg",
+   "hex": "#6387c0",
+   "brightness": 59.4,
+   "saturation": 11.1
+  },
+  {
+   "file": "/k7OLXgTfbJJzfWHRt7sBpas6oP4.jpg",
+   "hex": "#94765d",
+   "brightness": 57.6,
+   "saturation": 11.6
+  },
+  {
+   "file": "/6EWXGLykURhLw9dxalEIGmT3aMs.jpg",
+   "hex": "#4f5662",
+   "brightness": 23.8,
+   "saturation": 6.6
+  },
+  {
+   "file": "/9VnYwiTooSMuZWxRmKqwfM8ZmXl.jpg",
+   "hex": "#686a59",
+   "brightness": 20.5,
+   "saturation": 6.3
+  },
+  {
+   "file": "/3v0VUVBdQEtsJUkSqt20nVZECrE.jpg",
+   "hex": "#b5baaf",
+   "brightness": 38.0,
+   "saturation": 8.9
+  }
+ ],
+ "warnings": [
+  "only 7 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1569461
+}

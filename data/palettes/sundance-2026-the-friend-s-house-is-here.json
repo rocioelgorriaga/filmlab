@@ -1,0 +1,64 @@
+{
+ "filmId": "sundance-2026-the-friend-s-house-is-here",
+ "computedAt": "2026-12-11T17:20:36+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#872322",
+   "share": 0.099,
+   "chroma": 49.4
+  },
+  {
+   "hex": "#73503a",
+   "share": 0.151,
+   "chroma": 22.4
+  },
+  {
+   "hex": "#939789",
+   "share": 0.205,
+   "chroma": 8.0
+  },
+  {
+   "hex": "#aa8368",
+   "share": 0.083,
+   "chroma": 23.5
+  },
+  {
+   "hex": "#c0bbaf",
+   "share": 0.213,
+   "chroma": 7.1
+  }
+ ],
+ "avgBrightness": 36.0,
+ "avgSaturation": 12.8,
+ "perStill": [
+  {
+   "file": "/ftQsWNlKRUeA5Ap8GX8MXI6nfWD.jpg",
+   "hex": "#a16450",
+   "brightness": 11.3,
+   "saturation": 5.7
+  },
+  {
+   "file": "/7bzDjzSAXifVddAt2v85PtYQ7eg.jpg",
+   "hex": "#892220",
+   "brightness": 48.3,
+   "saturation": 16.3
+  },
+  {
+   "file": "/4KIFOrTd67XIWKanRo1C3YZXfy5.jpg",
+   "hex": "#8a2120",
+   "brightness": 48.3,
+   "saturation": 16.3
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1596282
+}

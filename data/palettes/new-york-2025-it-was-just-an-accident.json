@@ -1,0 +1,164 @@
+{
+ "filmId": "new-york-2025-it-was-just-an-accident",
+ "computedAt": "2026-12-11T17:15:59+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#8c8371",
+   "share": 0.175,
+   "chroma": 11.0
+  },
+  {
+   "hex": "#c2bbac",
+   "share": 0.169,
+   "chroma": 8.5
+  },
+  {
+   "hex": "#603a22",
+   "share": 0.063,
+   "chroma": 26.2
+  },
+  {
+   "hex": "#9ca8b5",
+   "share": 0.167,
+   "chroma": 8.1
+  },
+  {
+   "hex": "#aa8b5f",
+   "share": 0.055,
+   "chroma": 28.6
+  }
+ ],
+ "avgBrightness": 42.9,
+ "avgSaturation": 12.0,
+ "perStill": [
+  {
+   "file": "/xbD4brQDBMPhh3Xv459m4XmVJG.jpg",
+   "hex": "#a8815e",
+   "brightness": 46.4,
+   "saturation": 13.0
+  },
+  {
+   "file": "/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+   "hex": "#084966",
+   "brightness": 37.9,
+   "saturation": 15.6
+  },
+  {
+   "file": "/7erv1L5XKtnA6b5PJjQxgJACvjR.jpg",
+   "hex": "#9fb2b6",
+   "brightness": 57.7,
+   "saturation": 8.4
+  },
+  {
+   "file": "/sj8oiE64iMZLpW17EAFjKaYz2Gk.jpg",
+   "hex": "#61532a",
+   "brightness": 35.3,
+   "saturation": 17.0
+  },
+  {
+   "file": "/oPjSCItmMnGzpO3CQywAxVP2Xf8.jpg",
+   "hex": "#c19a73",
+   "brightness": 57.3,
+   "saturation": 10.6
+  },
+  {
+   "file": "/977F6lwSsfzQGHStpKqEX8ZuATb.jpg",
+   "hex": "#bcb093",
+   "brightness": 54.4,
+   "saturation": 11.8
+  },
+  {
+   "file": "/lfWZOD5UrkYZSSQIB4fLIllYHCK.jpg",
+   "hex": "#acaa9c",
+   "brightness": 67.1,
+   "saturation": 6.8
+  },
+  {
+   "file": "/7ZraEgcfECrdyC6DXrnKhmdUsrO.jpg",
+   "hex": "#a0afb6",
+   "brightness": 56.0,
+   "saturation": 6.2
+  },
+  {
+   "file": "/itc89M8O7fe1op0XkEm3t7wKWzz.jpg",
+   "hex": "#948f7a",
+   "brightness": 58.2,
+   "saturation": 13.6
+  },
+  {
+   "file": "/tCWHYJQi70r6W9dxXfT6n8wV6Ib.jpg",
+   "hex": "#a8b3db",
+   "brightness": 50.2,
+   "saturation": 21.6
+  },
+  {
+   "file": "/rMPw5cOycUIw9PreCHS0UGYJwU1.jpg",
+   "hex": "#bd9674",
+   "brightness": 57.5,
+   "saturation": 10.6
+  },
+  {
+   "file": "/daFhgL785IDcMkO2GEjEwHRgFXB.jpg",
+   "hex": "#513b20",
+   "brightness": 16.7,
+   "saturation": 9.4
+  },
+  {
+   "file": "/dC8ub6CV9QNsMjTfg4rg5e79Eb5.jpg",
+   "hex": "#113425",
+   "brightness": 36.8,
+   "saturation": 14.8
+  },
+  {
+   "file": "/l6VDc5tUDXWdG1xOV8nLjYoDtcF.jpg",
+   "hex": "#a19199",
+   "brightness": 43.6,
+   "saturation": 11.4
+  },
+  {
+   "file": "/uS510HK48lb5DgT5LEYUdnlfkpn.jpg",
+   "hex": "#9eb0b6",
+   "brightness": 57.6,
+   "saturation": 8.5
+  },
+  {
+   "file": "/cRoGq2x8ucjrXi2EHf1pQPmxVgH.jpg",
+   "hex": "#a88b4f",
+   "brightness": 42.0,
+   "saturation": 19.3
+  },
+  {
+   "file": "/9X1qUb0aEmUAH3Y9OS3oJhkPnT3.jpg",
+   "hex": "#49341a",
+   "brightness": 19.2,
+   "saturation": 12.8
+  },
+  {
+   "file": "/3qmGrzWb8WOaRurr33EzuCga1ec.jpg",
+   "hex": "#8b1a16",
+   "brightness": 7.7,
+   "saturation": 14.8
+  },
+  {
+   "file": "/nkFwmD3Pg7xLcwvL7ltmeahy2dy.jpg",
+   "hex": "#a9ada2",
+   "brightness": 49.9,
+   "saturation": 9.5
+  },
+  {
+   "file": "/aCGXVYoIBEp719kbTogAa8uAk12.jpg",
+   "hex": "#2d3c34",
+   "brightness": 7.3,
+   "saturation": 3.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1456349
+}

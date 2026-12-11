@@ -1,0 +1,70 @@
+{
+ "filmId": "new-york-2026-the-day-she-returns",
+ "computedAt": "2026-12-11T17:23:36+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#4b4b4b",
+   "share": 0.327,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#757575",
+   "share": 0.191,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#dddddd",
+   "share": 0.18,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#2a2a2a",
+   "share": 0.175,
+   "chroma": 0.0
+  },
+  {
+   "hex": "#9b9b9b",
+   "share": 0.068,
+   "chroma": 0.0
+  }
+ ],
+ "avgBrightness": 34.0,
+ "avgSaturation": 0.0,
+ "perStill": [
+  {
+   "file": "/7zGs7JbEz3KXjEfKegxpVY6MKW3.jpg",
+   "hex": "#444444",
+   "brightness": 34.4,
+   "saturation": 0.0
+  },
+  {
+   "file": "/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
+   "hex": "#d6d6d6",
+   "brightness": 54.5,
+   "saturation": 0.0
+  },
+  {
+   "file": "/jXtsN11WRmNRrzYSeKgPVxWDTJI.jpg",
+   "hex": "#343434",
+   "brightness": 34.6,
+   "saturation": 0.0
+  },
+  {
+   "file": "/aHHzp5453eHWo9W6FLmKFf0nqqc.jpg",
+   "hex": "#494949",
+   "brightness": 12.6,
+   "saturation": 0.0
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1498915
+}

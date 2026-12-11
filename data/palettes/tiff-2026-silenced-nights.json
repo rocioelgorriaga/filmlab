@@ -1,0 +1,58 @@
+{
+ "filmId": "tiff-2026-silenced-nights",
+ "computedAt": "2026-12-11T17:22:34+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#402d1f",
+   "share": 0.259,
+   "chroma": 14.6
+  },
+  {
+   "hex": "#77b5d5",
+   "share": 0.092,
+   "chroma": 24.7
+  },
+  {
+   "hex": "#4aa59c",
+   "share": 0.058,
+   "chroma": 27.6
+  },
+  {
+   "hex": "#4e7699",
+   "share": 0.062,
+   "chroma": 22.7
+  },
+  {
+   "hex": "#726659",
+   "share": 0.11,
+   "chroma": 9.8
+  }
+ ],
+ "avgBrightness": 37.7,
+ "avgSaturation": 11.2,
+ "perStill": [
+  {
+   "file": "/omFExlhaegpgI9G1lbATFwcJaLk.jpg",
+   "hex": "#7bb5d4",
+   "brightness": 58.7,
+   "saturation": 13.6
+  },
+  {
+   "file": "/2ribjmgtj71qePWvquUJr8tkxPR.jpg",
+   "hex": "#37291e",
+   "brightness": 16.6,
+   "saturation": 8.8
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1735910
+}

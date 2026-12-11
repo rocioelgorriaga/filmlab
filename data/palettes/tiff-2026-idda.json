@@ -1,0 +1,58 @@
+{
+ "filmId": "tiff-2026-idda",
+ "computedAt": "2026-12-11T17:22:29+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 2,
+ "palette": [
+  {
+   "hex": "#795d46",
+   "share": 0.209,
+   "chroma": 19.5
+  },
+  {
+   "hex": "#d3a281",
+   "share": 0.118,
+   "chroma": 28.1
+  },
+  {
+   "hex": "#45332a",
+   "share": 0.271,
+   "chroma": 11.6
+  },
+  {
+   "hex": "#742737",
+   "share": 0.065,
+   "chroma": 35.6
+  },
+  {
+   "hex": "#948b80",
+   "share": 0.115,
+   "chroma": 7.2
+  }
+ ],
+ "avgBrightness": 36.2,
+ "avgSaturation": 15.2,
+ "perStill": [
+  {
+   "file": "/bHc09fkG4CS8fuA6yPLlbSbsV7W.jpg",
+   "hex": "#49322a",
+   "brightness": 33.1,
+   "saturation": 14.1
+  },
+  {
+   "file": "/ebmkbBm4vl8moD6EWzIY5LZjcsc.jpg",
+   "hex": "#742638",
+   "brightness": 39.2,
+   "saturation": 16.3
+  }
+ ],
+ "warnings": [
+  "only 2 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1341804
+}

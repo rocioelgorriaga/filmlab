@@ -1,6 +1,6 @@
 {
  "filmId": "berlin-2026-everybody-digs-bill-evans",
- "computedAt": "2026-12-10T23:55:32+00:00",
+ "computedAt": "2026-12-11T17:19:35+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -11,7 +11,7 @@
  "palette": [
   {
    "hex": "#2a2a2a",
-   "share": 0.537,
+   "share": 0.538,
    "chroma": 0.0
   },
   {
@@ -20,18 +20,18 @@
    "chroma": 0.0
   },
   {
-   "hex": "#5e5e5e",
-   "share": 0.1,
+   "hex": "#616161",
+   "share": 0.124,
    "chroma": 0.0
   },
   {
-   "hex": "#787878",
-   "share": 0.096,
+   "hex": "#848484",
+   "share": 0.114,
    "chroma": 0.0
   },
   {
-   "hex": "#9c9c9c",
-   "share": 0.073,
+   "hex": "#bbbbbb",
+   "share": 0.099,
    "chroma": 0.0
   }
  ],
@@ -40,7 +40,7 @@
  "perStill": [
   {
    "file": "/tI0XbH8FhvVXLz8UDzEbr7ud4Ma.jpg",
-   "hex": "#2c2c2c",
+   "hex": "#282828",
    "brightness": 11.3,
    "saturation": 0.0
   }

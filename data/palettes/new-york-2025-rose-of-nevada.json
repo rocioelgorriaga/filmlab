@@ -1,0 +1,164 @@
+{
+ "filmId": "new-york-2025-rose-of-nevada",
+ "computedAt": "2026-12-11T17:18:08+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#bf903d",
+   "share": 0.066,
+   "chroma": 49.4
+  },
+  {
+   "hex": "#f0dfbf",
+   "share": 0.138,
+   "chroma": 18.1
+  },
+  {
+   "hex": "#613c27",
+   "share": 0.091,
+   "chroma": 23.9
+  },
+  {
+   "hex": "#31322c",
+   "share": 0.246,
+   "chroma": 4.2
+  },
+  {
+   "hex": "#396e8e",
+   "share": 0.071,
+   "chroma": 23.0
+  }
+ ],
+ "avgBrightness": 43.0,
+ "avgSaturation": 13.8,
+ "perStill": [
+  {
+   "file": "/8nchwqjrC1YGT8aNNsHtGz87VTT.jpg",
+   "hex": "#7eadca",
+   "brightness": 46.4,
+   "saturation": 16.0
+  },
+  {
+   "file": "/xKeYArWgmP7oEyDxsz7aK9fETm.jpg",
+   "hex": "#c7dee1",
+   "brightness": 41.6,
+   "saturation": 8.6
+  },
+  {
+   "file": "/eqbTtL7Ow6kqKYcCKkkH9CbSx6z.jpg",
+   "hex": "#f3e3c1",
+   "brightness": 69.9,
+   "saturation": 22.4
+  },
+  {
+   "file": "/vsMIKd2VrRuTAQ9Xp2kYF9Nic2O.jpg",
+   "hex": "#243675",
+   "brightness": 32.1,
+   "saturation": 10.4
+  },
+  {
+   "file": "/sEBA5lnaf4zi2r3wjLju3rxZ3wr.jpg",
+   "hex": "#6b9bc2",
+   "brightness": 47.1,
+   "saturation": 16.6
+  },
+  {
+   "file": "/72k7OKimwdvAfgv3Dcfy1xQ5T2H.jpg",
+   "hex": "#947e21",
+   "brightness": 26.1,
+   "saturation": 14.5
+  },
+  {
+   "file": "/1Qj9McTMXaJFPeXytzvzX1zId6g.jpg",
+   "hex": "#f4e3c4",
+   "brightness": 68.5,
+   "saturation": 22.6
+  },
+  {
+   "file": "/eG3NPxOptArBW9oYQjnJDflSD4h.jpg",
+   "hex": "#5a171b",
+   "brightness": 23.7,
+   "saturation": 10.6
+  },
+  {
+   "file": "/2EuT7XokKjoFmtBHnd8Kmqark9b.jpg",
+   "hex": "#a0c4e4",
+   "brightness": 60.3,
+   "saturation": 16.2
+  },
+  {
+   "file": "/cV34ISU3x5q8noZ0DXDltBEfAwo.jpg",
+   "hex": "#c4dadd",
+   "brightness": 41.4,
+   "saturation": 8.6
+  },
+  {
+   "file": "/sCRjrAVnP2Nn53p4IM1AY4qXdSg.jpg",
+   "hex": "#b89a45",
+   "brightness": 39.7,
+   "saturation": 18.8
+  },
+  {
+   "file": "/z8VPXOF7ddsVIoLCh4CtjiHce8I.jpg",
+   "hex": "#d4973c",
+   "brightness": 69.2,
+   "saturation": 22.8
+  },
+  {
+   "file": "/q6QsDixYRRpIn6F3jAve8HOqX8S.jpg",
+   "hex": "#c18721",
+   "brightness": 31.5,
+   "saturation": 23.6
+  },
+  {
+   "file": "/m7BiEWR0xUEJDF10HRLTjkP8BuG.jpg",
+   "hex": "#050607",
+   "brightness": 5.5,
+   "saturation": 3.1
+  },
+  {
+   "file": "/ygM1OXki0ac4H5unjqgiGeNUmnT.jpg",
+   "hex": "#584a42",
+   "brightness": 36.7,
+   "saturation": 9.0
+  },
+  {
+   "file": "/n1SjGn2ELcpD915U4Hahqbs3V5I.jpg",
+   "hex": "#312a19",
+   "brightness": 32.8,
+   "saturation": 14.1
+  },
+  {
+   "file": "/wgBqiiPUqsY0trXD1SVFx53MJaQ.jpg",
+   "hex": "#287b92",
+   "brightness": 64.9,
+   "saturation": 12.5
+  },
+  {
+   "file": "/b2cTtFjka0RyKsqfjzfTSwGpBAp.jpg",
+   "hex": "#465462",
+   "brightness": 31.1,
+   "saturation": 7.7
+  },
+  {
+   "file": "/2pDYzqTg3K9vIljzGsLdbpDAEDz.jpg",
+   "hex": "#d6d4d6",
+   "brightness": 70.2,
+   "saturation": 5.7
+  },
+  {
+   "file": "/aMzZiGbcnsLmcppBhTMmAZ2Eqyg.jpg",
+   "hex": "#2c301c",
+   "brightness": 20.3,
+   "saturation": 12.3
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1399525
+}

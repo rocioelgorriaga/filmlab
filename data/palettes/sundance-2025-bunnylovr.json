@@ -1,0 +1,64 @@
+{
+ "filmId": "sundance-2025-bunnylovr",
+ "computedAt": "2026-12-11T17:12:51+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#35343e",
+   "share": 0.423,
+   "chroma": 6.7
+  },
+  {
+   "hex": "#1a2538",
+   "share": 0.189,
+   "chroma": 13.6
+  },
+  {
+   "hex": "#426582",
+   "share": 0.072,
+   "chroma": 20.3
+  },
+  {
+   "hex": "#80909d",
+   "share": 0.136,
+   "chroma": 9.3
+  },
+  {
+   "hex": "#605867",
+   "share": 0.121,
+   "chroma": 9.7
+  }
+ ],
+ "avgBrightness": 20.8,
+ "avgSaturation": 8.0,
+ "perStill": [
+  {
+   "file": "/trGQW5KSIw58Q92qId6ObuDaHpp.jpg",
+   "hex": "#242738",
+   "brightness": 23.2,
+   "saturation": 10.4
+  },
+  {
+   "file": "/yMXfOvt3bUDiuKqflD90Q6pdy2U.jpg",
+   "hex": "#332f31",
+   "brightness": 14.6,
+   "saturation": 3.2
+  },
+  {
+   "file": "/tZtXHLM7rMWecenkbTI8tPSVmfk.jpg",
+   "hex": "#232736",
+   "brightness": 24.7,
+   "saturation": 10.4
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1364297
+}

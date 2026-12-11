@@ -1,0 +1,76 @@
+{
+ "filmId": "new-york-2026-the-loneliest-man-in-town",
+ "computedAt": "2026-12-11T17:24:31+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#57371c",
+   "share": 0.17,
+   "chroma": 24.7
+  },
+  {
+   "hex": "#7a1d11",
+   "share": 0.058,
+   "chroma": 49.6
+  },
+  {
+   "hex": "#966f3f",
+   "share": 0.071,
+   "chroma": 33.7
+  },
+  {
+   "hex": "#3f542f",
+   "share": 0.08,
+   "chroma": 24.2
+  },
+  {
+   "hex": "#342d28",
+   "share": 0.218,
+   "chroma": 5.4
+  }
+ ],
+ "avgBrightness": 31.1,
+ "avgSaturation": 14.3,
+ "perStill": [
+  {
+   "file": "/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
+   "hex": "#364d27",
+   "brightness": 50.7,
+   "saturation": 13.5
+  },
+  {
+   "file": "/sNfzZw6UZgoBhSI8YUkXOcgzmFP.jpg",
+   "hex": "#841e11",
+   "brightness": 16.4,
+   "saturation": 21.3
+  },
+  {
+   "file": "/tJ47TesiaKuNDuytcBCGEZ5dyAj.jpg",
+   "hex": "#95673f",
+   "brightness": 39.9,
+   "saturation": 9.7
+  },
+  {
+   "file": "/zeDYPzldn22WfFsnTfuBkCCFJIZ.jpg",
+   "hex": "#3b3228",
+   "brightness": 24.3,
+   "saturation": 7.3
+  },
+  {
+   "file": "/t8eD5spBDqHyufHjG275skXboyp.jpg",
+   "hex": "#63431c",
+   "brightness": 24.1,
+   "saturation": 19.7
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1426957
+}

@@ -1,0 +1,146 @@
+{
+ "filmId": "new-york-2025-peter-hujar-s-day",
+ "computedAt": "2026-12-11T17:17:39+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 17,
+ "palette": [
+  {
+   "hex": "#8a4b28",
+   "share": 0.076,
+   "chroma": 39.7
+  },
+  {
+   "hex": "#9a8971",
+   "share": 0.186,
+   "chroma": 15.5
+  },
+  {
+   "hex": "#664e35",
+   "share": 0.135,
+   "chroma": 19.7
+  },
+  {
+   "hex": "#31281f",
+   "share": 0.214,
+   "chroma": 7.7
+  },
+  {
+   "hex": "#aeb4a9",
+   "share": 0.12,
+   "chroma": 6.2
+  }
+ ],
+ "avgBrightness": 34.0,
+ "avgSaturation": 11.5,
+ "perStill": [
+  {
+   "file": "/kfSIJ4hx2dm7njpln9VqGe9riy8.jpg",
+   "hex": "#964c23",
+   "brightness": 73.2,
+   "saturation": 14.8
+  },
+  {
+   "file": "/4wLE0IHjXi6uPtLixtFfY9dMlTs.jpg",
+   "hex": "#614a33",
+   "brightness": 32.9,
+   "saturation": 13.4
+  },
+  {
+   "file": "/AoNJ7t4hwSJqbcmXLGeC2GBNZd1.jpg",
+   "hex": "#b2ac94",
+   "brightness": 48.8,
+   "saturation": 11.5
+  },
+  {
+   "file": "/ickUXG5jIuBmjgiLIjseX8nlm6M.jpg",
+   "hex": "#914929",
+   "brightness": 40.8,
+   "saturation": 27.1
+  },
+  {
+   "file": "/9Rp4C8jsdUlr5rLYwUD39iv8vBY.jpg",
+   "hex": "#ae9169",
+   "brightness": 24.9,
+   "saturation": 10.9
+  },
+  {
+   "file": "/iSLKqwAgvp8oUv8N280H6bqxnA4.jpg",
+   "hex": "#ae6f39",
+   "brightness": 23.2,
+   "saturation": 10.4
+  },
+  {
+   "file": "/7S87Rc1tCFs9qValLNLASwkngMA.jpg",
+   "hex": "#83654f",
+   "brightness": 20.0,
+   "saturation": 6.1
+  },
+  {
+   "file": "/yWhWsWf6ITg8ZGz1eddxXLW3a1O.jpg",
+   "hex": "#3c503a",
+   "brightness": 28.8,
+   "saturation": 11.4
+  },
+  {
+   "file": "/m0rA9gPsqPvZZqdS4gj14jRk3BN.jpg",
+   "hex": "#a5967e",
+   "brightness": 48.8,
+   "saturation": 11.5
+  },
+  {
+   "file": "/dvhniFyDwFgRhBptOUYMZJM1fwU.jpg",
+   "hex": "#9d9078",
+   "brightness": 33.9,
+   "saturation": 12.2
+  },
+  {
+   "file": "/shPVm6GypJPV6qY0k3G6VUxz4uf.jpg",
+   "hex": "#262721",
+   "brightness": 22.5,
+   "saturation": 8.3
+  },
+  {
+   "file": "/gpoBrQRlZWkxBqT6lN2AQYvGP8Z.jpg",
+   "hex": "#5a4729",
+   "brightness": 34.2,
+   "saturation": 14.1
+  },
+  {
+   "file": "/iZC1U6QJBcgGjpoKZIDN6Qi0cmJ.jpg",
+   "hex": "#80a5ac",
+   "brightness": 42.6,
+   "saturation": 10.2
+  },
+  {
+   "file": "/1OGBsbJORMygjoRxAtw5RAsk4h0.jpg",
+   "hex": "#83654f",
+   "brightness": 20.1,
+   "saturation": 6.0
+  },
+  {
+   "file": "/6D6l181ElyCTVbeva7R2DEPcJrg.jpg",
+   "hex": "#262621",
+   "brightness": 22.5,
+   "saturation": 8.2
+  },
+  {
+   "file": "/tNCnYpfTyAsb3l303fMyqHwqwsD.jpg",
+   "hex": "#6e5e40",
+   "brightness": 36.8,
+   "saturation": 13.9
+  },
+  {
+   "file": "/x40SGZZ7GO4znJmIDLQbeiFz3rS.jpg",
+   "hex": "#464643",
+   "brightness": 23.9,
+   "saturation": 6.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1159539
+}

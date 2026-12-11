@@ -1,0 +1,128 @@
+{
+ "filmId": "new-york-2025-i-only-rest-in-the-storm",
+ "computedAt": "2026-12-11T17:15:39+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 14,
+ "palette": [
+  {
+   "hex": "#b9674e",
+   "share": 0.072,
+   "chroma": 41.5
+  },
+  {
+   "hex": "#744c3f",
+   "share": 0.133,
+   "chroma": 21.1
+  },
+  {
+   "hex": "#dfb99e",
+   "share": 0.115,
+   "chroma": 21.4
+  },
+  {
+   "hex": "#978077",
+   "share": 0.182,
+   "chroma": 11.4
+  },
+  {
+   "hex": "#bec2c6",
+   "share": 0.254,
+   "chroma": 2.8
+  }
+ ],
+ "avgBrightness": 54.5,
+ "avgSaturation": 15.9,
+ "perStill": [
+  {
+   "file": "/yZygFyAyqh93oV43Hx3Ozw8YqLd.jpg",
+   "hex": "#a46053",
+   "brightness": 43.5,
+   "saturation": 17.1
+  },
+  {
+   "file": "/ivH2wJIAvk8wO4c6OLYhVCVODDQ.jpg",
+   "hex": "#995947",
+   "brightness": 49.8,
+   "saturation": 17.3
+  },
+  {
+   "file": "/8FUPbfOBLfNYyHWJJDQt1V2yoaY.jpg",
+   "hex": "#f0ccae",
+   "brightness": 65.1,
+   "saturation": 16.3
+  },
+  {
+   "file": "/jaf1XJmbCBUMN4iUCEX2CFoNqUP.jpg",
+   "hex": "#80e4bd",
+   "brightness": 44.6,
+   "saturation": 17.6
+  },
+  {
+   "file": "/m4rDl7AMAOa9kqyyRqEsGiDzIM0.jpg",
+   "hex": "#9f6159",
+   "brightness": 43.0,
+   "saturation": 16.1
+  },
+  {
+   "file": "/k6F1iI2TNplchBlfokkSzvcKKOl.jpg",
+   "hex": "#907878",
+   "brightness": 57.6,
+   "saturation": 11.6
+  },
+  {
+   "file": "/5k3McJpIe0u4rKGGmzIj3n2D2pN.jpg",
+   "hex": "#efcdb1",
+   "brightness": 64.6,
+   "saturation": 15.8
+  },
+  {
+   "file": "/rwapbSEzN5w3B2P2E1oP8KnGqon.jpg",
+   "hex": "#956c4f",
+   "brightness": 45.8,
+   "saturation": 16.2
+  },
+  {
+   "file": "/8rqaHPGA1T0aZbmWgG5W3hD294Z.jpg",
+   "hex": "#42edc1",
+   "brightness": 43.2,
+   "saturation": 20.9
+  },
+  {
+   "file": "/pCk8ZsHfF0R9ujOBleBbqF1JdrP.jpg",
+   "hex": "#d1dce7",
+   "brightness": 70.5,
+   "saturation": 7.4
+  },
+  {
+   "file": "/ifFkEF2BDhu3cBseYYROGDIKMCV.jpg",
+   "hex": "#ac3f31",
+   "brightness": 54.0,
+   "saturation": 19.5
+  },
+  {
+   "file": "/hQ9pMfQphK1m09tTeZxJy7fb2l1.jpg",
+   "hex": "#e96648",
+   "brightness": 62.5,
+   "saturation": 23.4
+  },
+  {
+   "file": "/d3W2lajUddSYwZi9Nq3d1OS4RHv.jpg",
+   "hex": "#b7c0c1",
+   "brightness": 66.1,
+   "saturation": 7.9
+  },
+  {
+   "file": "/4DDAGwhOpxMvimJVOjaUCB9DQSN.jpg",
+   "hex": "#9d6854",
+   "brightness": 53.0,
+   "saturation": 14.9
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1103551
+}

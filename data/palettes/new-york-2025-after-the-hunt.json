@@ -1,0 +1,164 @@
+{
+ "filmId": "new-york-2025-after-the-hunt",
+ "computedAt": "2026-12-11T17:14:49+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#6c4825",
+   "share": 0.111,
+   "chroma": 29.1
+  },
+  {
+   "hex": "#44301c",
+   "share": 0.184,
+   "chroma": 17.5
+  },
+  {
+   "hex": "#9d7a58",
+   "share": 0.087,
+   "chroma": 25.5
+  },
+  {
+   "hex": "#646357",
+   "share": 0.141,
+   "chroma": 7.4
+  },
+  {
+   "hex": "#2e332b",
+   "share": 0.161,
+   "chroma": 5.4
+  }
+ ],
+ "avgBrightness": 36.3,
+ "avgSaturation": 11.5,
+ "perStill": [
+  {
+   "file": "/8jHvHZPiw6h3Xfy0cv3m7H40O8e.jpg",
+   "hex": "#794f30",
+   "brightness": 19.9,
+   "saturation": 6.7
+  },
+  {
+   "file": "/x0J0OMKwnX1eeVRQWeb2D05yd3K.jpg",
+   "hex": "#f2f2e8",
+   "brightness": 91.1,
+   "saturation": 6.6
+  },
+  {
+   "file": "/sJxLi807vafkcFtHsnTe080Emt0.jpg",
+   "hex": "#f3f3ea",
+   "brightness": 83.1,
+   "saturation": 8.2
+  },
+  {
+   "file": "/9Ahk82L8KqfDGxWfDX074Mnytsv.jpg",
+   "hex": "#6a4b28",
+   "brightness": 21.6,
+   "saturation": 17.5
+  },
+  {
+   "file": "/xEhFIhfZIoswq1Eav9rOvOSb60i.jpg",
+   "hex": "#816742",
+   "brightness": 17.0,
+   "saturation": 12.0
+  },
+  {
+   "file": "/hb85dF0aoy8RwBLBemwR2QlVm0L.jpg",
+   "hex": "#9b8159",
+   "brightness": 23.9,
+   "saturation": 16.6
+  },
+  {
+   "file": "/7qNMGI6zcGSpmBh8REHiWOdJdwl.jpg",
+   "hex": "#3f4635",
+   "brightness": 34.9,
+   "saturation": 9.3
+  },
+  {
+   "file": "/ynKjPxQ89nHQhiwG8qR60ZMokuK.jpg",
+   "hex": "#6f4921",
+   "brightness": 18.5,
+   "saturation": 12.9
+  },
+  {
+   "file": "/AohITmzWdR86ex2hssdTw2P7gbe.jpg",
+   "hex": "#de714e",
+   "brightness": 43.5,
+   "saturation": 19.6
+  },
+  {
+   "file": "/fmlBcsE2py3L3mVIhJjallXG2Ck.jpg",
+   "hex": "#215dc3",
+   "brightness": 25.7,
+   "saturation": 12.9
+  },
+  {
+   "file": "/esw7jl7rGOTwlNgpE4NS4RtcotB.jpg",
+   "hex": "#939788",
+   "brightness": 43.0,
+   "saturation": 9.7
+  },
+  {
+   "file": "/bHAfpBTrzizJWDCAmhHg1PR8hz8.jpg",
+   "hex": "#919687",
+   "brightness": 43.0,
+   "saturation": 9.7
+  },
+  {
+   "file": "/tplFdqRa8GtQiZOzP2QUlvAH5OI.jpg",
+   "hex": "#713f1d",
+   "brightness": 30.6,
+   "saturation": 11.3
+  },
+  {
+   "file": "/vsKL7TTuO2eUKOS9L2RU9kFXbYE.jpg",
+   "hex": "#f5f7ee",
+   "brightness": 66.3,
+   "saturation": 5.8
+  },
+  {
+   "file": "/1ZnCWMHI6kcPHaVbCv1tuJjee8x.jpg",
+   "hex": "#48331b",
+   "brightness": 24.8,
+   "saturation": 16.2
+  },
+  {
+   "file": "/otnkdN2tVr1WV8DymZBrAeobmT8.jpg",
+   "hex": "#724c2c",
+   "brightness": 34.9,
+   "saturation": 5.8
+  },
+  {
+   "file": "/6KRS00dDFmvPVkA8sd8UsqMBAwk.jpg",
+   "hex": "#543a1c",
+   "brightness": 21.6,
+   "saturation": 17.6
+  },
+  {
+   "file": "/LekCxuNr9O4eXyXKy7UaCyhUkA.jpg",
+   "hex": "#a29680",
+   "brightness": 49.1,
+   "saturation": 11.7
+  },
+  {
+   "file": "/1RuQGD6i62ddfDehjiNpoG8Qotf.jpg",
+   "hex": "#4c412e",
+   "brightness": 16.2,
+   "saturation": 9.3
+  },
+  {
+   "file": "/qlkdTJ5WYjdP6xtXXBOgdgGvjgg.jpg",
+   "hex": "#2a3729",
+   "brightness": 18.2,
+   "saturation": 10.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1265063
+}

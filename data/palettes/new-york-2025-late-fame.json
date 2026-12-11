@@ -1,0 +1,98 @@
+{
+ "filmId": "new-york-2025-late-fame",
+ "computedAt": "2026-12-11T17:16:27+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#503e2b",
+   "share": 0.161,
+   "chroma": 15.6
+  },
+  {
+   "hex": "#937553",
+   "share": 0.09,
+   "chroma": 24.3
+  },
+  {
+   "hex": "#292a28",
+   "share": 0.264,
+   "chroma": 1.4
+  },
+  {
+   "hex": "#444d57",
+   "share": 0.136,
+   "chroma": 6.7
+  },
+  {
+   "hex": "#83888a",
+   "share": 0.146,
+   "chroma": 2.1
+  }
+ ],
+ "avgBrightness": 22.2,
+ "avgSaturation": 7.7,
+ "perStill": [
+  {
+   "file": "/vZtrJjhxMUhlnvdNd83nFJsWZsO.jpg",
+   "hex": "#72431e",
+   "brightness": 23.8,
+   "saturation": 12.5
+  },
+  {
+   "file": "/mdIB6hmweUQx9EAcQV6KEqBsqX6.jpg",
+   "hex": "#292e2e",
+   "brightness": 16.3,
+   "saturation": 4.5
+  },
+  {
+   "file": "/hobJPGaLL8K1ATFjXjtiG27LsM.jpg",
+   "hex": "#104482",
+   "brightness": 11.9,
+   "saturation": 9.3
+  },
+  {
+   "file": "/fY0p5bxWIAsMpgwBxbU5oGWAXk5.jpg",
+   "hex": "#503919",
+   "brightness": 10.6,
+   "saturation": 5.2
+  },
+  {
+   "file": "/aEtSYBy81JoG3aZsxqx3zeXR1wz.jpg",
+   "hex": "#926642",
+   "brightness": 23.3,
+   "saturation": 11.3
+  },
+  {
+   "file": "/gbKK8pK51NWzhVj56ntwLoCFdvl.jpg",
+   "hex": "#eeeeef",
+   "brightness": 56.5,
+   "saturation": 4.8
+  },
+  {
+   "file": "/tDG3iVhR4gZOTtXoBEtqZgNrD1U.jpg",
+   "hex": "#24282f",
+   "brightness": 23.3,
+   "saturation": 6.3
+  },
+  {
+   "file": "/o3SBx10XqW9214AD5bT4bXpzh2h.jpg",
+   "hex": "#580708",
+   "brightness": 5.5,
+   "saturation": 10.4
+  },
+  {
+   "file": "/3XfYafZqenv7aiLtGgChkK19UTS.jpg",
+   "hex": "#33312e",
+   "brightness": 28.9,
+   "saturation": 4.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1285895
+}

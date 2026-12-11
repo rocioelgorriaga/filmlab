@@ -1,0 +1,64 @@
+{
+ "filmId": "sundance-2025-ricky",
+ "computedAt": "2026-12-11T17:13:19+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#a9bfb2",
+   "share": 0.296,
+   "chroma": 10.6
+  },
+  {
+   "hex": "#49271b",
+   "share": 0.134,
+   "chroma": 20.8
+  },
+  {
+   "hex": "#895544",
+   "share": 0.098,
+   "chroma": 27.1
+  },
+  {
+   "hex": "#e3e0dc",
+   "share": 0.283,
+   "chroma": 2.4
+  },
+  {
+   "hex": "#2e2e31",
+   "share": 0.094,
+   "chroma": 2.5
+  }
+ ],
+ "avgBrightness": 48.0,
+ "avgSaturation": 10.2,
+ "perStill": [
+  {
+   "file": "/iT9lGExjRegz4DBVVHhmpb3upTq.jpg",
+   "hex": "#996656",
+   "brightness": 28.3,
+   "saturation": 17.2
+  },
+  {
+   "file": "/s1b4Bekr4YvjajWW6dT4ZxO5upP.jpg",
+   "hex": "#e3e0dc",
+   "brightness": 61.4,
+   "saturation": 4.9
+  },
+  {
+   "file": "/mTp5nRvtQ8adyyyXT9DjWL17cv0.jpg",
+   "hex": "#a9bfb2",
+   "brightness": 54.4,
+   "saturation": 8.6
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1400736
+}

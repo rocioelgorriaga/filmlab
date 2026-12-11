@@ -1,6 +1,6 @@
 {
  "filmId": "locarno-2026-the-riverbank",
- "computedAt": "2026-12-10T23:56:59+00:00",
+ "computedAt": "2026-12-11T17:20:05+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,29 +10,29 @@
  "stills": 4,
  "palette": [
   {
-   "hex": "#b84d49",
-   "share": 0.131,
+   "hex": "#b74b48",
+   "share": 0.132,
    "chroma": 49.7
   },
   {
-   "hex": "#6c2e28",
-   "share": 0.15,
-   "chroma": 31.8
+   "hex": "#692c27",
+   "share": 0.147,
+   "chroma": 31.5
   },
   {
-   "hex": "#3d2722",
-   "share": 0.207,
-   "chroma": 12.5
+   "hex": "#114b6e",
+   "share": 0.109,
+   "chroma": 25.2
   },
   {
-   "hex": "#1e6590",
-   "share": 0.077,
-   "chroma": 30.0
+   "hex": "#3f2823",
+   "share": 0.198,
+   "chroma": 12.8
   },
   {
-   "hex": "#12313f",
-   "share": 0.157,
-   "chroma": 12.7
+   "hex": "#aa8265",
+   "share": 0.087,
+   "chroma": 25.0
   }
  ],
  "avgBrightness": 18.4,
@@ -40,7 +40,7 @@
  "perStill": [
   {
    "file": "/id5rKImunbsVa9CZNVt7zMmLKe3.jpg",
-   "hex": "#362a26",
+   "hex": "#372620",
    "brightness": 11.6,
    "saturation": 6.6
   },

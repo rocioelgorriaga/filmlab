@@ -1,0 +1,82 @@
+{
+ "filmId": "sundance-2026-bedford-park",
+ "computedAt": "2026-12-11T17:20:33+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 6,
+ "palette": [
+  {
+   "hex": "#5c372a",
+   "share": 0.158,
+   "chroma": 21.2
+  },
+  {
+   "hex": "#c08b6f",
+   "share": 0.087,
+   "chroma": 28.4
+  },
+  {
+   "hex": "#392e27",
+   "share": 0.269,
+   "chroma": 7.4
+  },
+  {
+   "hex": "#213033",
+   "share": 0.162,
+   "chroma": 6.2
+  },
+  {
+   "hex": "#8f9f83",
+   "share": 0.073,
+   "chroma": 17.3
+  }
+ ],
+ "avgBrightness": 29.6,
+ "avgSaturation": 11.2,
+ "perStill": [
+  {
+   "file": "/cuctce94c9edsC0ZrCyZFkRzkZZ.jpg",
+   "hex": "#4e2a1f",
+   "brightness": 32.6,
+   "saturation": 18.5
+  },
+  {
+   "file": "/uBD2ouIdYPEYLoMyXsK5SOGJV9X.jpg",
+   "hex": "#613324",
+   "brightness": 32.4,
+   "saturation": 18.5
+  },
+  {
+   "file": "/i4dvAjGldiS9AMrQQ614sAdJZlt.jpg",
+   "hex": "#2b2f2e",
+   "brightness": 39.4,
+   "saturation": 6.2
+  },
+  {
+   "file": "/duuZ5CmRDvDISv7pY1RazKjazVP.jpg",
+   "hex": "#96a886",
+   "brightness": 26.3,
+   "saturation": 10.6
+  },
+  {
+   "file": "/8bv0gt5XhZqeAUAmfuTzCkRwsVH.jpg",
+   "hex": "#1d2933",
+   "brightness": 29.5,
+   "saturation": 6.4
+  },
+  {
+   "file": "/lCSMivvBDhBpKXEATyfvyBJNeMD.jpg",
+   "hex": "#3a3327",
+   "brightness": 17.2,
+   "saturation": 7.1
+  }
+ ],
+ "warnings": [
+  "only 6 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1470198
+}

@@ -1,0 +1,164 @@
+{
+ "filmId": "new-york-2025-sound-of-falling",
+ "computedAt": "2026-12-11T17:18:49+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#8e3328",
+   "share": 0.058,
+   "chroma": 46.5
+  },
+  {
+   "hex": "#775a3f",
+   "share": 0.119,
+   "chroma": 21.9
+  },
+  {
+   "hex": "#94866a",
+   "share": 0.147,
+   "chroma": 17.2
+  },
+  {
+   "hex": "#443025",
+   "share": 0.159,
+   "chroma": 13.0
+  },
+  {
+   "hex": "#282a2c",
+   "share": 0.299,
+   "chroma": 2.0
+  }
+ ],
+ "avgBrightness": 27.4,
+ "avgSaturation": 11.3,
+ "perStill": [
+  {
+   "file": "/iJN7ifV3JWNZE1isqaKieIOMBzv.jpg",
+   "hex": "#312c27",
+   "brightness": 13.9,
+   "saturation": 4.0
+  },
+  {
+   "file": "/cXr5YOMJKZBkokgNogHjEyFZLc6.jpg",
+   "hex": "#a18565",
+   "brightness": 13.7,
+   "saturation": 5.8
+  },
+  {
+   "file": "/mIOBMSAnozVV6HbmdqPqb5CFbDP.jpg",
+   "hex": "#26262e",
+   "brightness": 20.7,
+   "saturation": 6.2
+  },
+  {
+   "file": "/vLkgktTNN5W4kf3NDqvsTGOgRdk.jpg",
+   "hex": "#672120",
+   "brightness": 36.8,
+   "saturation": 22.3
+  },
+  {
+   "file": "/1hXcizMqZnI3aUWGz0fL07OQgah.jpg",
+   "hex": "#7a533b",
+   "brightness": 40.8,
+   "saturation": 15.9
+  },
+  {
+   "file": "/dJpQUhXtDh8sbeRS8t9XibBQ2XD.jpg",
+   "hex": "#85795a",
+   "brightness": 47.8,
+   "saturation": 17.9
+  },
+  {
+   "file": "/yb2D8I8Q4HKQBDRlrgXcZzhBNRh.jpg",
+   "hex": "#303238",
+   "brightness": 29.7,
+   "saturation": 6.5
+  },
+  {
+   "file": "/ivG8PQ46nvtgEFWlE7Ihlrh9jIn.jpg",
+   "hex": "#6a6844",
+   "brightness": 28.9,
+   "saturation": 12.5
+  },
+  {
+   "file": "/wfAFed6ldFbSJaaEpguI7RKbrsV.jpg",
+   "hex": "#2d2c26",
+   "brightness": 24.4,
+   "saturation": 8.3
+  },
+  {
+   "file": "/bYAxaCoDhCJaCnHomXNUVFW8mx0.jpg",
+   "hex": "#463c30",
+   "brightness": 20.8,
+   "saturation": 8.7
+  },
+  {
+   "file": "/A9JRru3bbdFNX6pHECO3UIyPnJL.jpg",
+   "hex": "#ab9474",
+   "brightness": 25.5,
+   "saturation": 8.0
+  },
+  {
+   "file": "/4oRbnZ2zCMoKaXDdE5jlJg8dNGh.jpg",
+   "hex": "#292426",
+   "brightness": 10.9,
+   "saturation": 3.8
+  },
+  {
+   "file": "/yCeQs0Jkw8gFX3Wat5ZobX7xoox.jpg",
+   "hex": "#252f39",
+   "brightness": 18.8,
+   "saturation": 7.6
+  },
+  {
+   "file": "/1wYecoAxUFGAuw5hmsJjuB844B2.jpg",
+   "hex": "#33241f",
+   "brightness": 11.5,
+   "saturation": 5.7
+  },
+  {
+   "file": "/wy6HcgCuCEoZN1xpFLJ5hycMnHW.jpg",
+   "hex": "#7f5538",
+   "brightness": 44.7,
+   "saturation": 18.2
+  },
+  {
+   "file": "/5KWMHGwl0xRsxnGqPoJVrYE05PN.jpg",
+   "hex": "#97281b",
+   "brightness": 40.8,
+   "saturation": 29.7
+  },
+  {
+   "file": "/3g2b5KqGj3kog5DWlLx6eF4mmT.jpg",
+   "hex": "#202524",
+   "brightness": 26.5,
+   "saturation": 6.2
+  },
+  {
+   "file": "/gE9Hu4UAAFVsRoYPveiax4TYed8.jpg",
+   "hex": "#725335",
+   "brightness": 39.4,
+   "saturation": 16.1
+  },
+  {
+   "file": "/xPmNQS5BnyRzZQ0dLYxfXgwK6VR.jpg",
+   "hex": "#845d3f",
+   "brightness": 25.7,
+   "saturation": 10.8
+  },
+  {
+   "file": "/aEaaZvAj5bzLEtVLNsbSIBaHL2O.jpg",
+   "hex": "#815231",
+   "brightness": 26.0,
+   "saturation": 11.0
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1221061
+}

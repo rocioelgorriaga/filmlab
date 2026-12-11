@@ -1,0 +1,164 @@
+{
+ "filmId": "new-york-2026-all-of-a-sudden",
+ "computedAt": "2026-12-11T17:23:13+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#416396",
+   "share": 0.111,
+   "chroma": 31.4
+  },
+  {
+   "hex": "#7f8ba0",
+   "share": 0.245,
+   "chroma": 12.4
+  },
+  {
+   "hex": "#805947",
+   "share": 0.125,
+   "chroma": 22.2
+  },
+  {
+   "hex": "#28354c",
+   "share": 0.137,
+   "chroma": 15.3
+  },
+  {
+   "hex": "#3a342b",
+   "share": 0.205,
+   "chroma": 7.5
+  }
+ ],
+ "avgBrightness": 35.4,
+ "avgSaturation": 15.2,
+ "perStill": [
+  {
+   "file": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+   "hex": "#3c4db2",
+   "brightness": 25.9,
+   "saturation": 14.6
+  },
+  {
+   "file": "/o4O8Izy2fkJdVKPW3yPe81yTeAh.jpg",
+   "hex": "#1a84ad",
+   "brightness": 25.5,
+   "saturation": 19.7
+  },
+  {
+   "file": "/uS6R8zNhRL4H5Si9VbyNx2ZEQ4c.jpg",
+   "hex": "#4b502d",
+   "brightness": 33.9,
+   "saturation": 13.0
+  },
+  {
+   "file": "/djZRebKcDQsq7gow2mDnf52vLjG.jpg",
+   "hex": "#cea143",
+   "brightness": 58.2,
+   "saturation": 28.1
+  },
+  {
+   "file": "/AsNqVZFbqPNFqR2t0C3DegpSX0O.jpg",
+   "hex": "#a97f72",
+   "brightness": 21.2,
+   "saturation": 6.4
+  },
+  {
+   "file": "/ooy3a6LMMN0EqjKwRAn6L1mUyur.jpg",
+   "hex": "#5e4b30",
+   "brightness": 35.9,
+   "saturation": 14.9
+  },
+  {
+   "file": "/yF4vFj0BSle87KSuRLhtT1PPfvs.jpg",
+   "hex": "#345382",
+   "brightness": 11.3,
+   "saturation": 9.7
+  },
+  {
+   "file": "/40CATdVXthW3rHFM8JkoCz7uh88.jpg",
+   "hex": "#8695b1",
+   "brightness": 51.8,
+   "saturation": 14.0
+  },
+  {
+   "file": "/4R5XUxgNwDfhEhCf6LigGPK0k3O.jpg",
+   "hex": "#963718",
+   "brightness": 27.4,
+   "saturation": 19.4
+  },
+  {
+   "file": "/ed1w4D49Zno1lqs9h9X2qzbcPpH.jpg",
+   "hex": "#5c7196",
+   "brightness": 34.7,
+   "saturation": 16.6
+  },
+  {
+   "file": "/5lr3D4Oyle0PIDRWCcjJMXmLDIY.jpg",
+   "hex": "#4e69a4",
+   "brightness": 33.6,
+   "saturation": 26.0
+  },
+  {
+   "file": "/lFjhPgqT1Zs9t0b6Ym53vBs9O6b.jpg",
+   "hex": "#7f7788",
+   "brightness": 43.5,
+   "saturation": 10.6
+  },
+  {
+   "file": "/k4Ok4XV47qUBE1ezFR48CvAOI0B.jpg",
+   "hex": "#333228",
+   "brightness": 31.8,
+   "saturation": 9.9
+  },
+  {
+   "file": "/gpH8cnsnoskobSY2tRxnKfdUf4W.jpg",
+   "hex": "#cee3e7",
+   "brightness": 83.6,
+   "saturation": 6.9
+  },
+  {
+   "file": "/xa0MmT8yVXtzhH0IbjkSFb4SyCj.jpg",
+   "hex": "#3e2519",
+   "brightness": 17.4,
+   "saturation": 10.6
+  },
+  {
+   "file": "/18wJcwTwP1HC2g5srirDAICUNUK.jpg",
+   "hex": "#4e2b1e",
+   "brightness": 20.3,
+   "saturation": 11.7
+  },
+  {
+   "file": "/xrWkaiEkXKE6OcY9KEuVwOYtaKq.jpg",
+   "hex": "#7789b2",
+   "brightness": 38.8,
+   "saturation": 13.9
+  },
+  {
+   "file": "/4H34El5rYBRAnZgnmPPGwT5gQfO.jpg",
+   "hex": "#7da6cf",
+   "brightness": 46.1,
+   "saturation": 13.5
+  },
+  {
+   "file": "/bAXGSpzlW6AN0DZu0kJiu6lTmiO.jpg",
+   "hex": "#6aa4cd",
+   "brightness": 41.5,
+   "saturation": 15.2
+  },
+  {
+   "file": "/gVw4xHNJAEjywURKIw3Jb2V3A5d.jpg",
+   "hex": "#33528b",
+   "brightness": 26.0,
+   "saturation": 28.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1476614
+}

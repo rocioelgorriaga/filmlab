@@ -1,0 +1,164 @@
+{
+ "filmId": "new-york-2025-if-i-had-legs-i-d-kick-you",
+ "computedAt": "2026-12-11T17:15:48+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#c11e1e",
+   "share": 0.096,
+   "chroma": 73.0
+  },
+  {
+   "hex": "#5e321d",
+   "share": 0.11,
+   "chroma": 27.6
+  },
+  {
+   "hex": "#4d6653",
+   "share": 0.18,
+   "chroma": 14.9
+  },
+  {
+   "hex": "#273334",
+   "share": 0.287,
+   "chroma": 3.9
+  },
+  {
+   "hex": "#96bfbb",
+   "share": 0.135,
+   "chroma": 12.9
+  }
+ ],
+ "avgBrightness": 27.7,
+ "avgSaturation": 16.5,
+ "perStill": [
+  {
+   "file": "/eLVKuHGx9k8JgLk5JINQDmh9tRH.jpg",
+   "hex": "#4e5537",
+   "brightness": 24.8,
+   "saturation": 12.5
+  },
+  {
+   "file": "/hHN4iGAu0sCYvR0oaFmemKXDnVV.jpg",
+   "hex": "#53887c",
+   "brightness": 36.0,
+   "saturation": 13.5
+  },
+  {
+   "file": "/Gq68CyfTlj4QiDsX8eZqFi8ce6.jpg",
+   "hex": "#1e3742",
+   "brightness": 18.6,
+   "saturation": 6.6
+  },
+  {
+   "file": "/51FUBQ7TBDWavuQnPGe2nNgwzTS.jpg",
+   "hex": "#3e2a1b",
+   "brightness": 25.3,
+   "saturation": 11.5
+  },
+  {
+   "file": "/A0QCt43jGtuRz1dIMOj5sOlHXgK.jpg",
+   "hex": "#105c82",
+   "brightness": 28.0,
+   "saturation": 20.2
+  },
+  {
+   "file": "/mSUQQF8Uwa9ozzpKSFlFlKTVCsE.jpg",
+   "hex": "#a20b09",
+   "brightness": 36.0,
+   "saturation": 55.5
+  },
+  {
+   "file": "/qfX9eJOl5oxDe9GLpooI1j3y6j8.jpg",
+   "hex": "#162f4e",
+   "brightness": 18.3,
+   "saturation": 7.2
+  },
+  {
+   "file": "/6cUG2ZzAy9V9x7j4UF24DRaClBv.jpg",
+   "hex": "#062c44",
+   "brightness": 21.5,
+   "saturation": 10.7
+  },
+  {
+   "file": "/7pkt0CD4ShIW4qOi0djUaU71h6B.jpg",
+   "hex": "#315251",
+   "brightness": 30.2,
+   "saturation": 11.8
+  },
+  {
+   "file": "/boC9Bwy0zLKwAN2DtWhrmmq6u3E.jpg",
+   "hex": "#92aaaa",
+   "brightness": 54.3,
+   "saturation": 8.1
+  },
+  {
+   "file": "/gR977TmPdsyZEHrMwhOXEY1fJ9r.jpg",
+   "hex": "#1c5430",
+   "brightness": 33.6,
+   "saturation": 26.8
+  },
+  {
+   "file": "/zaYKuBp7pSxHYCCyK4r0ViiSZ5i.jpg",
+   "hex": "#b87226",
+   "brightness": 33.9,
+   "saturation": 28.2
+  },
+  {
+   "file": "/q2TXrndjrD75D93UWhYDbwRB2aC.jpg",
+   "hex": "#233c3a",
+   "brightness": 27.6,
+   "saturation": 11.5
+  },
+  {
+   "file": "/i6l56knbnJRnXDeucMrrnocYyxT.jpg",
+   "hex": "#3fbdd2",
+   "brightness": 25.0,
+   "saturation": 12.3
+  },
+  {
+   "file": "/cNrijxk6tANDxVTVomNCGgIkcX.jpg",
+   "hex": "#b80b0d",
+   "brightness": 36.3,
+   "saturation": 57.0
+  },
+  {
+   "file": "/6xag0A886ETLQ30MrH1QY4Ig8PR.jpg",
+   "hex": "#152526",
+   "brightness": 13.3,
+   "saturation": 6.3
+  },
+  {
+   "file": "/s6CmwuORHFvR4Tl5eW3IT56m0Ax.jpg",
+   "hex": "#410206",
+   "brightness": 3.5,
+   "saturation": 8.4
+  },
+  {
+   "file": "/7yyLEtXPuNvujAiF14bKDsp0bu0.jpg",
+   "hex": "#8a8e64",
+   "brightness": 42.0,
+   "saturation": 11.2
+  },
+  {
+   "file": "/i9VyREfT6NcUf6KjcP08tEnzFQH.jpg",
+   "hex": "#26323f",
+   "brightness": 39.9,
+   "saturation": 9.4
+  },
+  {
+   "file": "/qlg9oy9Ypdc07wyxezGFM3RqrED.jpg",
+   "hex": "#2d2520",
+   "brightness": 6.5,
+   "saturation": 2.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1160360
+}

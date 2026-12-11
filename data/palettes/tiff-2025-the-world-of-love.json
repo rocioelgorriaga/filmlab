@@ -1,0 +1,164 @@
+{
+ "filmId": "tiff-2025-the-world-of-love",
+ "computedAt": "2026-12-11T17:14:42+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#363028",
+   "share": 0.246,
+   "chroma": 6.7
+  },
+  {
+   "hex": "#8d4e38",
+   "share": 0.053,
+   "chroma": 34.5
+  },
+  {
+   "hex": "#ada067",
+   "share": 0.056,
+   "chroma": 31.6
+  },
+  {
+   "hex": "#46693d",
+   "share": 0.052,
+   "chroma": 28.8
+  },
+  {
+   "hex": "#808174",
+   "share": 0.154,
+   "chroma": 7.7
+  }
+ ],
+ "avgBrightness": 39.8,
+ "avgSaturation": 11.8,
+ "perStill": [
+  {
+   "file": "/4zJmdJWkJLmAveucDy8BC2pIarm.jpg",
+   "hex": "#974d48",
+   "brightness": 64.7,
+   "saturation": 27.4
+  },
+  {
+   "file": "/rYYUi8m3YdPxDRbjs3xU5ct3Rzi.jpg",
+   "hex": "#0d6747",
+   "brightness": 59.8,
+   "saturation": 17.3
+  },
+  {
+   "file": "/uj2i84ojPuhOCsiWqBOSzAyeRcd.jpg",
+   "hex": "#342f25",
+   "brightness": 28.3,
+   "saturation": 9.5
+  },
+  {
+   "file": "/ngU92713nvaHFakggcEuFYmy8Sc.jpg",
+   "hex": "#905c3c",
+   "brightness": 54.6,
+   "saturation": 15.6
+  },
+  {
+   "file": "/qW7K44MSdNqVNc2j3RpvF9ED4S2.jpg",
+   "hex": "#657740",
+   "brightness": 40.1,
+   "saturation": 12.7
+  },
+  {
+   "file": "/69J9PVOuzhDHDMadZPVI9QNqudt.jpg",
+   "hex": "#493328",
+   "brightness": 40.9,
+   "saturation": 10.7
+  },
+  {
+   "file": "/8btNGRlmghdAx4dWhwfOCKVvBb2.jpg",
+   "hex": "#604b3e",
+   "brightness": 40.7,
+   "saturation": 10.4
+  },
+  {
+   "file": "/k6TQmXychqfK4UDkqvsyiRI5Bun.jpg",
+   "hex": "#778658",
+   "brightness": 52.7,
+   "saturation": 11.5
+  },
+  {
+   "file": "/3M3CQf9smobrDq3ak3KGXBVPell.jpg",
+   "hex": "#8b5926",
+   "brightness": 50.5,
+   "saturation": 11.6
+  },
+  {
+   "file": "/tx1aZWiwTJYwyIPjCKibWASybSS.jpg",
+   "hex": "#cfdbc9",
+   "brightness": 44.1,
+   "saturation": 8.1
+  },
+  {
+   "file": "/gTSYfHTVa1zFrEVc0aP4JhHoPMw.jpg",
+   "hex": "#252e2e",
+   "brightness": 8.8,
+   "saturation": 3.3
+  },
+  {
+   "file": "/zsHxb38UYLFAGBtzjnx6y2u4d8o.jpg",
+   "hex": "#979144",
+   "brightness": 28.5,
+   "saturation": 9.9
+  },
+  {
+   "file": "/5vGXDAodvaucq6iec3odUgrHEVQ.jpg",
+   "hex": "#968150",
+   "brightness": 44.2,
+   "saturation": 15.6
+  },
+  {
+   "file": "/caGncYt7nhzxVbAV45WDNDQlefb.jpg",
+   "hex": "#38291f",
+   "brightness": 19.4,
+   "saturation": 6.5
+  },
+  {
+   "file": "/nBVfrxha7XNetRdVJahYLCZuCo1.jpg",
+   "hex": "#2a2f2d",
+   "brightness": 21.3,
+   "saturation": 5.1
+  },
+  {
+   "file": "/k2s7Sxc0lUDmaJbfa5ZYvUeki71.jpg",
+   "hex": "#322b22",
+   "brightness": 21.2,
+   "saturation": 9.1
+  },
+  {
+   "file": "/1Z0i9zwZFN83VURZF1c4IlY7F2x.jpg",
+   "hex": "#583b2b",
+   "brightness": 27.6,
+   "saturation": 11.4
+  },
+  {
+   "file": "/zF5yoh4l6EJuTxzZUp0Ahlg4wp.jpg",
+   "hex": "#718446",
+   "brightness": 48.8,
+   "saturation": 12.3
+  },
+  {
+   "file": "/69bqdc0JYcEKRV25xHexaYGFoAv.jpg",
+   "hex": "#efe6dd",
+   "brightness": 63.5,
+   "saturation": 9.7
+  },
+  {
+   "file": "/yvQ6PpSYHyJjLX3KOjGFUaVcx71.jpg",
+   "hex": "#753f24",
+   "brightness": 36.9,
+   "saturation": 19.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1317512
+}

@@ -1,0 +1,110 @@
+{
+ "filmId": "sundance-2026-tell-me-everything",
+ "computedAt": "2026-12-11T17:22:13+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 11,
+ "palette": [
+  {
+   "hex": "#7f4930",
+   "share": 0.098,
+   "chroma": 32.1
+  },
+  {
+   "hex": "#156c6e",
+   "share": 0.107,
+   "chroma": 23.1
+  },
+  {
+   "hex": "#778c81",
+   "share": 0.178,
+   "chroma": 10.3
+  },
+  {
+   "hex": "#8e8258",
+   "share": 0.083,
+   "chroma": 24.1
+  },
+  {
+   "hex": "#123543",
+   "share": 0.14,
+   "chroma": 13.1
+  }
+ ],
+ "avgBrightness": 26.9,
+ "avgSaturation": 12.0,
+ "perStill": [
+  {
+   "file": "/7DTJqwPPn7u7ybZOSeXs6jvIW6n.jpg",
+   "hex": "#8b9e9a",
+   "brightness": 35.6,
+   "saturation": 12.5
+  },
+  {
+   "file": "/dRtiptDP6cGC9QlZaqKVUcztGt9.jpg",
+   "hex": "#d5d4c1",
+   "brightness": 56.6,
+   "saturation": 11.0
+  },
+  {
+   "file": "/dPQltZJ8n3Vt6ttXR4Xi2RvEvKE.jpg",
+   "hex": "#795731",
+   "brightness": 29.4,
+   "saturation": 15.9
+  },
+  {
+   "file": "/sqredwLRBd7gug7UZ4isBYBiNsG.jpg",
+   "hex": "#7a401e",
+   "brightness": 14.9,
+   "saturation": 12.8
+  },
+  {
+   "file": "/x9LVs3g5UmRwcrSf7W6btMHtzkJ.jpg",
+   "hex": "#09676a",
+   "brightness": 41.5,
+   "saturation": 23.5
+  },
+  {
+   "file": "/g0Dkj21vzz5kPtCbQZXAgcXNSWx.jpg",
+   "hex": "#010205",
+   "brightness": 1.4,
+   "saturation": 4.1
+  },
+  {
+   "file": "/1cFe1zKgYRP43SjRsZwALxfeFC.jpg",
+   "hex": "#929d8d",
+   "brightness": 43.1,
+   "saturation": 9.9
+  },
+  {
+   "file": "/j0IPgNrK86e8LH068WiUMRvNStf.jpg",
+   "hex": "#747c23",
+   "brightness": 17.9,
+   "saturation": 9.9
+  },
+  {
+   "file": "/yB6v1u2QZ4wzEZjBZqNj0OlgdBO.jpg",
+   "hex": "#3d2d20",
+   "brightness": 14.9,
+   "saturation": 8.0
+  },
+  {
+   "file": "/5yTTlAshKpmGrNCLf0U8hiGWlnj.jpg",
+   "hex": "#033847",
+   "brightness": 21.7,
+   "saturation": 14.5
+  },
+  {
+   "file": "/2re9FBJQpTIY4hOnB863d9B2kis.jpg",
+   "hex": "#c95d81",
+   "brightness": 18.6,
+   "saturation": 10.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1404400
+}

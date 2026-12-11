@@ -1,6 +1,6 @@
 {
  "filmId": "venice-2026-bunker",
- "computedAt": "2026-12-10T23:55:17+00:00",
+ "computedAt": "2026-12-11T17:19:31+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,75 +10,75 @@
  "stills": 7,
  "palette": [
   {
-   "hex": "#7c0712",
-   "share": 0.188,
-   "chroma": 54.6
+   "hex": "#7d0812",
+   "share": 0.184,
+   "chroma": 54.4
   },
   {
-   "hex": "#61060b",
-   "share": 0.12,
-   "chroma": 44.7
+   "hex": "#61070c",
+   "share": 0.121,
+   "chroma": 44.3
   },
   {
-   "hex": "#5e3d23",
-   "share": 0.157,
-   "chroma": 24.5
+   "hex": "#383025",
+   "share": 0.339,
+   "chroma": 8.9
   },
   {
-   "hex": "#362618",
-   "share": 0.28,
-   "chroma": 13.2
+   "hex": "#4b2e16",
+   "share": 0.15,
+   "chroma": 22.9
   },
   {
-   "hex": "#976e47",
-   "share": 0.083,
-   "chroma": 30.1
+   "hex": "#78593e",
+   "share": 0.134,
+   "chroma": 22.4
   }
  ],
- "avgBrightness": 18.8,
- "avgSaturation": 19.1,
+ "avgBrightness": 19.0,
+ "avgSaturation": 19.0,
  "perStill": [
   {
    "file": "/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
-   "hex": "#730911",
-   "brightness": 19.5,
-   "saturation": 27.6
+   "hex": "#7d0811",
+   "brightness": 19.8,
+   "saturation": 27.4
   },
   {
    "file": "/jpYjtr6ceSLqinE8q7riuZ9Lidn.jpg",
-   "hex": "#38291b",
-   "brightness": 15.6,
+   "hex": "#382a1c",
+   "brightness": 16.0,
    "saturation": 8.8
   },
   {
    "file": "/1eopUoZLbhLElIixa6I1StF2JAB.jpg",
-   "hex": "#760811",
-   "brightness": 19.8,
-   "saturation": 27.2
+   "hex": "#760912",
+   "brightness": 20.1,
+   "saturation": 27.0
   },
   {
    "file": "/iIaRdGfjWnqmrcPwxCVdwoY7NZn.jpg",
-   "hex": "#37271a",
-   "brightness": 15.5,
-   "saturation": 8.8
+   "hex": "#392a1c",
+   "brightness": 15.7,
+   "saturation": 8.7
   },
   {
    "file": "/wkIqMdOBepzqhYOgiSNc4rO3RjE.jpg",
    "hex": "#7d0711",
    "brightness": 26.2,
-   "saturation": 25.7
+   "saturation": 25.5
   },
   {
    "file": "/hpbK03akMgtvEmlT5dXkjIJA0RN.jpg",
-   "hex": "#392a1c",
-   "brightness": 15.4,
+   "hex": "#362719",
+   "brightness": 15.6,
    "saturation": 9.0
   },
   {
    "file": "/97nRYeOmfxwc2zwP8Xm5OVN9xZd.jpg",
-   "hex": "#750711",
-   "brightness": 19.7,
-   "saturation": 26.9
+   "hex": "#750811",
+   "brightness": 19.8,
+   "saturation": 26.8
   }
  ],
  "warnings": [

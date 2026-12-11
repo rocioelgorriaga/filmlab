@@ -1,0 +1,152 @@
+{
+ "filmId": "new-york-2025-the-love-that-remains",
+ "computedAt": "2026-12-11T17:16:46+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 18,
+ "palette": [
+  {
+   "hex": "#4d3c29",
+   "share": 0.176,
+   "chroma": 15.6
+  },
+  {
+   "hex": "#8f6945",
+   "share": 0.08,
+   "chroma": 28.4
+  },
+  {
+   "hex": "#5a99a6",
+   "share": 0.109,
+   "chroma": 20.5
+  },
+  {
+   "hex": "#9b9a81",
+   "share": 0.143,
+   "chroma": 13.9
+  },
+  {
+   "hex": "#646449",
+   "share": 0.104,
+   "chroma": 15.8
+  }
+ ],
+ "avgBrightness": 42.3,
+ "avgSaturation": 13.4,
+ "perStill": [
+  {
+   "file": "/7xWTnediis2NYgZTq7ZndvI9JgW.jpg",
+   "hex": "#8d8d81",
+   "brightness": 58.5,
+   "saturation": 9.4
+  },
+  {
+   "file": "/xEMTKWqVXxcIirCiAizzMUFendF.jpg",
+   "hex": "#774026",
+   "brightness": 49.2,
+   "saturation": 22.2
+  },
+  {
+   "file": "/1H8LyqAhkHgQPaDNaTZGAdRpSg.jpg",
+   "hex": "#835e38",
+   "brightness": 48.7,
+   "saturation": 22.2
+  },
+  {
+   "file": "/5VSV4nUfC3bgRJ7B6XPMtfaHUtw.jpg",
+   "hex": "#5c99ac",
+   "brightness": 57.9,
+   "saturation": 20.8
+  },
+  {
+   "file": "/3cIiqpdqz7MeiM1GTGizrpIfQc8.jpg",
+   "hex": "#5a676d",
+   "brightness": 43.0,
+   "saturation": 7.5
+  },
+  {
+   "file": "/wciumyCYBqaZWiMQAeVXSe1lcyz.jpg",
+   "hex": "#38341e",
+   "brightness": 39.7,
+   "saturation": 16.8
+  },
+  {
+   "file": "/ppjUNBqcK9klDVRacDjtrTL4HOA.jpg",
+   "hex": "#797c5b",
+   "brightness": 35.1,
+   "saturation": 15.1
+  },
+  {
+   "file": "/oGPzHRThVNvfpLaCaKo2D62aQ0n.jpg",
+   "hex": "#257f7f",
+   "brightness": 41.9,
+   "saturation": 20.1
+  },
+  {
+   "file": "/AwqevPWzhF6wsFAtNxDsn946epd.jpg",
+   "hex": "#393f40",
+   "brightness": 37.0,
+   "saturation": 6.0
+  },
+  {
+   "file": "/upr0syab52CSzTOd8oiJtEm4drj.jpg",
+   "hex": "#4e4d5b",
+   "brightness": 44.4,
+   "saturation": 7.3
+  },
+  {
+   "file": "/vzZY1MRLqwGEKNQe1RRbfc3dxdB.jpg",
+   "hex": "#3d251d",
+   "brightness": 26.9,
+   "saturation": 6.6
+  },
+  {
+   "file": "/1bwq05dp56jMqLKcwY4tX7hc9MH.jpg",
+   "hex": "#4c565e",
+   "brightness": 39.7,
+   "saturation": 8.1
+  },
+  {
+   "file": "/nqkVXAjhchiaCHAmeUQ5dhMZRyw.jpg",
+   "hex": "#81b7b9",
+   "brightness": 48.9,
+   "saturation": 17.5
+  },
+  {
+   "file": "/p32Ic4QEPh8WVYzW42Cepgm6Vrt.jpg",
+   "hex": "#a99c6d",
+   "brightness": 39.6,
+   "saturation": 20.9
+  },
+  {
+   "file": "/iQPAhfUnzwMnWuvVdym13tWH9AE.jpg",
+   "hex": "#3d3421",
+   "brightness": 19.7,
+   "saturation": 11.9
+  },
+  {
+   "file": "/25ONdAMQzLso0ncNnl2OdOXG0TH.jpg",
+   "hex": "#835b35",
+   "brightness": 62.3,
+   "saturation": 10.9
+  },
+  {
+   "file": "/7C9QxDaOFVAjwv8Ir98p1PoIvUy.jpg",
+   "hex": "#333034",
+   "brightness": 32.0,
+   "saturation": 7.9
+  },
+  {
+   "file": "/ad9orEU3LomzkopwEXBsgOACxi.jpg",
+   "hex": "#70a3b2",
+   "brightness": 36.2,
+   "saturation": 10.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1258509
+}

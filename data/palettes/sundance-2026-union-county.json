@@ -1,0 +1,122 @@
+{
+ "filmId": "sundance-2026-union-county",
+ "computedAt": "2026-12-11T17:21:07+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 13,
+ "palette": [
+  {
+   "hex": "#755b46",
+   "share": 0.129,
+   "chroma": 18.2
+  },
+  {
+   "hex": "#bbbdaa",
+   "share": 0.188,
+   "chroma": 10.2
+  },
+  {
+   "hex": "#51743f",
+   "share": 0.056,
+   "chroma": 33.8
+  },
+  {
+   "hex": "#1d2f2b",
+   "share": 0.188,
+   "chroma": 7.7
+  },
+  {
+   "hex": "#9e896a",
+   "share": 0.084,
+   "chroma": 19.8
+  }
+ ],
+ "avgBrightness": 33.3,
+ "avgSaturation": 12.0,
+ "perStill": [
+  {
+   "file": "/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg",
+   "hex": "#795a4a",
+   "brightness": 25.5,
+   "saturation": 7.8
+  },
+  {
+   "file": "/96S1Sm5tsHsFJXpTKkH0czQoEVJ.jpg",
+   "hex": "#a1a98c",
+   "brightness": 38.9,
+   "saturation": 11.4
+  },
+  {
+   "file": "/t6zKpTDxHxDqFNajj2duWqg6y78.jpg",
+   "hex": "#315931",
+   "brightness": 46.2,
+   "saturation": 24.8
+  },
+  {
+   "file": "/mjOTzWK9N4ppo98X8MJ7ObEBGWx.jpg",
+   "hex": "#5e5134",
+   "brightness": 33.2,
+   "saturation": 13.5
+  },
+  {
+   "file": "/rUYIfyUSJGw7og2Q5R0p50ZPCgz.jpg",
+   "hex": "#886956",
+   "brightness": 26.2,
+   "saturation": 8.0
+  },
+  {
+   "file": "/tvuuMVTyhouWZ6WBuKhiuPgpfKS.jpg",
+   "hex": "#9e9b86",
+   "brightness": 40.4,
+   "saturation": 10.0
+  },
+  {
+   "file": "/zwXtzF5GoKaeYKe8YRS1wDZd9DE.jpg",
+   "hex": "#6d8f37",
+   "brightness": 38.3,
+   "saturation": 19.2
+  },
+  {
+   "file": "/8PqTcAARmUEbGVsS8p9DFXQT4Lk.jpg",
+   "hex": "#c3bca8",
+   "brightness": 48.8,
+   "saturation": 14.2
+  },
+  {
+   "file": "/mbQlUCjnOjD5vd7gnHnxY5MpiLf.jpg",
+   "hex": "#6d402d",
+   "brightness": 46.3,
+   "saturation": 9.7
+  },
+  {
+   "file": "/oEPnXonCStUdxOqJsWAla7sUOr7.jpg",
+   "hex": "#062f1b",
+   "brightness": 14.8,
+   "saturation": 12.8
+  },
+  {
+   "file": "/iEAyrDWCPh2LT5douJpDulizXQI.jpg",
+   "hex": "#98a8a1",
+   "brightness": 28.4,
+   "saturation": 7.7
+  },
+  {
+   "file": "/72iJpA8QU6O6UzojEoiYni56nSb.jpg",
+   "hex": "#402714",
+   "brightness": 7.5,
+   "saturation": 6.8
+  },
+  {
+   "file": "/sJPWSIVzdkSmvq4bHNw0rwUmbmS.jpg",
+   "hex": "#6d7369",
+   "brightness": 38.9,
+   "saturation": 9.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1482938
+}

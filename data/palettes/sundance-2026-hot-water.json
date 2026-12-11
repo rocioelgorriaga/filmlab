@@ -1,0 +1,52 @@
+{
+ "filmId": "sundance-2026-hot-water",
+ "computedAt": "2026-12-11T17:20:40+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#7896ac",
+   "share": 0.426,
+   "chroma": 15.7
+  },
+  {
+   "hex": "#936a53",
+   "share": 0.081,
+   "chroma": 23.3
+  },
+  {
+   "hex": "#28313c",
+   "share": 0.181,
+   "chroma": 8.4
+  },
+  {
+   "hex": "#977f6f",
+   "share": 0.098,
+   "chroma": 14.0
+  },
+  {
+   "hex": "#6b5e5a",
+   "share": 0.109,
+   "chroma": 6.6
+  }
+ ],
+ "avgBrightness": 44.9,
+ "avgSaturation": 13.1,
+ "perStill": [
+  {
+   "file": "/dwppSC3ZfOt6iMK9AavvZ5rIRFk.jpg",
+   "hex": "#7796ac",
+   "brightness": 44.9,
+   "saturation": 13.1
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1453096
+}

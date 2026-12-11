@@ -1,6 +1,6 @@
 {
  "filmId": "berlin-2026-home-stories",
- "computedAt": "2026-12-10T23:55:32+00:00",
+ "computedAt": "2026-12-11T17:19:34+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,38 +10,28 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#786f65",
-   "share": 0.566,
-   "chroma": 6.9
+   "hex": "#7a7167",
+   "share": 0.554,
+   "chroma": 7.0
   },
   {
-   "hex": "#3a312b",
-   "share": 0.259,
-   "chroma": 5.9
+   "hex": "#4c3d36",
+   "share": 0.295,
+   "chroma": 8.9
   },
   {
-   "hex": "#4f3930",
-   "share": 0.066,
-   "chroma": 12.8
-  },
-  {
-   "hex": "#6a5047",
-   "share": 0.056,
-   "chroma": 13.6
-  },
-  {
-   "hex": "#b0afad",
-   "share": 0.053,
-   "chroma": 1.5
+   "hex": "#2d2923",
+   "share": 0.103,
+   "chroma": 4.6
   }
  ],
- "avgBrightness": 36.0,
+ "avgBrightness": 36.2,
  "avgSaturation": 7.3,
  "perStill": [
   {
    "file": "/flLTAmi73guCfIDMktThnEv11fF.jpg",
-   "hex": "#392f29",
-   "brightness": 36.0,
+   "hex": "#786e64",
+   "brightness": 36.2,
    "saturation": 7.3
   }
  ],

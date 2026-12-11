@@ -1,0 +1,76 @@
+{
+ "filmId": "new-york-2026-a-long-winter",
+ "computedAt": "2026-12-11T17:24:33+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#b0d4e5",
+   "share": 0.228,
+   "chroma": 14.7
+  },
+  {
+   "hex": "#778894",
+   "share": 0.202,
+   "chroma": 9.1
+  },
+  {
+   "hex": "#2e4553",
+   "share": 0.124,
+   "chroma": 11.8
+  },
+  {
+   "hex": "#544631",
+   "share": 0.096,
+   "chroma": 15.7
+  },
+  {
+   "hex": "#292b23",
+   "share": 0.173,
+   "chroma": 5.6
+  }
+ ],
+ "avgBrightness": 40.3,
+ "avgSaturation": 10.0,
+ "perStill": [
+  {
+   "file": "/xdW7S5tc4D3lM53k5UbtWUhQh45.jpg",
+   "hex": "#b0d4e5",
+   "brightness": 73.2,
+   "saturation": 13.7
+  },
+  {
+   "file": "/ayT2Vm9o0Xp5D4TORB0UoXpGHFA.jpg",
+   "hex": "#233127",
+   "brightness": 21.4,
+   "saturation": 10.7
+  },
+  {
+   "file": "/iyINYoKCXQTA5EbSDMcqtRPWk6y.jpg",
+   "hex": "#39515d",
+   "brightness": 23.6,
+   "saturation": 8.6
+  },
+  {
+   "file": "/gDV0jiCktTOEEwB5bti91aXjepG.jpg",
+   "hex": "#49331f",
+   "brightness": 18.9,
+   "saturation": 9.6
+  },
+  {
+   "file": "/d12p4gF9EXrwIduCeATWCxyRMve.jpg",
+   "hex": "#80909b",
+   "brightness": 64.2,
+   "saturation": 7.3
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1534221
+}

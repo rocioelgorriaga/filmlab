@@ -1,0 +1,76 @@
+{
+ "filmId": "new-york-2026-my-undesirable-friends-part-ii-exile",
+ "computedAt": "2026-12-11T17:25:01+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#8f9071",
+   "share": 0.177,
+   "chroma": 17.5
+  },
+  {
+   "hex": "#82493e",
+   "share": 0.076,
+   "chroma": 28.6
+  },
+  {
+   "hex": "#d9b284",
+   "share": 0.064,
+   "chroma": 29.8
+  },
+  {
+   "hex": "#be918b",
+   "share": 0.089,
+   "chroma": 19.3
+  },
+  {
+   "hex": "#655746",
+   "share": 0.128,
+   "chroma": 12.3
+  }
+ ],
+ "avgBrightness": 39.7,
+ "avgSaturation": 12.7,
+ "perStill": [
+  {
+   "file": "/5ZYB2wWVfQmSvpxY43bnPYNB0Lj.jpg",
+   "hex": "#a48f93",
+   "brightness": 36.8,
+   "saturation": 9.6
+  },
+  {
+   "file": "/ozIxJv6vdLruYxr9KKeoAXThdxG.jpg",
+   "hex": "#935c46",
+   "brightness": 32.6,
+   "saturation": 12.6
+  },
+  {
+   "file": "/8Ef99Yoh8J109Gnte3xYJXX50aU.jpg",
+   "hex": "#949877",
+   "brightness": 48.1,
+   "saturation": 15.9
+  },
+  {
+   "file": "/mdfJ7N5jHWirQn0GuDGMnq6tjPD.jpg",
+   "hex": "#d7ae8c",
+   "brightness": 50.2,
+   "saturation": 12.6
+  },
+  {
+   "file": "/y4abpsDxn8idCV5H4FWBQuBoROY.jpg",
+   "hex": "#d7af72",
+   "brightness": 30.9,
+   "saturation": 12.7
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1594307
+}

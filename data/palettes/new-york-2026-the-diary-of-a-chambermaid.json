@@ -1,0 +1,122 @@
+{
+ "filmId": "new-york-2026-the-diary-of-a-chambermaid",
+ "computedAt": "2026-12-11T17:23:44+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 13,
+ "palette": [
+  {
+   "hex": "#4b536c",
+   "share": 0.172,
+   "chroma": 15.6
+  },
+  {
+   "hex": "#7d88b1",
+   "share": 0.08,
+   "chroma": 23.7
+  },
+  {
+   "hex": "#262c36",
+   "share": 0.185,
+   "chroma": 7.5
+  },
+  {
+   "hex": "#956f49",
+   "share": 0.059,
+   "chroma": 28.7
+  },
+  {
+   "hex": "#3b3027",
+   "share": 0.155,
+   "chroma": 8.2
+  }
+ ],
+ "avgBrightness": 24.5,
+ "avgSaturation": 8.3,
+ "perStill": [
+  {
+   "file": "/maVfxNUGus0zp91UahYt9GGpZO1.jpg",
+   "hex": "#1f2731",
+   "brightness": 21.8,
+   "saturation": 7.8
+  },
+  {
+   "file": "/7P1C1L2UU3z1j7QQ4lRbzvKsQGt.jpg",
+   "hex": "#634d38",
+   "brightness": 23.8,
+   "saturation": 6.6
+  },
+  {
+   "file": "/m1kCODE9BjIxN7xnP3qVJp9Yceu.jpg",
+   "hex": "#4f4d47",
+   "brightness": 36.0,
+   "saturation": 5.1
+  },
+  {
+   "file": "/zcDCWcep6Y8wYnUxAQvgksI143U.jpg",
+   "hex": "#4a5267",
+   "brightness": 26.7,
+   "saturation": 9.5
+  },
+  {
+   "file": "/9yFJIwQcQY4SpNjJsANvPMjxcPs.jpg",
+   "hex": "#4c4943",
+   "brightness": 36.6,
+   "saturation": 5.1
+  },
+  {
+   "file": "/m4aRp5RsXh4C1NEeDpNjklTvyxI.jpg",
+   "hex": "#6e4e2d",
+   "brightness": 24.5,
+   "saturation": 7.2
+  },
+  {
+   "file": "/k6FeHNNaXtqnhm7L3f2SBhHMtIH.jpg",
+   "hex": "#474f65",
+   "brightness": 26.5,
+   "saturation": 9.3
+  },
+  {
+   "file": "/dLY9SSDLgvWek6QwrDPWwUbz4fQ.jpg",
+   "hex": "#61669a",
+   "brightness": 34.5,
+   "saturation": 20.0
+  },
+  {
+   "file": "/bYaiKiCmTOnd2EW0yuzA4vno8g.jpg",
+   "hex": "#4e566d",
+   "brightness": 26.6,
+   "saturation": 9.6
+  },
+  {
+   "file": "/nE7CTrl5oUrhwsYUl0n6aJGqji4.jpg",
+   "hex": "#202730",
+   "brightness": 21.5,
+   "saturation": 7.7
+  },
+  {
+   "file": "/tcbK3BJe6Ew37206VHQDUDgytoG.jpg",
+   "hex": "#010304",
+   "brightness": 6.3,
+   "saturation": 1.8
+  },
+  {
+   "file": "/8NemB7k5CPOastLwBFnrCOrXNNJ.jpg",
+   "hex": "#564534",
+   "brightness": 26.5,
+   "saturation": 15.0
+  },
+  {
+   "file": "/6ZTanmz2nhG3syKk6NnblL8L2sC.jpg",
+   "hex": "#262b2d",
+   "brightness": 7.3,
+   "saturation": 3.0
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1472813
+}

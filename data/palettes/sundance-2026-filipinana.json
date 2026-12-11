@@ -1,0 +1,92 @@
+{
+ "filmId": "sundance-2026-filipinana",
+ "computedAt": "2026-12-11T17:21:26+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#688254",
+   "share": 0.121,
+   "chroma": 28.4
+  },
+  {
+   "hex": "#355b3f",
+   "share": 0.132,
+   "chroma": 22.8
+  },
+  {
+   "hex": "#20322b",
+   "share": 0.202,
+   "chroma": 8.6
+  },
+  {
+   "hex": "#5b5644",
+   "share": 0.165,
+   "chroma": 11.3
+  },
+  {
+   "hex": "#bdd3d0",
+   "share": 0.125,
+   "chroma": 7.8
+  }
+ ],
+ "avgBrightness": 39.6,
+ "avgSaturation": 13.8,
+ "perStill": [
+  {
+   "file": "/7lgpPrmD2XYABOw8Cu3kyUn4usR.jpg",
+   "hex": "#758753",
+   "brightness": 48.5,
+   "saturation": 16.2
+  },
+  {
+   "file": "/sC28Ak7vRBTYJIScBmdFRrXST4g.jpg",
+   "hex": "#556d46",
+   "brightness": 40.8,
+   "saturation": 16.3
+  },
+  {
+   "file": "/gTaIiDVYkrJMTsdbH6ZzPc0rJWU.jpg",
+   "hex": "#636b51",
+   "brightness": 37.1,
+   "saturation": 12.9
+  },
+  {
+   "file": "/z5yNS4C9U09T4kXs4al9XEFHr5l.jpg",
+   "hex": "#668c57",
+   "brightness": 48.6,
+   "saturation": 17.6
+  },
+  {
+   "file": "/fsJmN66qGrCOEV4G0ikC5WNtG3g.jpg",
+   "hex": "#38643d",
+   "brightness": 39.8,
+   "saturation": 19.2
+  },
+  {
+   "file": "/dXttRJOQYiJ2DnGZzkn9HG1y0Ne.jpg",
+   "hex": "#625841",
+   "brightness": 20.5,
+   "saturation": 7.5
+  },
+  {
+   "file": "/8h88g4eFLnpsYjq2l9BKMakvNE8.jpg",
+   "hex": "#426253",
+   "brightness": 52.9,
+   "saturation": 14.7
+  },
+  {
+   "file": "/hsfO9LcplU4x53St5lIfvD46u1T.jpg",
+   "hex": "#28312e",
+   "brightness": 28.3,
+   "saturation": 6.3
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1417935
+}

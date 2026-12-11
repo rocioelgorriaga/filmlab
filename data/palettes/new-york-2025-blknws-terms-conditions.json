@@ -1,0 +1,59 @@
+{
+ "filmId": "new-york-2025-blknws-terms-conditions",
+ "computedAt": "2026-12-11T17:15:05+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#072f47",
+   "share": 0.495,
+   "chroma": 18.8
+  },
+  {
+   "hex": "#64141b",
+   "share": 0.111,
+   "chroma": 38.8
+  },
+  {
+   "hex": "#33271f",
+   "share": 0.29,
+   "chroma": 8.8
+  },
+  {
+   "hex": "#5f5141",
+   "share": 0.105,
+   "chroma": 12.1
+  }
+ ],
+ "avgBrightness": 9.8,
+ "avgSaturation": 9.0,
+ "perStill": [
+  {
+   "file": "/ceChEAXTVsjsatYjhxJp6BeChjs.jpg",
+   "hex": "#072f47",
+   "brightness": 9.7,
+   "saturation": 12.0
+  },
+  {
+   "file": "/zOKM4aXeC0zT9M2QkaT2wt516Nc.jpg",
+   "hex": "#9a141f",
+   "brightness": 10.5,
+   "saturation": 9.8
+  },
+  {
+   "file": "/cwtnpB4AuIIy0XFV01TYihTa0kZ.jpg",
+   "hex": "#372e22",
+   "brightness": 9.2,
+   "saturation": 5.1
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 931942
+}

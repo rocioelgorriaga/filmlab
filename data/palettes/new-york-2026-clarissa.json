@@ -1,0 +1,76 @@
+{
+ "filmId": "new-york-2026-clarissa",
+ "computedAt": "2026-12-11T17:23:26+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#8c763f",
+   "share": 0.079,
+   "chroma": 32.8
+  },
+  {
+   "hex": "#959071",
+   "share": 0.146,
+   "chroma": 17.9
+  },
+  {
+   "hex": "#41392c",
+   "share": 0.17,
+   "chroma": 9.2
+  },
+  {
+   "hex": "#c2c0b5",
+   "share": 0.212,
+   "chroma": 6.1
+  },
+  {
+   "hex": "#6c6659",
+   "share": 0.173,
+   "chroma": 8.3
+  }
+ ],
+ "avgBrightness": 31.8,
+ "avgSaturation": 9.4,
+ "perStill": [
+  {
+   "file": "/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
+   "hex": "#462218",
+   "brightness": 11.1,
+   "saturation": 5.7
+  },
+  {
+   "file": "/lMl7a0kjsLbJIqYfmO7eNa1gzl.jpg",
+   "hex": "#8a713c",
+   "brightness": 64.1,
+   "saturation": 16.0
+  },
+  {
+   "file": "/sm9P7BXCmN5Bi7LCRnKqtDyBE4a.jpg",
+   "hex": "#362c25",
+   "brightness": 13.8,
+   "saturation": 4.6
+  },
+  {
+   "file": "/7RkG6nB9gpux09DQ6rbkd4FWbCR.jpg",
+   "hex": "#443c30",
+   "brightness": 28.5,
+   "saturation": 6.5
+  },
+  {
+   "file": "/m0zUUOMaBKOF9kaaJycEX454jqe.jpg",
+   "hex": "#898360",
+   "brightness": 41.5,
+   "saturation": 14.0
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1630464
+}

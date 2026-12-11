@@ -1,0 +1,98 @@
+{
+ "filmId": "sundance-2026-extra-geography",
+ "computedAt": "2026-12-11T17:21:21+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#3e2815",
+   "share": 0.203,
+   "chroma": 17.8
+  },
+  {
+   "hex": "#7d4e2e",
+   "share": 0.086,
+   "chroma": 31.5
+  },
+  {
+   "hex": "#ae9683",
+   "share": 0.181,
+   "chroma": 14.7
+  },
+  {
+   "hex": "#6a5d48",
+   "share": 0.132,
+   "chroma": 14.1
+  },
+  {
+   "hex": "#2e383b",
+   "share": 0.185,
+   "chroma": 4.3
+  }
+ ],
+ "avgBrightness": 34.3,
+ "avgSaturation": 15.0,
+ "perStill": [
+  {
+   "file": "/5dEdr4hHVKnr1dbsBkFjQLZWCvd.jpg",
+   "hex": "#41291c",
+   "brightness": 31.4,
+   "saturation": 16.2
+  },
+  {
+   "file": "/ptLT3O7XmXOLplR8T0e9ykGcw8l.jpg",
+   "hex": "#774930",
+   "brightness": 31.9,
+   "saturation": 16.2
+  },
+  {
+   "file": "/9ABZutzYM8KfRcbXwzEcEOubnrs.jpg",
+   "hex": "#6e624b",
+   "brightness": 43.9,
+   "saturation": 16.7
+  },
+  {
+   "file": "/8Y5a2fNZ8AKC0ClhFtUqROIx5Hk.jpg",
+   "hex": "#3a2311",
+   "brightness": 21.6,
+   "saturation": 11.2
+  },
+  {
+   "file": "/mw1Nm1OAnJRWemZQzhP0OnLVBTm.jpg",
+   "hex": "#d58336",
+   "brightness": 46.0,
+   "saturation": 27.5
+  },
+  {
+   "file": "/82izxMOBfGCwvTZgI0lz9RWtsGn.jpg",
+   "hex": "#2d3533",
+   "brightness": 24.1,
+   "saturation": 7.7
+  },
+  {
+   "file": "/sm5Kenv7sCYKFRmXOeRtwe7jqmj.jpg",
+   "hex": "#3b2311",
+   "brightness": 31.7,
+   "saturation": 13.5
+  },
+  {
+   "file": "/dVx5zc73en6CRnxzTxG3VaKuZPP.jpg",
+   "hex": "#b09b93",
+   "brightness": 49.4,
+   "saturation": 13.0
+  },
+  {
+   "file": "/xLTltoLAJABETFSRO74it8TFXLi.jpg",
+   "hex": "#3d2412",
+   "brightness": 28.6,
+   "saturation": 13.2
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1528830
+}

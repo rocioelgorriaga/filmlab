@@ -1,0 +1,116 @@
+{
+ "filmId": "new-york-2026-nowhere-to-lay-my-eyes",
+ "computedAt": "2026-12-11T17:25:12+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 12,
+ "palette": [
+  {
+   "hex": "#6c9af2",
+   "share": 0.116,
+   "chroma": 49.7
+  },
+  {
+   "hex": "#7d4d3b",
+   "share": 0.115,
+   "chroma": 26.7
+  },
+  {
+   "hex": "#a49597",
+   "share": 0.221,
+   "chroma": 6.0
+  },
+  {
+   "hex": "#3a2c27",
+   "share": 0.177,
+   "chroma": 8.4
+  },
+  {
+   "hex": "#383d2c",
+   "share": 0.097,
+   "chroma": 11.4
+  }
+ ],
+ "avgBrightness": 37.1,
+ "avgSaturation": 14.1,
+ "perStill": [
+  {
+   "file": "/5ejzX59SvGFWGlgBnfU35RCyf6U.jpg",
+   "hex": "#5e91f3",
+   "brightness": 47.1,
+   "saturation": 33.9
+  },
+  {
+   "file": "/rQlf161YZiePzaW2pIUmyfz1KYj.jpg",
+   "hex": "#6e4f3d",
+   "brightness": 49.7,
+   "saturation": 8.8
+  },
+  {
+   "file": "/t0YibmD2vGefT4edAOopLlaC1qN.jpg",
+   "hex": "#9d7e7e",
+   "brightness": 31.0,
+   "saturation": 13.9
+  },
+  {
+   "file": "/A2km2dPCzpRzBHPTjGEzvbpHNkF.jpg",
+   "hex": "#e9c791",
+   "brightness": 24.2,
+   "saturation": 12.0
+  },
+  {
+   "file": "/zRqZ0FoP5kOUiqmgovcuZ5K55sS.jpg",
+   "hex": "#3d452d",
+   "brightness": 29.1,
+   "saturation": 7.3
+  },
+  {
+   "file": "/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
+   "hex": "#686d4b",
+   "brightness": 50.3,
+   "saturation": 9.0
+  },
+  {
+   "file": "/iUjX6CEP1PNDIajuHAp789pT3Nh.jpg",
+   "hex": "#5d90f3",
+   "brightness": 44.9,
+   "saturation": 31.7
+  },
+  {
+   "file": "/o3wgTNq7msUpyWyLKvWBofqpyHX.jpg",
+   "hex": "#f0dbb2",
+   "brightness": 25.8,
+   "saturation": 12.7
+  },
+  {
+   "file": "/yMK6Yz38wy3aabNtP9kztIsUx7N.jpg",
+   "hex": "#3f482e",
+   "brightness": 24.8,
+   "saturation": 7.8
+  },
+  {
+   "file": "/bOsrDoMfDxNhzVFQKMNccthIfld.jpg",
+   "hex": "#7b5b49",
+   "brightness": 43.5,
+   "saturation": 9.5
+  },
+  {
+   "file": "/cr7c3lhhyP8QOGm4aiUehsIn7zr.jpg",
+   "hex": "#9e7f7d",
+   "brightness": 27.3,
+   "saturation": 14.0
+  },
+  {
+   "file": "/3FqeMCdJkyo0s9JbberGu5ac09T.jpg",
+   "hex": "#3b383d",
+   "brightness": 47.8,
+   "saturation": 8.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1728590
+}

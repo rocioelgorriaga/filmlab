@@ -1,0 +1,70 @@
+{
+ "filmId": "sundance-2025-brides",
+ "computedAt": "2026-12-11T17:13:41+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#648189",
+   "share": 0.17,
+   "chroma": 10.7
+  },
+  {
+   "hex": "#314e54",
+   "share": 0.149,
+   "chroma": 10.6
+  },
+  {
+   "hex": "#a4a6a1",
+   "share": 0.23,
+   "chroma": 3.3
+  },
+  {
+   "hex": "#253036",
+   "share": 0.174,
+   "chroma": 5.7
+  },
+  {
+   "hex": "#15375a",
+   "share": 0.053,
+   "chroma": 24.6
+  }
+ ],
+ "avgBrightness": 40.0,
+ "avgSaturation": 10.2,
+ "perStill": [
+  {
+   "file": "/iRyxSDLUVKiOndWD0t8UXJYhALm.jpg",
+   "hex": "#b64417",
+   "brightness": 24.4,
+   "saturation": 13.5
+  },
+  {
+   "file": "/yIGEeSIdiJC28KhnH1S3L6Dk9UP.jpg",
+   "hex": "#598286",
+   "brightness": 48.2,
+   "saturation": 9.3
+  },
+  {
+   "file": "/ulVI4dJ5ZjA84AMKiP5Yq05a8qz.jpg",
+   "hex": "#4e6875",
+   "brightness": 44.6,
+   "saturation": 8.7
+  },
+  {
+   "file": "/fIJpuEogexP8nJ9GiaoJ2tiK2HK.jpg",
+   "hex": "#496573",
+   "brightness": 42.8,
+   "saturation": 9.2
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1092943
+}

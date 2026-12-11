@@ -1,0 +1,64 @@
+{
+ "filmId": "new-york-2025-cover-up",
+ "computedAt": "2026-12-11T17:15:06+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#d5cab5",
+   "share": 0.159,
+   "chroma": 11.8
+  },
+  {
+   "hex": "#cbcbcb",
+   "share": 0.267,
+   "chroma": 0.1
+  },
+  {
+   "hex": "#aa947d",
+   "share": 0.071,
+   "chroma": 16.2
+  },
+  {
+   "hex": "#686766",
+   "share": 0.159,
+   "chroma": 1.0
+  },
+  {
+   "hex": "#353636",
+   "share": 0.156,
+   "chroma": 0.7
+  }
+ ],
+ "avgBrightness": 57.4,
+ "avgSaturation": 3.7,
+ "perStill": [
+  {
+   "file": "/e0z1lFuOLuQibEKtodWbUdI9jL5.jpg",
+   "hex": "#c1c1c1",
+   "brightness": 66.8,
+   "saturation": 0.0
+  },
+  {
+   "file": "/w4fmix3ZoAqT3OoxnAkrbgSYakW.jpg",
+   "hex": "#d4ccbb",
+   "brightness": 59.4,
+   "saturation": 11.2
+  },
+  {
+   "file": "/fmu0SG65QYUKs6OkrRLDUzG0bZn.jpg",
+   "hex": "#535353",
+   "brightness": 45.9,
+   "saturation": 0.0
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1516391
+}

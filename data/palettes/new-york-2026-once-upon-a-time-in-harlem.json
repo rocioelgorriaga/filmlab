@@ -1,0 +1,70 @@
+{
+ "filmId": "new-york-2026-once-upon-a-time-in-harlem",
+ "computedAt": "2026-12-11T17:25:13+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#ba8a60",
+   "share": 0.174,
+   "chroma": 32.4
+  },
+  {
+   "hex": "#855b3d",
+   "share": 0.149,
+   "chroma": 27.8
+  },
+  {
+   "hex": "#3f2e1f",
+   "share": 0.224,
+   "chroma": 14.0
+  },
+  {
+   "hex": "#5d291a",
+   "share": 0.099,
+   "chroma": 30.3
+  },
+  {
+   "hex": "#2b3537",
+   "share": 0.144,
+   "chroma": 4.2
+  }
+ ],
+ "avgBrightness": 27.4,
+ "avgSaturation": 14.2,
+ "perStill": [
+  {
+   "file": "/A8ek1gywNmshNlwgqxLwPuZdDXn.jpg",
+   "hex": "#bb7f52",
+   "brightness": 29.0,
+   "saturation": 18.8
+  },
+  {
+   "file": "/wk9dLaji3CXpl5FxIYBXR5ojcY6.jpg",
+   "hex": "#2b3336",
+   "brightness": 33.4,
+   "saturation": 9.9
+  },
+  {
+   "file": "/6emZHPIgeAlz4Ol7wt3rxtLqDu1.jpg",
+   "hex": "#ae8559",
+   "brightness": 23.8,
+   "saturation": 14.0
+  },
+  {
+   "file": "/g9RwbwYtg4mK2RhGa8wZIAivYTv.jpg",
+   "hex": "#b0895c",
+   "brightness": 23.4,
+   "saturation": 13.9
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1596300
+}

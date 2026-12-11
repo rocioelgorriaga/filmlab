@@ -1,0 +1,70 @@
+{
+ "filmId": "tiff-2026-djinn-wedding",
+ "computedAt": "2026-12-11T17:22:27+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 4,
+ "palette": [
+  {
+   "hex": "#3f352b",
+   "share": 0.469,
+   "chroma": 8.6
+  },
+  {
+   "hex": "#5c2216",
+   "share": 0.126,
+   "chroma": 32.9
+  },
+  {
+   "hex": "#674a39",
+   "share": 0.085,
+   "chroma": 17.9
+  },
+  {
+   "hex": "#575853",
+   "share": 0.096,
+   "chroma": 3.2
+  },
+  {
+   "hex": "#292a28",
+   "share": 0.099,
+   "chroma": 1.4
+  }
+ ],
+ "avgBrightness": 17.7,
+ "avgSaturation": 8.8,
+ "perStill": [
+  {
+   "file": "/fH9OLaT7XklOHNnWDVN3dRirbtX.jpg",
+   "hex": "#3e352c",
+   "brightness": 25.6,
+   "saturation": 7.6
+  },
+  {
+   "file": "/cqTHlFm0ENKbmyqpLdYNKpnbx8K.jpg",
+   "hex": "#482015",
+   "brightness": 13.8,
+   "saturation": 11.4
+  },
+  {
+   "file": "/dcXsxytui1GnFGrEzMsH93HQfSl.jpg",
+   "hex": "#4f5452",
+   "brightness": 13.7,
+   "saturation": 4.1
+  },
+  {
+   "file": "/hBE8VbHHG4UdpFxLR9oazHV42o0.jpg",
+   "hex": "#6d2113",
+   "brightness": 17.7,
+   "saturation": 12.1
+  }
+ ],
+ "warnings": [
+  "only 4 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1709585
+}

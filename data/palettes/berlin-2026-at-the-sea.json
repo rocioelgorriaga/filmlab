@@ -1,6 +1,6 @@
 {
  "filmId": "berlin-2026-at-the-sea",
- "computedAt": "2026-12-10T23:55:22+00:00",
+ "computedAt": "2026-12-11T17:19:32+00:00",
  "source": "TMDB backdrops",
  "method": {
   "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
@@ -10,34 +10,39 @@
  "stills": 1,
  "palette": [
   {
-   "hex": "#273545",
-   "share": 0.47,
-   "chroma": 11.7
+   "hex": "#273645",
+   "share": 0.466,
+   "chroma": 11.6
   },
   {
-   "hex": "#9fa3a4",
-   "share": 0.316,
-   "chroma": 1.4
+   "hex": "#a1a8a9",
+   "share": 0.259,
+   "chroma": 2.4
   },
   {
-   "hex": "#626c7e",
-   "share": 0.074,
-   "chroma": 11.2
+   "hex": "#252325",
+   "share": 0.148,
+   "chroma": 1.9
   },
   {
-   "hex": "#252224",
-   "share": 0.14,
-   "chroma": 2.1
+   "hex": "#5d6a7d",
+   "share": 0.063,
+   "chroma": 12.2
+  },
+  {
+   "hex": "#958e91",
+   "share": 0.064,
+   "chroma": 3.1
   }
  ],
- "avgBrightness": 31.7,
- "avgSaturation": 7.0,
+ "avgBrightness": 32.0,
+ "avgSaturation": 6.9,
  "perStill": [
   {
    "file": "/mj8RqQfLPSGxXb8fUXzjFPXJXCK.jpg",
-   "hex": "#273545",
-   "brightness": 31.7,
-   "saturation": 7.0
+   "hex": "#273645",
+   "brightness": 32.0,
+   "saturation": 6.9
   }
  ],
  "warnings": [

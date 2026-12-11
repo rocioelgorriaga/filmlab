@@ -1,0 +1,52 @@
+{
+ "filmId": "tiff-2026-in-the-heart-of-the-south",
+ "computedAt": "2026-12-11T17:22:29+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 1,
+ "palette": [
+  {
+   "hex": "#8db3ad",
+   "share": 0.304,
+   "chroma": 13.9
+  },
+  {
+   "hex": "#689b95",
+   "share": 0.164,
+   "chroma": 18.3
+  },
+  {
+   "hex": "#487f7b",
+   "share": 0.139,
+   "chroma": 19.5
+  },
+  {
+   "hex": "#6a7056",
+   "share": 0.099,
+   "chroma": 15.5
+  },
+  {
+   "hex": "#494c3a",
+   "share": 0.093,
+   "chroma": 11.6
+  }
+ ],
+ "avgBrightness": 42.6,
+ "avgSaturation": 12.7,
+ "perStill": [
+  {
+   "file": "/5uClAJ6ByWLVEJwdaWP53NK0sFw.jpg",
+   "hex": "#87afa9",
+   "brightness": 42.6,
+   "saturation": 12.7
+  }
+ ],
+ "warnings": [
+  "only 1 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1535659
+}

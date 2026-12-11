@@ -1,0 +1,92 @@
+{
+ "filmId": "new-york-2025-landmarks",
+ "computedAt": "2026-12-11T17:16:23+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 8,
+ "palette": [
+  {
+   "hex": "#7b7650",
+   "share": 0.141,
+   "chroma": 22.1
+  },
+  {
+   "hex": "#504a3d",
+   "share": 0.192,
+   "chroma": 9.0
+  },
+  {
+   "hex": "#332b31",
+   "share": 0.162,
+   "chroma": 5.5
+  },
+  {
+   "hex": "#6f7071",
+   "share": 0.173,
+   "chroma": 1.0
+  },
+  {
+   "hex": "#d1d7d7",
+   "share": 0.149,
+   "chroma": 2.2
+  }
+ ],
+ "avgBrightness": 44.2,
+ "avgSaturation": 9.6,
+ "perStill": [
+  {
+   "file": "/t4PVpbHAmJ6pA8Ff5JWSHFSBebX.jpg",
+   "hex": "#58574b",
+   "brightness": 33.5,
+   "saturation": 8.5
+  },
+  {
+   "file": "/nZ55S4xzO4y9BztFCfQmBKO5ESD.jpg",
+   "hex": "#968663",
+   "brightness": 42.6,
+   "saturation": 17.0
+  },
+  {
+   "file": "/8w5ebDQywZZNzYLF9rOnE2U16eH.jpg",
+   "hex": "#adaeac",
+   "brightness": 52.1,
+   "saturation": 2.0
+  },
+  {
+   "file": "/71fS8w31KWT0pYUaV3MbrjOqtwc.jpg",
+   "hex": "#616541",
+   "brightness": 48.6,
+   "saturation": 16.8
+  },
+  {
+   "file": "/fqZhwE7ilxWIDbFSyY1RC3ev5KR.jpg",
+   "hex": "#827267",
+   "brightness": 46.6,
+   "saturation": 5.9
+  },
+  {
+   "file": "/wnEY75LAz0zgPEXR5DZcXdAem3f.jpg",
+   "hex": "#9faeca",
+   "brightness": 47.4,
+   "saturation": 9.8
+  },
+  {
+   "file": "/vcnHi8Hvo3xOuWU0xEWpWCOo9Ds.jpg",
+   "hex": "#505a3c",
+   "brightness": 36.8,
+   "saturation": 8.5
+  },
+  {
+   "file": "/5cFcnM5gHxfv9szP8M6l2sGXPTV.jpg",
+   "hex": "#34292e",
+   "brightness": 46.4,
+   "saturation": 8.3
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 661603
+}

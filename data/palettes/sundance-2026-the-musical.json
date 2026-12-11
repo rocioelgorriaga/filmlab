@@ -1,0 +1,146 @@
+{
+ "filmId": "sundance-2026-the-musical",
+ "computedAt": "2026-12-11T17:20:54+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 17,
+ "palette": [
+  {
+   "hex": "#c31a13",
+   "share": 0.114,
+   "chroma": 78.9
+  },
+  {
+   "hex": "#064b1d",
+   "share": 0.097,
+   "chroma": 38.1
+  },
+  {
+   "hex": "#896139",
+   "share": 0.119,
+   "chroma": 31.3
+  },
+  {
+   "hex": "#492e19",
+   "share": 0.167,
+   "chroma": 20.9
+  },
+  {
+   "hex": "#5e6561",
+   "share": 0.209,
+   "chroma": 3.7
+  }
+ ],
+ "avgBrightness": 21.3,
+ "avgSaturation": 16.1,
+ "perStill": [
+  {
+   "file": "/475EwwQP3Lg0kqhSC0xnZC4XBBd.jpg",
+   "hex": "#312921",
+   "brightness": 22.2,
+   "saturation": 9.1
+  },
+  {
+   "file": "/dpNC5CfDtNZzFDQKSb3gEfZB32R.jpg",
+   "hex": "#4a45b1",
+   "brightness": 22.4,
+   "saturation": 24.2
+  },
+  {
+   "file": "/kqoPYAYuRME35138AcXfE4J8YD1.jpg",
+   "hex": "#054619",
+   "brightness": 14.3,
+   "saturation": 21.5
+  },
+  {
+   "file": "/blHvXinRin8q1duERVhktELWF6M.jpg",
+   "hex": "#452b1a",
+   "brightness": 11.1,
+   "saturation": 7.8
+  },
+  {
+   "file": "/uoTa9aoXhyqnfidmkg4Lfz254w3.jpg",
+   "hex": "#586a70",
+   "brightness": 28.3,
+   "saturation": 8.6
+  },
+  {
+   "file": "/tyEkXn8rYjQ2Hxwsg0iXSDJmTFr.jpg",
+   "hex": "#06521f",
+   "brightness": 15.0,
+   "saturation": 22.3
+  },
+  {
+   "file": "/uBhm6JkxTvIhLEF2H2Eaa9OUsd2.jpg",
+   "hex": "#874c23",
+   "brightness": 18.7,
+   "saturation": 17.7
+  },
+  {
+   "file": "/jSFyfKzdz5BzTpusfT312o1Epws.jpg",
+   "hex": "#582c11",
+   "brightness": 13.5,
+   "saturation": 11.3
+  },
+  {
+   "file": "/zn0lQNhYW1OACagAwW12RIX7Ten.jpg",
+   "hex": "#758381",
+   "brightness": 25.6,
+   "saturation": 8.5
+  },
+  {
+   "file": "/rxxHrGw4BmBgXHpxhko5BNf4OtZ.jpg",
+   "hex": "#997b51",
+   "brightness": 22.3,
+   "saturation": 15.0
+  },
+  {
+   "file": "/iwffFn0YenpH9JKb2hVKSshlsq.jpg",
+   "hex": "#4f5350",
+   "brightness": 12.5,
+   "saturation": 0.8
+  },
+  {
+   "file": "/b8s8eM90HbwBUG5jiEPg3BFjRzd.jpg",
+   "hex": "#3c5955",
+   "brightness": 22.9,
+   "saturation": 6.3
+  },
+  {
+   "file": "/b9VVqSSyuCvpFNmEfzplojWtHrN.jpg",
+   "hex": "#c61b12",
+   "brightness": 45.6,
+   "saturation": 71.9
+  },
+  {
+   "file": "/n7k5GQrIOKYNs7IWsuslyo1b0XE.jpg",
+   "hex": "#262a29",
+   "brightness": 14.2,
+   "saturation": 4.6
+  },
+  {
+   "file": "/8JLRDAohKAhItg0TBXU85LzyAc1.jpg",
+   "hex": "#c51317",
+   "brightness": 36.7,
+   "saturation": 29.0
+  },
+  {
+   "file": "/n12Vhu9TbQImENQGpIjVF1HdYi4.jpg",
+   "hex": "#8f5f34",
+   "brightness": 21.3,
+   "saturation": 10.2
+  },
+  {
+   "file": "/yUaAxxUFwPoIrHdmyQzH4gC9bl3.jpg",
+   "hex": "#69625e",
+   "brightness": 15.7,
+   "saturation": 4.3
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1579941
+}

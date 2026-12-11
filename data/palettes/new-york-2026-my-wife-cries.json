@@ -1,0 +1,98 @@
+{
+ "filmId": "new-york-2026-my-wife-cries",
+ "computedAt": "2026-12-11T17:25:06+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#c1e4e9",
+   "share": 0.212,
+   "chroma": 11.9
+  },
+  {
+   "hex": "#83abb0",
+   "share": 0.172,
+   "chroma": 13.9
+  },
+  {
+   "hex": "#96715c",
+   "share": 0.097,
+   "chroma": 20.8
+  },
+  {
+   "hex": "#3a6231",
+   "share": 0.05,
+   "chroma": 33.4
+  },
+  {
+   "hex": "#273030",
+   "share": 0.217,
+   "chroma": 3.8
+  }
+ ],
+ "avgBrightness": 40.6,
+ "avgSaturation": 12.3,
+ "perStill": [
+  {
+   "file": "/asBfZey9ia9T2c9evGdSP7ebhAF.jpg",
+   "hex": "#8f6a50",
+   "brightness": 32.0,
+   "saturation": 13.1
+  },
+  {
+   "file": "/qMnrNOUr7NeBKqRAwKrheKcBY8A.jpg",
+   "hex": "#396032",
+   "brightness": 25.2,
+   "saturation": 16.7
+  },
+  {
+   "file": "/jkYAdtejgvTYQR35YELq0E9jxB9.jpg",
+   "hex": "#685a47",
+   "brightness": 31.1,
+   "saturation": 12.8
+  },
+  {
+   "file": "/5fxEasPMUhcSYtwlpsZ8WTciKpA.jpg",
+   "hex": "#c0edee",
+   "brightness": 66.4,
+   "saturation": 16.6
+  },
+  {
+   "file": "/zwGVHfAkkVXK4r9we2pMegE4wlA.jpg",
+   "hex": "#570f0b",
+   "brightness": 6.9,
+   "saturation": 6.3
+  },
+  {
+   "file": "/fy6HOsCHV6K5kkMnWFc54GAOEvs.jpg",
+   "hex": "#bce9ed",
+   "brightness": 61.0,
+   "saturation": 16.1
+  },
+  {
+   "file": "/o5NEe9hMitQmBpp9BBwBFdURTtR.jpg",
+   "hex": "#c6e7f0",
+   "brightness": 58.3,
+   "saturation": 9.7
+  },
+  {
+   "file": "/s41MqomYlBPbt9ezBpN4Z9PA3AC.jpg",
+   "hex": "#c6e7f2",
+   "brightness": 58.4,
+   "saturation": 10.1
+  },
+  {
+   "file": "/o93brKb0cqNMPIk9ZOOsPfLVk0q.jpg",
+   "hex": "#853625",
+   "brightness": 26.5,
+   "saturation": 9.1
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1152312
+}

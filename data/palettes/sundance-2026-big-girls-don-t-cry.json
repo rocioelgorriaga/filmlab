@@ -1,0 +1,164 @@
+{
+ "filmId": "sundance-2026-big-girls-don-t-cry",
+ "computedAt": "2026-12-11T17:21:16+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 20,
+ "palette": [
+  {
+   "hex": "#724b32",
+   "share": 0.152,
+   "chroma": 25.5
+  },
+  {
+   "hex": "#2a2e23",
+   "share": 0.323,
+   "chroma": 7.4
+  },
+  {
+   "hex": "#9bc4a5",
+   "share": 0.093,
+   "chroma": 22.1
+  },
+  {
+   "hex": "#6b6549",
+   "share": 0.113,
+   "chroma": 17.3
+  },
+  {
+   "hex": "#9e9263",
+   "share": 0.065,
+   "chroma": 26.6
+  }
+ ],
+ "avgBrightness": 30.3,
+ "avgSaturation": 12.8,
+ "perStill": [
+  {
+   "file": "/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
+   "hex": "#724b37",
+   "brightness": 35.1,
+   "saturation": 14.3
+  },
+  {
+   "file": "/gAVsTZZMvCfZDSCMfSNE03YO0Jg.jpg",
+   "hex": "#975a37",
+   "brightness": 47.8,
+   "saturation": 20.7
+  },
+  {
+   "file": "/dlNHvuNPhkjRwBhaHzIuSbSZMEe.jpg",
+   "hex": "#70614f",
+   "brightness": 40.3,
+   "saturation": 9.5
+  },
+  {
+   "file": "/iMNUXfEGWvlf20I0gT58fnYZLYk.jpg",
+   "hex": "#66432f",
+   "brightness": 47.8,
+   "saturation": 20.7
+  },
+  {
+   "file": "/aFs5f8IkQTPxbCoX88AgLvH2btQ.jpg",
+   "hex": "#7b6a57",
+   "brightness": 40.3,
+   "saturation": 9.5
+  },
+  {
+   "file": "/xSE4NiQsoegZhmGdH40mfihEqP9.jpg",
+   "hex": "#604223",
+   "brightness": 24.6,
+   "saturation": 10.2
+  },
+  {
+   "file": "/kTZNRR5pBNbD8fKYgG23zmMtHgO.jpg",
+   "hex": "#233227",
+   "brightness": 17.0,
+   "saturation": 9.3
+  },
+  {
+   "file": "/m7KMViucMF2b0GQiJTaHwphcR82.jpg",
+   "hex": "#332310",
+   "brightness": 11.4,
+   "saturation": 10.5
+  },
+  {
+   "file": "/pmgqs3urGiq9YtncojVKOSZP5xu.jpg",
+   "hex": "#2c2c21",
+   "brightness": 23.9,
+   "saturation": 12.7
+  },
+  {
+   "file": "/jfagApliMzFYuq3mAJ889OVAWQP.jpg",
+   "hex": "#403321",
+   "brightness": 23.4,
+   "saturation": 10.8
+  },
+  {
+   "file": "/tRevSA3e4iqalWf9C4odt7niB6I.jpg",
+   "hex": "#9eb892",
+   "brightness": 47.9,
+   "saturation": 19.4
+  },
+  {
+   "file": "/mPLEU5NMTsqFdAobT8TCTy1mitl.jpg",
+   "hex": "#95caaf",
+   "brightness": 52.8,
+   "saturation": 19.0
+  },
+  {
+   "file": "/lVRLlbVQs2uQysxCnKy42ApHKGZ.jpg",
+   "hex": "#86c3c5",
+   "brightness": 37.1,
+   "saturation": 11.0
+  },
+  {
+   "file": "/lxEivLswzZhtXCjFEIRYEUHbm7G.jpg",
+   "hex": "#27342c",
+   "brightness": 9.2,
+   "saturation": 5.5
+  },
+  {
+   "file": "/1wGVeX3qeILzI62T0kwGUTPxp2C.jpg",
+   "hex": "#808152",
+   "brightness": 45.8,
+   "saturation": 19.9
+  },
+  {
+   "file": "/pTcqbvCfZxhZsAO54qFfeOZTIXM.jpg",
+   "hex": "#888c5e",
+   "brightness": 44.2,
+   "saturation": 18.4
+  },
+  {
+   "file": "/z9cttSXCnQDb5jv7pqG4QvR5Rto.jpg",
+   "hex": "#1e2d24",
+   "brightness": 13.6,
+   "saturation": 7.7
+  },
+  {
+   "file": "/a6az638DoDj3vmNiywpZvJIJYl.jpg",
+   "hex": "#232c20",
+   "brightness": 11.1,
+   "saturation": 6.3
+  },
+  {
+   "file": "/8W3BqNUITGhsFZplIUaz0O75GJ.jpg",
+   "hex": "#1e2d1d",
+   "brightness": 13.8,
+   "saturation": 10.4
+  },
+  {
+   "file": "/jNQLKcFwsFtIxs3TnzX0pGOfeYd.jpg",
+   "hex": "#a4ba80",
+   "brightness": 18.6,
+   "saturation": 10.6
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1477963
+}

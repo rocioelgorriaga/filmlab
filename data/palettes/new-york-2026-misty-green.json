@@ -1,0 +1,82 @@
+{
+ "filmId": "new-york-2026-misty-green",
+ "computedAt": "2026-12-11T17:24:57+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 6,
+ "palette": [
+  {
+   "hex": "#e0577e",
+   "share": 0.343,
+   "chroma": 57.0
+  },
+  {
+   "hex": "#691e1e",
+   "share": 0.156,
+   "chroma": 38.0
+  },
+  {
+   "hex": "#82654e",
+   "share": 0.146,
+   "chroma": 19.6
+  },
+  {
+   "hex": "#e0c7a6",
+   "share": 0.1,
+   "chroma": 20.4
+  },
+  {
+   "hex": "#83a8ab",
+   "share": 0.089,
+   "chroma": 13.1
+  }
+ ],
+ "avgBrightness": 42.2,
+ "avgSaturation": 27.8,
+ "perStill": [
+  {
+   "file": "/xvUUS1Z8bhfSIE72BBDy4m70CVx.jpg",
+   "hex": "#89afb1",
+   "brightness": 53.4,
+   "saturation": 9.2
+  },
+  {
+   "file": "/7TChBpyPBXcX8hH0b9s6TFYBGhI.jpg",
+   "hex": "#e6d1b2",
+   "brightness": 56.1,
+   "saturation": 14.4
+  },
+  {
+   "file": "/bvORBCFonXmXv9YK4mgHpRWbaz0.jpg",
+   "hex": "#ef5d88",
+   "brightness": 31.2,
+   "saturation": 37.5
+  },
+  {
+   "file": "/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg",
+   "hex": "#755b44",
+   "brightness": 32.6,
+   "saturation": 18.4
+  },
+  {
+   "file": "/kRGZNEcXcQMplFIANHLMAi4v2My.jpg",
+   "hex": "#f36593",
+   "brightness": 46.1,
+   "saturation": 47.6
+  },
+  {
+   "file": "/lFrr0zOMr071Ng3UV3HqVM5SNdt.jpg",
+   "hex": "#ca4867",
+   "brightness": 33.6,
+   "saturation": 39.5
+  }
+ ],
+ "warnings": [
+  "only 6 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1381221
+}

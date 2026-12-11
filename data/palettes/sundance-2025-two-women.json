@@ -1,0 +1,76 @@
+{
+ "filmId": "sundance-2025-two-women",
+ "computedAt": "2026-12-11T17:14:08+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 5,
+ "palette": [
+  {
+   "hex": "#692823",
+   "share": 0.116,
+   "chroma": 33.6
+  },
+  {
+   "hex": "#b07d53",
+   "share": 0.068,
+   "chroma": 34.1
+  },
+  {
+   "hex": "#4d6f78",
+   "share": 0.178,
+   "chroma": 13.0
+  },
+  {
+   "hex": "#473730",
+   "share": 0.208,
+   "chroma": 9.3
+  },
+  {
+   "hex": "#716049",
+   "share": 0.135,
+   "chroma": 15.9
+  }
+ ],
+ "avgBrightness": 30.0,
+ "avgSaturation": 15.1,
+ "perStill": [
+  {
+   "file": "/kgz5mxoIMIx9DORgo23q5SMHmsw.jpg",
+   "hex": "#7f2c21",
+   "brightness": 34.2,
+   "saturation": 23.5
+  },
+  {
+   "file": "/lBIMuoJ3KkuHhv2KEJnCFP3Sfmt.jpg",
+   "hex": "#4b6e74",
+   "brightness": 28.4,
+   "saturation": 12.6
+  },
+  {
+   "file": "/25Jh1z2WPbOjtngVvDA9QqCk3yq.jpg",
+   "hex": "#547782",
+   "brightness": 27.2,
+   "saturation": 11.1
+  },
+  {
+   "file": "/tDNLq7aDAUjTdnyXJDujzmk8NNc.jpg",
+   "hex": "#52747f",
+   "brightness": 27.6,
+   "saturation": 11.2
+  },
+  {
+   "file": "/8eb7EY3UjNT9Tau9yrjcW4OX0gH.jpg",
+   "hex": "#864b38",
+   "brightness": 32.8,
+   "saturation": 17.3
+  }
+ ],
+ "warnings": [
+  "only 5 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1073588
+}

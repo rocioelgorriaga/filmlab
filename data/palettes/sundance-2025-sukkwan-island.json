@@ -1,0 +1,104 @@
+{
+ "filmId": "sundance-2025-sukkwan-island",
+ "computedAt": "2026-12-11T17:13:59+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 10,
+ "palette": [
+  {
+   "hex": "#679484",
+   "share": 0.173,
+   "chroma": 18.7
+  },
+  {
+   "hex": "#43a8b2",
+   "share": 0.102,
+   "chroma": 27.5
+  },
+  {
+   "hex": "#6e4a34",
+   "share": 0.12,
+   "chroma": 23.5
+  },
+  {
+   "hex": "#2e5e63",
+   "share": 0.127,
+   "chroma": 15.1
+  },
+  {
+   "hex": "#a4cecc",
+   "share": 0.127,
+   "chroma": 14.7
+  }
+ ],
+ "avgBrightness": 44.3,
+ "avgSaturation": 17.0,
+ "perStill": [
+  {
+   "file": "/oJXxxTpyEQyu0QOt3lCq6Ej5g5G.jpg",
+   "hex": "#1caeb7",
+   "brightness": 56.3,
+   "saturation": 24.9
+  },
+  {
+   "file": "/8g0vESVMgCK4BMBc7lqDiIaST0N.jpg",
+   "hex": "#579b94",
+   "brightness": 53.1,
+   "saturation": 18.9
+  },
+  {
+   "file": "/kYueDCK0CS315uaZxGdSbvefFhb.jpg",
+   "hex": "#3c2d1e",
+   "brightness": 31.5,
+   "saturation": 14.0
+  },
+  {
+   "file": "/7fRMkGTmPbKZBehNbby5pWkNIA1.jpg",
+   "hex": "#327880",
+   "brightness": 35.1,
+   "saturation": 13.6
+  },
+  {
+   "file": "/wK0NfiOerFbCmgPWMghwaJFs3aC.jpg",
+   "hex": "#698c7f",
+   "brightness": 42.3,
+   "saturation": 14.5
+  },
+  {
+   "file": "/w2gLx7ycXdKGjfZLIyV77akB6Ba.jpg",
+   "hex": "#233022",
+   "brightness": 43.5,
+   "saturation": 16.5
+  },
+  {
+   "file": "/nDZkgnJXejQ7yO1xA6W8pRSTDOI.jpg",
+   "hex": "#5e957e",
+   "brightness": 48.5,
+   "saturation": 19.0
+  },
+  {
+   "file": "/7XduqQj2UVCwE0uex7wactHP4kM.jpg",
+   "hex": "#94c0c7",
+   "brightness": 49.4,
+   "saturation": 13.0
+  },
+  {
+   "file": "/3SBQdvKAIQoXBgQlhOcvg6TaVbg.jpg",
+   "hex": "#6bbdc5",
+   "brightness": 48.6,
+   "saturation": 17.8
+  },
+  {
+   "file": "/8y1LC6Uih4DOKAiJnEw2HpWqgVA.jpg",
+   "hex": "#7ea0c1",
+   "brightness": 35.1,
+   "saturation": 17.8
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1149764
+}

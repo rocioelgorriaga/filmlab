@@ -1,0 +1,98 @@
+{
+ "filmId": "sundance-2025-sauna",
+ "computedAt": "2026-12-11T17:13:55+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 9,
+ "palette": [
+  {
+   "hex": "#501479",
+   "share": 0.066,
+   "chroma": 62.6
+  },
+  {
+   "hex": "#662815",
+   "share": 0.134,
+   "chroma": 36.2
+  },
+  {
+   "hex": "#7a5a48",
+   "share": 0.142,
+   "chroma": 19.0
+  },
+  {
+   "hex": "#b8a18e",
+   "share": 0.146,
+   "chroma": 14.2
+  },
+  {
+   "hex": "#74766c",
+   "share": 0.18,
+   "chroma": 5.8
+  }
+ ],
+ "avgBrightness": 28.0,
+ "avgSaturation": 15.1,
+ "perStill": [
+  {
+   "file": "/1KQyhUFGCbufmyDzsz6NvCfeTTA.jpg",
+   "hex": "#64453f",
+   "brightness": 47.4,
+   "saturation": 11.6
+  },
+  {
+   "file": "/onMrIj3yyTXCTipBK3XmdLFrYC5.jpg",
+   "hex": "#c0a898",
+   "brightness": 46.8,
+   "saturation": 9.8
+  },
+  {
+   "file": "/5bRqAFs3hiTPjOFa6ZmstUb0slz.jpg",
+   "hex": "#364e5e",
+   "brightness": 11.6,
+   "saturation": 4.9
+  },
+  {
+   "file": "/evMU9f9zcYCtODX1Fcmrlm2Z7qW.jpg",
+   "hex": "#9a7e64",
+   "brightness": 28.0,
+   "saturation": 11.7
+  },
+  {
+   "file": "/llc7xXIrOuqPDZIFrpkR8WiVzqU.jpg",
+   "hex": "#621c0d",
+   "brightness": 11.8,
+   "saturation": 20.5
+  },
+  {
+   "file": "/dA4Xq7D2kttlVz3rzmKJs5c2uCS.jpg",
+   "hex": "#805537",
+   "brightness": 31.1,
+   "saturation": 14.8
+  },
+  {
+   "file": "/94qWaAlcMVBOYApHMFaHeGVN5lQ.jpg",
+   "hex": "#704729",
+   "brightness": 26.9,
+   "saturation": 13.7
+  },
+  {
+   "file": "/dK1aNqBTZq3GRZFaDSRJ38vpeNw.jpg",
+   "hex": "#55221f",
+   "brightness": 36.7,
+   "saturation": 12.4
+  },
+  {
+   "file": "/tvCLngn1XQTIAzKr8RnoSEGr0uv.jpg",
+   "hex": "#3b1365",
+   "brightness": 11.8,
+   "saturation": 36.7
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1313001
+}

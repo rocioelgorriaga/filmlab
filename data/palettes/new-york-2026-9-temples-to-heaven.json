@@ -1,0 +1,122 @@
+{
+ "filmId": "new-york-2026-9-temples-to-heaven",
+ "computedAt": "2026-12-11T17:23:05+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 13,
+ "palette": [
+  {
+   "hex": "#8c6435",
+   "share": 0.113,
+   "chroma": 34.0
+  },
+  {
+   "hex": "#b8a96e",
+   "share": 0.095,
+   "chroma": 32.2
+  },
+  {
+   "hex": "#442e1a",
+   "share": 0.173,
+   "chroma": 18.3
+  },
+  {
+   "hex": "#793525",
+   "share": 0.077,
+   "chroma": 36.7
+  },
+  {
+   "hex": "#585743",
+   "share": 0.149,
+   "chroma": 12.3
+  }
+ ],
+ "avgBrightness": 35.5,
+ "avgSaturation": 17.0,
+ "perStill": [
+  {
+   "file": "/aTxI4pigee5Gj7mDGPy8Bj3xsn7.jpg",
+   "hex": "#885238",
+   "brightness": 44.8,
+   "saturation": 26.7
+  },
+  {
+   "file": "/x6QfhuDI72rIm6e9u41OB0TpkMX.jpg",
+   "hex": "#7b5726",
+   "brightness": 27.3,
+   "saturation": 18.4
+  },
+  {
+   "file": "/vt8095mHMJERr12uulgezVb3JbF.jpg",
+   "hex": "#90692f",
+   "brightness": 30.4,
+   "saturation": 20.2
+  },
+  {
+   "file": "/kF2V0YyIMNKr5xmkTLfcftj4mLe.jpg",
+   "hex": "#633128",
+   "brightness": 29.6,
+   "saturation": 14.2
+  },
+  {
+   "file": "/3sHmZPQKoDUlyIyXGbiEgE3xASO.jpg",
+   "hex": "#855d25",
+   "brightness": 45.2,
+   "saturation": 23.4
+  },
+  {
+   "file": "/yQBIgXNya7bEeYsqdSGiSamQryc.jpg",
+   "hex": "#173750",
+   "brightness": 26.9,
+   "saturation": 10.8
+  },
+  {
+   "file": "/cypbLaIjZjuIGUqk65abdlY0Rdi.jpg",
+   "hex": "#3c4229",
+   "brightness": 58.8,
+   "saturation": 11.8
+  },
+  {
+   "file": "/wSGcXje0YzRybf1JtQRaOyqlej.jpg",
+   "hex": "#957948",
+   "brightness": 34.3,
+   "saturation": 17.1
+  },
+  {
+   "file": "/nzM0VZjH8L9MJHZPM6Ht47McUL4.jpg",
+   "hex": "#58380f",
+   "brightness": 28.0,
+   "saturation": 19.7
+  },
+  {
+   "file": "/5xh1DrmBHuTYuKp9UjYO20OVzAk.jpg",
+   "hex": "#6e281a",
+   "brightness": 22.0,
+   "saturation": 15.8
+  },
+  {
+   "file": "/tMVwWqccApyTsFEAxoUIg5qj7Df.jpg",
+   "hex": "#2b302b",
+   "brightness": 26.9,
+   "saturation": 7.3
+  },
+  {
+   "file": "/vPE7KO6vKYY5GHooFnbnlJkHVXr.jpg",
+   "hex": "#4e5145",
+   "brightness": 32.4,
+   "saturation": 9.9
+  },
+  {
+   "file": "/3g6J84OLlPR0PpvMpbq1JMfNOb0.jpg",
+   "hex": "#b3b174",
+   "brightness": 54.7,
+   "saturation": 26.1
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1046304
+}

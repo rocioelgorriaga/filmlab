@@ -1,0 +1,64 @@
+{
+ "filmId": "tiff-2025-to-the-victory",
+ "computedAt": "2026-12-11T17:14:34+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 3,
+ "palette": [
+  {
+   "hex": "#5f4935",
+   "share": 0.105,
+   "chroma": 16.8
+  },
+  {
+   "hex": "#232d32",
+   "share": 0.185,
+   "chroma": 5.0
+  },
+  {
+   "hex": "#7e878b",
+   "share": 0.185,
+   "chroma": 4.0
+  },
+  {
+   "hex": "#382c20",
+   "share": 0.115,
+   "chroma": 10.3
+  },
+  {
+   "hex": "#cad9e2",
+   "share": 0.144,
+   "chroma": 6.9
+  }
+ ],
+ "avgBrightness": 32.8,
+ "avgSaturation": 8.0,
+ "perStill": [
+  {
+   "file": "/qrEgCXZJYtGY9BTnmiSXKIBGwZP.jpg",
+   "hex": "#4d3c28",
+   "brightness": 33.5,
+   "saturation": 11.0
+  },
+  {
+   "file": "/kaNULnliApjwLhMqspctVbvbjkP.jpg",
+   "hex": "#222d2f",
+   "brightness": 19.0,
+   "saturation": 6.8
+  },
+  {
+   "file": "/vXgjlXOzxq3koaExQuBsyI83bCo.jpg",
+   "hex": "#c4d5e3",
+   "brightness": 45.9,
+   "saturation": 6.3
+  }
+ ],
+ "warnings": [
+  "only 3 stills; 8+ recommended (15-20 ideal)"
+ ],
+ "tmdbId": 1036954
+}

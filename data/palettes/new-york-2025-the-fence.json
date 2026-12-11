@@ -1,0 +1,140 @@
+{
+ "filmId": "new-york-2025-the-fence",
+ "computedAt": "2026-12-11T17:15:17+00:00",
+ "source": "TMDB backdrops",
+ "method": {
+  "palette": "k-means (k=8) in Lab over all stills (each still weighted equally; pixels below L* 12.0 ignored); ranked by sqrt(share) x (1 + chroma/20); clusters under 5% excluded; near-identical merged",
+  "brightness": "mean CIE L* (0-100) across stills",
+  "saturation": "mean CIE chroma C* (0-100) across stills"
+ },
+ "stills": 16,
+ "palette": [
+  {
+   "hex": "#4f2923",
+   "share": 0.081,
+   "chroma": 20.8
+  },
+  {
+   "hex": "#202f44",
+   "share": 0.102,
+   "chroma": 14.5
+  },
+  {
+   "hex": "#8a7d76",
+   "share": 0.158,
+   "chroma": 6.6
+  },
+  {
+   "hex": "#4f4645",
+   "share": 0.187,
+   "chroma": 4.2
+  },
+  {
+   "hex": "#2d2829",
+   "share": 0.193,
+   "chroma": 2.6
+  }
+ ],
+ "avgBrightness": 18.2,
+ "avgSaturation": 6.6,
+ "perStill": [
+  {
+   "file": "/weV3S70nVpOITEPwaMT3YQmKpqk.jpg",
+   "hex": "#332739",
+   "brightness": 14.2,
+   "saturation": 14.3
+  },
+  {
+   "file": "/jnYmYoRUruZBU9aNxAbAhYtqDnE.jpg",
+   "hex": "#555966",
+   "brightness": 37.0,
+   "saturation": 7.8
+  },
+  {
+   "file": "/20rubAmW32YNSbis11o3G0Fq25r.jpg",
+   "hex": "#55433e",
+   "brightness": 11.1,
+   "saturation": 3.3
+  },
+  {
+   "file": "/AjRKTtv5Q6Da6cIYL1QURJ1Ym2g.jpg",
+   "hex": "#2b2723",
+   "brightness": 12.3,
+   "saturation": 2.3
+  },
+  {
+   "file": "/oyG92vgGzHhUaDhZOECHxtWFqFr.jpg",
+   "hex": "#ac9388",
+   "brightness": 37.3,
+   "saturation": 7.4
+  },
+  {
+   "file": "/hQvzh3ytz8C4Eq0KixAPkq3JULh.jpg",
+   "hex": "#937e76",
+   "brightness": 28.9,
+   "saturation": 5.8
+  },
+  {
+   "file": "/gHzt7ddXqiXBclxMI2W7aKhTZns.jpg",
+   "hex": "#143045",
+   "brightness": 17.1,
+   "saturation": 10.6
+  },
+  {
+   "file": "/j5aSP7N4jxvh2RbZTEnUWU01Idu.jpg",
+   "hex": "#a74a2b",
+   "brightness": 13.9,
+   "saturation": 10.6
+  },
+  {
+   "file": "/tREDn8i3x4r4GKpi3Y5kS5ODigS.jpg",
+   "hex": "#7a7862",
+   "brightness": 17.0,
+   "saturation": 4.5
+  },
+  {
+   "file": "/2Y4WdO5WlzmHLj1mo96gjXZSAPI.jpg",
+   "hex": "#ab7849",
+   "brightness": 13.8,
+   "saturation": 9.8
+  },
+  {
+   "file": "/sEgx4y6cTPexgPtRJXkv0IljqHA.jpg",
+   "hex": "#48140b",
+   "brightness": 7.8,
+   "saturation": 10.8
+  },
+  {
+   "file": "/oVmiBTTJDmHIeQ12Yb3W1AFBQ7E.jpg",
+   "hex": "#4f4f4f",
+   "brightness": 27.8,
+   "saturation": 2.5
+  },
+  {
+   "file": "/q4wMs3Y8yDWHLNna5PrYSswvfx8.jpg",
+   "hex": "#0a0606",
+   "brightness": 5.5,
+   "saturation": 6.5
+  },
+  {
+   "file": "/qvwbW9DANwpPGclzQtUCtQro2mi.jpg",
+   "hex": "#4b4a4b",
+   "brightness": 28.9,
+   "saturation": 2.1
+  },
+  {
+   "file": "/gDgw8rVPwM0KR4zelBYwX44wDXI.jpg",
+   "hex": "#574b47",
+   "brightness": 12.1,
+   "saturation": 2.6
+  },
+  {
+   "file": "/3EpN44BdYf7zQZ34bto30PT1U5Y.jpg",
+   "hex": "#1d242e",
+   "brightness": 6.5,
+   "saturation": 4.4
+  }
+ ],
+ "warnings": [],
+ "tmdbId": 1254800
+}
